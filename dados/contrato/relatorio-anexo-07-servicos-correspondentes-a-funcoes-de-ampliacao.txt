@@ -1,0 +1,19 @@
+tabela p.12: 6x12 | ['', 'Município', '']
+tabela p.39: 13x5 | ['ATIVIDADE', '', 'ITEM DO']
+tabela p.40: 15x5 | ['ATIVIDADE', '', 'ITEM DO']
+tabela p.41: 13x5 | ['ATIVIDADE', '', 'ITEM DO']
+tabela p.42: 7x5 | ['ATIVIDADE', '', 'ITEM DO']
+imagem extraída: anexo-07-servicos-correspondentes-a-funcoes-de-ampliacao-p38-2.png (61 KB)
+original: número repetido; âncora i3-2-1-i -> i3-2-1-i-2 (p.11)
+original: número repetido; âncora i3-2-1-ii -> i3-2-1-ii-2 (p.11)
+cabeçalho repetido descartado (p.40): ATIVIDADE | ITEM DO | PRAZO | ANEXO
+tabela p.40: linha partida entre páginas, texto junto à linha de cima
+cabeçalho repetido descartado (p.41): ATIVIDADE | ITEM DO | PRAZO | ANEXO
+cabeçalho repetido descartado (p.42): ATIVIDADE | ITEM DO | PRAZO | ANEXO
+tabela p.12: coluna 1 é uma fita de 5 pt: juntada à coluna 2
+tabela p.12: coluna 2 é uma fita de 5 pt: juntada à coluna 3
+tabela p.12: coluna 3 é uma fita de 5 pt: juntada à coluna 4
+tabela p.12: coluna 4 é uma fita de 5 pt: juntada à coluna 5
+mapa interativo embutido após a tabela p.12: anexo-07-bases-pmrv.htm
+tabela p.39: coluna 2 é uma fita de 5 pt: juntada à coluna 3
+tabela p.39: linha 2 junta-se à linha de cima (continuação do texto do cabeçalho)

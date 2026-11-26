@@ -1,0 +1,42 @@
+{
+ "fonte": "apendice-a1-oac-cotia-embu",
+ "gerado_por": "scripts/contrato_fichas.py",
+ "pontos": [
+  {
+   "id": "a1-f245",
+   "rodovia": "COTIA-EMBU",
+   "km": 5.6,
+   "km_fim": null,
+   "sentido": "T",
+   "lat": -23.637552,
+   "lon": -46.897747,
+   "pagina": 245,
+   "ancora": "^f245",
+   "rotulo": "OAC BDTC"
+  },
+  {
+   "id": "a1-f247",
+   "rodovia": "COTIA-EMBU",
+   "km": 14.25,
+   "km_fim": null,
+   "sentido": "T",
+   "lat": -23.6778,
+   "lon": -46.868091,
+   "pagina": 247,
+   "ancora": "^f247",
+   "rotulo": "OAC NÃO IDENTIFICADO, LOCAL INACESSÍVEL"
+  },
+  {
+   "id": "a1-f249",
+   "rodovia": "COTIA-EMBU",
+   "km": 15.05,
+   "km_fim": null,
+   "sentido": "T",
+   "lat": -23.680486,
+   "lon": -46.860996,
+   "pagina": 249,
+   "ancora": "^f249",
+   "rotulo": "OAC BDTC"
+  }
+ ]
+}

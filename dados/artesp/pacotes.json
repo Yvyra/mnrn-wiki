@@ -1,0 +1,47 @@
+{
+  "recursos": {
+    "4371010d-1b39-461a-9e53-92c66fd40633": {
+      "name": "Ecovias Raposo Castello - Contrato, anexos e apêndices",
+      "format": "rar",
+      "size": 103507015,
+      "created": "2025-10-10T18:13:01.044677",
+      "last_modified": "2025-10-10T18:13:00.801997",
+      "metadata_modified": "2025-10-10T18:14:03.866526",
+      "url": "https://dadosabertos.artesp.sp.gov.br/dataset/b2ac626a-6425-4c74-80ef-9e95a5409f5f/resource/4371010d-1b39-461a-9e53-92c66fd40633/download/raposo-castello-contrato_anexos-e-apendices.rar",
+      "id": "4371010d-1b39-461a-9e53-92c66fd40633"
+    },
+    "fbd1a568-f96c-436b-bebc-88bfadbe99e1": {
+      "name": "Ecovias Raposo Castello - Edital e Anexos",
+      "format": "rar",
+      "size": 11325417,
+      "created": "2025-10-10T18:14:03.935779",
+      "last_modified": "2025-10-10T18:14:03.617613",
+      "metadata_modified": "2025-10-10T18:15:05.479110",
+      "url": "https://dadosabertos.artesp.sp.gov.br/dataset/b2ac626a-6425-4c74-80ef-9e95a5409f5f/resource/fbd1a568-f96c-436b-bebc-88bfadbe99e1/download/raposo-castello-edital-e-anexos.rar",
+      "id": "fbd1a568-f96c-436b-bebc-88bfadbe99e1"
+    },
+    "896203e5-6ae7-4d5a-b503-f63fbbf80c36": {
+      "name": "Ecovias Raposo Castello - Termo e Esclarecimentos",
+      "format": "rar",
+      "size": 31187170,
+      "created": "2025-10-10T18:15:05.539008",
+      "last_modified": "2025-10-10T18:15:05.266882",
+      "metadata_modified": "2026-10-22T18:27:08.741625",
+      "url": "https://dadosabertos.artesp.sp.gov.br/dataset/b2ac626a-6425-4c74-80ef-9e95a5409f5f/resource/896203e5-6ae7-4d5a-b503-f63fbbf80c36/download/raposo-castello-termo-e-esclarecimentos.rar",
+      "id": "896203e5-6ae7-4d5a-b503-f63fbbf80c36",
+      "versoes_baixadas": [
+        {
+          "versao": "2025-10-10",
+          "pasta": "raw/artesp/raposo-castello-termo-e-esclarecimentos/2025-10-10",
+          "rar_sha256": "52aa8af34a06acf66e55b09349d9f89e3d9f8d6462c9b99291e90492e209d4fc",
+          "rar_tamanho": 31187170,
+          "origem": "download",
+          "baixado_em": "2026-11-26"
+        }
+      ]
+    }
+  },
+  "conjunto": "editais-e-contratos-de-concessoes-rodoviarias",
+  "verificado_em": "2026-11-26",
+  "conjunto_metadata_modified": "2026-10-27T13:17:17.307566"
+}

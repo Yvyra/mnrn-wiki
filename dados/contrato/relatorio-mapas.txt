@@ -1,0 +1,93 @@
+RELATÓRIO DOS MAPAS DE COORDENADAS (gerado por scripts/contrato_mapas.py)
+
+== Anexo 2 ==
+[existente] SP-270: ext. declarada 23.125 km, reta 22.37 km, razão 0.967, 2 pontos (início e fim), p. 3
+[existente] SP-029: ext. declarada 11.12 km, reta 9.478 km, razão 0.852, 2 pontos (início e fim), p. 3
+[existente] Trecho Cotia – Embu das Artes: ext. declarada None km, reta None km, razão None, só ponto de início (fim sem coordenada: BR-116), p. 3
+[remanescente] SP-280: ext. declarada 40.85 km, reta 37.735 km, razão 0.924, 2 pontos (início e fim), p. 4
+[devolvido] Ponte sobre o Rio Tietê (av. Da Consolação): ext. 0.35 km, reta 0.31 km, razão 0.885, intervenção: Faixa adicional nos dois sentidos
+[devolvido] Rua da Minha: ext. 0.2 km, reta 0.195 km, razão 0.974, intervenção: Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] R. Esmeralda: ext. 0.966 km, reta 0.961 km, razão 0.995, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Alameda Tuca: ext. 0.67 km, reta 0.656 km, razão 0.978, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Rua Copersúcar: ext. 0.107 km, reta 0.099 km, razão 0.922, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] R. Maria do Rosário: ext. 0.104 km, reta 0.068 km, razão 0.65, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Avenida Marginal: ext. 0.973 km, reta 0.862 km, razão 0.886, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Rua Jaime Cunha: ext. 0.201 km, reta 0.204 km, razão 1.014, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Rua Perucaia: ext. 0.31 km, reta 0.306 km, razão 0.988, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Rua Martinho Claro: ext. 0.815 km, reta 0.773 km, razão 0.948, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Rua Emmanuel Guedes: ext. 0.37 km, reta 0.359 km, razão 0.969, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Rua Esplanada: ext. 0.095 km, reta 0.091 km, razão 0.953, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Rua Antônio Mariani: ext. 0.683 km, reta 0.319 km, razão 0.468, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Rua Hugo Carolini: ext. 0.643 km, reta 0.64 km, razão 0.995, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Rua Prof. Maximo Ribeiro Nunes: ext. 1.174 km, reta 1.157 km, razão 0.986, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Rua Benedito Branco de Abreu: ext. 0.299 km, reta 0.296 km, razão 0.989, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Rua Bernardo dos Santos: ext. 0.601 km, reta 0.581 km, razão 0.967, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Rua Noronha Santos: ext. 0.216 km, reta 0.221 km, razão 1.024, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Av. Valeriano Sousa: ext. 0.22 km, reta 0.219 km, razão 0.994, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] R. Camélia Morano: ext. 0.314 km, reta 0.311 km, razão 0.99, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Cachoeira Poraquê: ext. 0.508 km, reta 0.51 km, razão 1.005, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Rua Sylvio Lagreca: ext. 1.262 km, reta 1.127 km, razão 0.893, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Viaduto Procurador Silvio de Ulhoa Cintra: ext. 0.862 km, reta 0.814 km, razão 0.945, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Avenida Luciano Laurana: ext. 0.687 km, reta 0.668 km, razão 0.973, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Rua José Cerqueira Bastos: ext. 0.123 km, reta 0.124 km, razão 1.011, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Rua Azem Abdalla Azem: ext. 0.733 km, reta 0.764 km, razão 1.042, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Rua Ari Aps: ext. 1.042 km, reta 1.011 km, razão 0.97, intervenção (herdada): Implantação de vias marginais contínuas com a recuperação das vias locais existentes
+[devolvido] Av Francisco Morato: ext. None km, reta 0.941 km, razão None, intervenção: Implantação de vala e túnel
+[devolvido] Avenida Escola Politécnica: ext. None km, reta 0.27 km, razão None, intervenção: Implantação de Viaduto
+[devolvido] Marginal Pinheiros: ext. None km, reta 0.758 km, razão None, intervenção: Implantação de nova Ponte
+[devolvido] Marginal Pinheiros: original: linha repetida (mantida)
+[devolvido] Marginal Pinheiros: ext. None km, reta 0.758 km, razão None, intervenção: Implantação de nova Ponte
+[devolvido] Praca Oliveira Penteado: ext. None km, reta 0.181 km, razão None, intervenção: Inversão de sentido na Praça Oliveira Penteado
+[devolvido] Rua Alvarenga: ext. None km, reta 0.37 km, razão None, intervenção: Ampliação da alça da Rua Alvarenga
+[devolvido] Rua Reação: ext. None km, reta 0.358 km, razão None, intervenção: Inversão de sentido
+[devolvido] Rua Sapetuba: ext. None km, reta 0.552 km, razão None, intervenção: Implantação de vala e túnel e inversão de sentido
+Tabela de trechos devolvidos: 35 linhas
+
+== Anexo 4 ==
+[portico] P01: SP 270, km 11,81, Bidirecional, (-23.5757432, -46.7191546), p. 2
+[portico] P02: SP 270, km 15,11, Bidirecional, (-23.5860703, -46.7480622), p. 2
+[portico] P03: SP 270, km 19,76, Bidirecional, (-23.5876541, -46.7914292), p. 2
+[portico] P04: SP 270, km 24,700, Bidirecional, (-23.592102, -46.8353318), p. 2
+[portico] P05: SP 270, km 29,000, Bidirecional, (-23.5952178, -46.872951), p. 2
+[portico] P06: SP 280, km 14,520, Bidirecional, (-23.5230435, -46.7613117), p. 2
+[portico] P07 (leste): SP 280, km 20,545, Unidirecional, (-23.509725, -46.817198), p. 2
+[portico] P07 (oeste): SP 280, km 18,920, Unidirecional, (-23.51182, -46.801439), p. 2
+[portico] P08: SP 280, km 25,200, Bidirecional, (-23.5046144, -46.8624619), p. 2
+[portico] P09: SP 280, km 29,180, Bidirecional, (-23.5072716, -46.901225), p. 2
+[portico] P10: SP 280, km 33,420, Bidirecional, (-23.518083, -46.940891), p. 2
+[portico] P11: SP 029, km 34,600, Bidirecional, (-23.5346393, -46.9386974), p. 2
+[portico] P12: SP-029, km 40,655, Bidirecional, (-23.5722139, -46.924829), p. 2
+[portico] P13 (Trecho Cotia – Embu das Artes): sem coordenada no original ((1)); não desenhado. Nota (1): coordenadas definidas pelo traçado final.
+Tabela de pórticos: 14 linhas, 13 pontos
+[praça existente sem coordenada no original] P07 Osasco (item 1.2, p. 2); não inventada
+[praça existente sem coordenada no original] P07 Barueri (item 1.2, p. 2); não inventada
+[praça existente sem coordenada no original] P10 Itapevi (item 1.2, p. 2); não inventada
+
+== Anexo 7: bases da Polícia Militar Rodoviária ==
+[pmrv] Sede 4ª Cia / BOP 280/1 – Barueri: (-23.505977, -46.855186), p. 12
+[pmrv] BOP 280/2 – Araçariguama: (-23.45823, -47.04653), p. 12
+[pmrv] BOP 270/1 – São Paulo: (-23.58516, -46.76394), p. 12
+[pmrv] BOP 270/2 – Cotia: (-23.604836, -46.945549), p. 12
+Bases da PM Rodoviária: 4 marcadores para 5 linhas da tabela
+
+== Contagem por camada (feições de pontos) ==
+Anexo 2 / existente: 5 pontos
+Anexo 2 / remanescente: 2 pontos
+Anexo 2 / devolvido: 70 pontos
+Anexo 4 / portico: 13 pontos
+Anexo 7 / pmrv: 4 pontos
+
+== Alertas de coordenada fora da caixa (lat -24.2 a -23.2, lon -47.5 a -46.4) ==
+Nenhum.
+
+== Mapas com o contrato sobre o traçado OSM ==
+Trechos devolvidos: 34 nomes; 23 com traçado OSM aceito; 11 só com início e fim
+[tabela] anexo-02-sistema-rodoviario-t3 (p. 21): 3 faixas, 1 linhas rotuladas -> anexo-02-sistema-rodoviario-t3-trechos.htm
+[tabela] anexo-04-estrutura-tarifaria-t3 (p. 6): 3 faixas, 3 linhas rotuladas -> anexo-04-estrutura-tarifaria-t3-trechos.htm
+[tabela] anexo-04-estrutura-tarifaria-t4 (p. 6): 12 faixas, 12 linhas rotuladas -> anexo-04-estrutura-tarifaria-t4-trechos.htm
+[tabela] apendice-i-adequacoes-geometricas-t1 (p. 5): 6 faixas, 3 linhas rotuladas -> apendice-i-adequacoes-geometricas-t1-trechos.htm
+Página: margem máxima 715 m, mediana 2 m em 266 posições; pares em atenção: 10
+
+Mapa trechos-km: 5749 feições; mapas-tabelas.json: 5 entradas
+Menções de km: 916; faixas únicas: 48; pontos únicos: 414
+Calibração e menções: veja dados/contrato/relatorio-calibracao-km.txt e dados/contrato/trechos-km.json

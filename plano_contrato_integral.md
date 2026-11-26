@@ -150,6 +150,8 @@ Converta do PDF com PyMuPDF (`get_text` por blocos e `find_tables`). Use o .txt 
 5. Links cruzados, termos no build e `mnrn/contrato/index.md` com a matriz de citações.
 6. Registros: `mnrn/index.md` e `mnrn/log.md`. Links a partir de `contrato-concessao-nova-raposo.md` e `prazos-e-obrigacoes-contratuais.md`. Nota no `AGENTS.md` sobre páginas geradas.
 
+Situação em 2026-11-26: etapas 0 a 3 concluídas. Etapa 5: links cruzados e termos no build concluídos; `mnrn/contrato/index.md` com a matriz de citações ainda não existe. Etapa 4 pendente. Etapa 6: `mnrn/index.md` (página inicial) e `mnrn/log.md` atualizados; `AGENTS.md` já descreve as páginas geradas. O Explorador do site ordena a pasta `contrato` (contrato integral, anexos, apêndices, demais documentos) por `sortFn` em `quartz.config.yaml`.
+
 Commit e push só com autorização do usuário.
 
 ## Verificação (em cada etapa)

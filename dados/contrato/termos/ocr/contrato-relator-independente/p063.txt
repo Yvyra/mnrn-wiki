@@ -1,0 +1,115 @@
+Página
+
+000005/000008
+
+Registro Nº
+3.727.808
+
+14/11/2023
+
+Protocolo nº 3.751.816 de 09/11/2023 às 08:36:22h: Documento registrado eletronicamente para fins de
+publicidade e/ou eficácia contra terceiros sob nº 3.727.808 em 14/11/2023 neste 1º Oficial de Registro de Títulos
+e Documentos da Comarca de São Paulo. Assinado digitalmente por Adriana Araujo Paulo Rego - Escrevente
+Autorizado.
+
+Oficial | Estado [ Secretaria Fazenda [| ReeCivil | Tustiça | MPúblico |] ISS [Condução | Despesas | Total
+
+RS 100,08 | R$ 28,50 | RS 19,48 | R$ 5,28 | RS 6,84 | R$4,82 | R$ 2,09 | R$ 0.00 | R$ 0,00 | RS 167,09
+
+DocuSign Envelope ID: DSD49CE4-ED40-495B-8CD2-4244A2EC263F
+
+CLÁU
+
+“=
+
+EeCORODOVIAS
+
+SULA OITAVA - NOTIFICAÇÃO E COOPERAÇÃO EM CASO DE VIOLAÇÃO OU RISCO DE
+
+VIOLAÇÃO DOS DADOS E SISTEMA DE INFORMAÇÃO
+
+8.1, Notificação. Imediatamente após tomar ciência ou suspeitar razoavelmente de qualquer Incidente
+de Segurança que possa comprometer a integridade, confidencialidade e/ou disponibilidade de
+qualquer Dado da ECORODOVIAS, o PRESTADOR DE SERVIÇOS deverá notificar a
+ECORODOVIAS, por escrito, sobre tal fato. Referida notificação deverá, no mínimo:
+
+9)
+
+informar data e hora do Incidente de Segurança e da ciência pelo PRESTADOR DE
+SERVIÇOS;
+
+descrever a natureza dos Dados afetados;
+
+informar as medidas técnicas e de segurança utilizadas para a proteção dos Dados da
+ECORODOVIAS;
+
+comunicar o nome e os detalhes de contato da pessoa responsável por segurança da
+informação no PRESTADOR DE SERVIÇOS;
+
+descrever as prováveis consequências e riscos relacionados ao Incidente de Segurança;
+descrever as medidas adotadas ou propostas a serem adotadas para solucionar o Incidente de
+Segurança;
+
+descrever as medidas que foram ou serão tomadas para reverter ou mitigar os efeitos das
+perdas relacionadas ao Incidente de Segurança; e
+
+os motivos da demora, no caso de a comunicação não ter ocorrido dentro do prazo previsto
+nessa cláusula, sem prejuizo de incorrer nas penalidades contratuais por inadimplemento de
+seus termos.
+
+8.1.1. Na hipótese de o PRESTADOR DE SERVIÇOS não dispor da integralidade das
+informações elencadas na cláusula acima no momento do envio da notificação, deverá transmiti-
+las gradualmente, comprometendo-se a enviar informações completas no prazo limite de 10 (dez)
+dias.
+
+8.1.2. O PRESTADOR DE SERVIÇOS não deve informar terceiros sem antes obter autorização
+prévia, por escrito, da ECORODOVIAS, a menos que seja exigida notificação pela legislação a
+qualo PRESTADOR DE SERVIÇOS esteja sujeito. Nesse caso, o PRESTADOR DE SERVIÇOS
+deverá, na máxima extensão permitida pela legislação aplicável, informar a ECORODOVIAS
+sobre tal requisito legal, fornecer uma cópia da(s) notificação(ões) proposta(s) e considerar os
+comentários feitos pela ECORODOVIAS, antes de notificar a quaisquer terceiros sobre o
+Incidente de Segurança.
+
+8.1.3. Se o PRESTADOR DE SERVIÇOS incorrer em custos, diretos ou indiretos, em razão do
+Incidente de Segurança, incluindo investigar, remediar e mitigar o seu impacto, o PRESTADOR
+DE SERVIÇOS concorda em reembolsar a ECORODOVIAS dos respectivos custos. Mediante
+correção satisfatória do Incidente de Segurança, o PRESTADOR DE SERVIÇOS concorda em
+tomar ações razoavelmente necessárias para evitar nova ocorrência, e fornecerá declarações
+escritas para a ECORODOVIAS sobre as medidas apropriadas que foram tomadas para proteger
+o PRESTADOR DE SERVIÇOS contra a ameaça de uma ocorrência de fato similar.
+
+8.1.4. Para os Incidentes de Segurança que tenham sido causados em decorrência de ação ou
+omissão do PRESTADOR DE SERVIÇOS ou de seus subcontratados, este sera responsável por
+eventuais sanções aplicadas pelas autoridades competentes, sem prejuízo das demais
+disposições legais e contratuais aplicáveis.
+
+8.2. Cooperação. O PRESTADOR DE SERVIÇOS deverá cooperar com a ECORODOVIAS e adotar
+as medidas razoáveis, conforme as instruções da ECORODOVIAS para auxiliar na investigação,
+
+mitiga
+invest
+
+ção e correção de cada Incidente de Segurança, permitindo à ECORODOVIAS (i) realizar uma
+igação completa sobre o Incidente de Segurança, (ii) formular uma resposta correta e adotar
+
+medidas adicionais adequadas em relação ao Incidente de Segurança, a fim de atender a qualquer
+
+reguis
+
+ito da legislação aplicável.
+
+8.2.1. As Partes concordam em coordenar e cooperar de boa-fé no desenvolvimento do conteúdo
+de quaisquer declarações públicas relacionadas ou de quaisquer avisos necessários para
+terceiros afetados pelo Incidente de Segurança. Cabe à ECORODOVIAS determinar a estratégia
+acerca das medidas a serem adotadas, providenciando, quando aplicável: (|) a notificação de
+autoridade competente; (ii) a adoção, em colaboração com o PRESTADOR DE SERVIÇOS de
+
+URI
+
+vAIDADO
+
+Etas
+
+Pagina 4 de 5 cre
+Erg
+

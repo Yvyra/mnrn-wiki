@@ -1,0 +1,16 @@
+token colado descartado: 2A
+token colado descartado: CENTRALIZADORA2
+nota de rodapé p.10: ...CENTRALIZADORA2 -> [^p10-1]
+nota de rodapé p.10: [^p10-1] = A periodicidade das movimentações poderá ser negociada entre as Partes
+original: número repetido; âncora c17-13 -> c17-13-4 (p.32)
+original: número repetido; âncora c17-14 -> c17-14-2 (p.32)
+original: número repetido; âncora c17-15 -> c17-15-2 (p.32)
+original: título em várias linhas separado em título 'ANEXO I – MODELO DE TERMO DE ADESÃO' e título do termo 'TERMO DE ADESÃO AO INSTRUMENTO PARTICULAR DE CONTRATO DE ADMINISTRAÇÃO DE CONTAS' (p.34)
+original: número repetido; âncora c1-1 -> c1-1-2 (p.35)
+original: número repetido; âncora c2-1 -> c2-1-2 (p.35)
+original: número repetido; âncora c2-2 -> c2-2-2 (p.35)
+original: número repetido; âncora c3-1 -> c3-1-3 (p.35)
+original: número repetido; âncora c4-1 -> c4-1-4 (p.35)
+original: número repetido; âncora c4-2 -> c4-2-2 (p.35)
+original: número repetido; âncora c4-3 -> c4-3-2 (p.35)
+dado pessoal omitido: 28

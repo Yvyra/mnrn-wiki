@@ -1,0 +1,54 @@
+{
+ "fonte": "apendice-a1-oac-sp-270",
+ "gerado_por": "scripts/contrato_fichas.py",
+ "pontos": [
+  {
+   "id": "a1-f223",
+   "rodovia": "SP-270",
+   "km": 16.36,
+   "km_fim": null,
+   "sentido": "T",
+   "lat": -23.573568,
+   "lon": -46.713778,
+   "pagina": 223,
+   "ancora": "^f223",
+   "rotulo": "OAC GAC Dupla"
+  },
+  {
+   "id": "a1-f225",
+   "rodovia": "SP-270",
+   "km": 19.37,
+   "km_fim": null,
+   "sentido": "T",
+   "lat": -23.591542,
+   "lon": -46.798971,
+   "pagina": 225,
+   "ancora": "^f225",
+   "rotulo": "OAC BSCC"
+  },
+  {
+   "id": "a1-f227",
+   "rodovia": "SP-270",
+   "km": 20.85,
+   "km_fim": null,
+   "sentido": "T",
+   "lat": -23.59085,
+   "lon": -46.813578,
+   "pagina": 227,
+   "ancora": "^f227",
+   "rotulo": "OAC BDTC"
+  },
+  {
+   "id": "a1-f229",
+   "rodovia": "SP-270",
+   "km": 26.36,
+   "km_fim": null,
+   "sentido": "T",
+   "lat": -23.597018,
+   "lon": -46.860255,
+   "pagina": 229,
+   "ancora": "^f229",
+   "rotulo": "OAC BSCC"
+  }
+ ]
+}

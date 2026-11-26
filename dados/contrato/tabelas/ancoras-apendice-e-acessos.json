@@ -1,0 +1,29 @@
+{
+ "ancoras": {
+  "pg2": "pg. 2",
+  "pg3": "pg. 3",
+  "pg4": "pg. 4",
+  "pg5": "pg. 5",
+  "pg6": "pg. 6",
+  "pg7": "pg. 7",
+  "pg8": "pg. 8",
+  "pg9": "pg. 9",
+  "pg10": "pg. 10",
+  "pg11": "pg. 11",
+  "pg12": "pg. 12",
+  "pg13": "pg. 13",
+  "pg14": "pg. 14",
+  "pg15": "pg. 15",
+  "pg16": "pg. 16",
+  "pg1": "pg. 1"
+ },
+ "clausulas": {},
+ "titulos": {
+  "municipal": "Municipal",
+  "sp-029": "SP-029",
+  "sp-270": "SP-270",
+  "sp-280": "SP-280",
+  "marg-spm_270_1": "MARG SPM_270_1",
+  "marg-spm_280-e": "MARG SPM_280 E"
+ }
+}

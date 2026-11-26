@@ -1,0 +1,81 @@
+Página Protocolo nº 3.751.816 de 09/11/2023 às 08:36:22h: Documento registrado eletronicamente para fins de
+000003/000008 publicidade e/ou eficácia contra terceiros sob nº 3.727.808 em 14/11/2023 neste 1º Oficial de Registro de Títulos
+e Documentos da Comarca de São Paulo. Assinado digitalmente por Adriana Araujo Paulo Rego - Escrevente
+
+j Autorizado.
+Registro Nº
+3.727.808
+14/11/2023 Oficial | Estado [ Secretaria Fazenda [| ReeCivil | Tustiça | MPúblico |] ISS [Condução | Despesas | Total
+
+RS 100,08 | R$ 28,50 | RS 19,48 | R$ 5,28 | RS 6,84 | R$4,82 | R$ 2,09 | R$ 0.00 | R$ 0,00 | RS 167,09
+
+DocuSign Envelope ID: DSD49CE4-ED40-495B-8CD2-4244A2EC263F
+
+“=
+
+EeCORODOVIAS
+CLÁUSULA SEGUNDA - SEGURANÇA DO SISTEMA DE INFORMAÇÃO DA ECORODOVIAS
+
+2.1. O PRESTADOR DE SERVIÇOS, neste ato, declara e garante que irá implementar as melhores
+práticas e todas as medidas técnicas e organizacionais apropriadas e úteis para preservar a Segurança
+do Sistema de Informação da ECORODOVIAS de acordo com o Estado da Arte. O PRESTADOR DE
+SERVIÇOS também se compromete a testar, analisar e avaliar regularmente a eficácia dessas
+medidas, devendo observar os seguintes itens:
+
+(1) seguir as melhores práticas de acordo com o Estado da Arte, devendo implementar
+todas as medidas necessárias para a Segurança do Sistema de Informação em
+decorrência do Contrato;
+
+(ii) adotar as medidas necessárias para permitir o acesso ao Sistema de Informação da
+ECORODOVIAS e aos Dados da ECORODOVIAS apenas a pessoas devidamente
+autorizadas para quem tal acesso é necessário, devendo observar as regras de menor
+privilégio e necessidade de conhecimento; e
+
+(iii) implementar recursos, precauções e procedimentos adequados e atualizados
+destinados a prevenir, não introduzir e/ou destruir qualquer vírus, malware ou outro
+código ou agente nocivo ou tecnologia nociva que infecte ou afete, ou possa infectar
+ou possa afetar, o Sistema de Informação da ECORODOVIAS e os Dados da
+ECORODOVIAS.
+
+2.2. Em qualquer caso, o PRESTADOR DE SERVIÇOS compromete-se a notificar, por escrito e com
+antecedência mínima de 48 (quarenta e oito) horas, a ECORODOVIAS antes de qualquer alteração
+nos meios e medidas que pretenda implementar relativamente à Segurança do Sistema da Informação
+da ECORODOVIAS. Após a referida notificação, caso a ECORODOVIAS não se manifeste no prazo
+mencionado, o PRESTADOR DE SERVIÇOS poderá substituir tais meios e medidas de Segurança por
+medidas de desempenho equivalente ou superior.
+
+CLÁUSULA TERCEIRA - SEGURANÇA DOS DADOS DA ECORODOVIAS
+
+3.1. O PRESTADOR DE SERVIÇOS deverá garantir a segurança dos Dados da ECORODOVIAS
+desde o momento em que tiver acesso a eles até a devolução ou descarte em definitivo, ou seja, O
+PRESTADOR DE SERVIÇOS deverá garantir a disponibilidade, autenticidade, integridade ou
+confidencialidade de acordo com o Estado da Arte. Os Dados da ECORODOVIAS permanecerão
+sempre sob propriedade da ECORODOVIAS e o PRESTADOR DE SERVIÇOS não adquirirá nenhum
+direito ou interesse sobre eles,
+
+3.2. O previsto no item 3.1 acima aplica-se aos Dados da ECORODOVIAS integrados, armazenados
+ou processados no Sistema da Informação da ECORODOVIAS ou do PRESTADOR DE SERVIÇOS e,
+de forma mais geral, a todos os Dados da ECORODOVIAS aos quais o PRESTADOR DE SERVIÇOS
+possa ter acesso.
+
+CLÁUSULA QUARTA - SEGURANÇA NO ACESSO OU TROCA COM O SISTEMA DE
+INFORMAÇÃO DA ECORODOVIAS
+
+4.1. O PRESTADOR DE SERVIÇOS está vinculado a uma obrigação geral de Segurança no acesso
+(direto ou não) ao Sistema de Informação da ECORODOVIAS, ou na interface ou interligação de um
+sistema de informação com o Sistema de Informação da ECORODOVIAS. O PRESTADOR DE
+SERVIÇOS garante à ECORODOVIAS que tal acesso, interface e interconexão não afetarão
+adversamente a Segurança e/ou desempenho do Sistema de Informação da ECORODOVIAS ou a
+Segurança dos Dados da ECORODOVIAS (conforme requisitos de disponibilidade, autenticidade,
+integridade ou confidencialidade). O PRESTADOR DE SERVIÇOS deve cumprir quaisquer requisitos
+específicos relacionados ao processamento dos Dados da ECORODOVIAS e do Sistema de
+Informação da ECORODOVIAS, conforme solicitado pela ECORODOVIAS ou determinado pela
+legislação e/ou regulamentos aplicáveis.
+
+4.2. À ECORODOVIAS mantém o controle sobre a gestão dos direitos lógicos de acesso aos seus
+Sistema de Informação, mesmo que tenha confiado ao PRESTADOR DE SERVIÇOS a exploração dos
+seus Sistema de Informação. Assim, o PRESTADOR DE SERVIÇOS é obrigado a aplicar
+rigorosamente as instruções da ECORODOVIAS relativamente às autorizações de acesso aos Sistema
+
+Página 2 de 5
+

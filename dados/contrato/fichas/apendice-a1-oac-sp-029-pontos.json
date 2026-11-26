@@ -1,0 +1,78 @@
+{
+ "fonte": "apendice-a1-oac-sp-029",
+ "gerado_por": "scripts/contrato_fichas.py",
+ "pontos": [
+  {
+   "id": "a1-f232",
+   "rodovia": "SP-029",
+   "km": 32.7,
+   "km_fim": null,
+   "sentido": "T",
+   "lat": -23.521586,
+   "lon": -46.929687,
+   "pagina": 232,
+   "ancora": "^f232",
+   "rotulo": "OAC BSTC"
+  },
+  {
+   "id": "a1-f234",
+   "rodovia": "SP-029",
+   "km": 34.94,
+   "km_fim": null,
+   "sentido": "T",
+   "lat": -23.534063,
+   "lon": -46.937943,
+   "pagina": 234,
+   "ancora": "^f234",
+   "rotulo": "OAC BDTC"
+  },
+  {
+   "id": "a1-f236",
+   "rodovia": "SP-029",
+   "km": 35.25,
+   "km_fim": null,
+   "sentido": "T",
+   "lat": -23.535886,
+   "lon": -46.939694,
+   "pagina": 236,
+   "ancora": "^f236",
+   "rotulo": "OAC BDTC"
+  },
+  {
+   "id": "a1-f238",
+   "rodovia": "SP-029",
+   "km": 37.6,
+   "km_fim": null,
+   "sentido": "T",
+   "lat": -23.549931,
+   "lon": -46.938244,
+   "pagina": 238,
+   "ancora": "^f238",
+   "rotulo": "OAC BSCC e BDTM"
+  },
+  {
+   "id": "a1-f240",
+   "rodovia": "SP-029",
+   "km": 38.0,
+   "km_fim": null,
+   "sentido": "T",
+   "lat": -23.552103,
+   "lon": -46.936894,
+   "pagina": 240,
+   "ancora": "^f240",
+   "rotulo": "OAC Canalização fechada"
+  },
+  {
+   "id": "a1-f242",
+   "rodovia": "SP-029",
+   "km": 38.8,
+   "km_fim": null,
+   "sentido": "T",
+   "lat": -23.563765,
+   "lon": -46.928392,
+   "pagina": 242,
+   "ancora": "^f242",
+   "rotulo": "OAC BSCC"
+  }
+ ]
+}

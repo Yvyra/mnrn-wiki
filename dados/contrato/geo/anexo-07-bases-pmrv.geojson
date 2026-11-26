@@ -1,0 +1,101 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-07-servicos-correspondentes-a-funcoes-de-ampliacao",
+    "camada": "pmrv",
+    "rotulo": "Sede 4ª Cia / BOP 280/1 – Barueri",
+    "pagina": 12,
+    "papel": "base",
+    "prec": {
+     "tipo": "graus",
+     "casas": 6,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "6 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.855186,
+     -23.505977
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-07-servicos-correspondentes-a-funcoes-de-ampliacao",
+    "camada": "pmrv",
+    "rotulo": "BOP 280/2 – Araçariguama",
+    "pagina": 12,
+    "papel": "base",
+    "prec": {
+     "tipo": "graus",
+     "casas": 5,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "5 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -47.04653,
+     -23.45823
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-07-servicos-correspondentes-a-funcoes-de-ampliacao",
+    "camada": "pmrv",
+    "rotulo": "BOP 270/1 – São Paulo",
+    "pagina": 12,
+    "papel": "base",
+    "prec": {
+     "tipo": "graus",
+     "casas": 5,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "5 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.76394,
+     -23.58516
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-07-servicos-correspondentes-a-funcoes-de-ampliacao",
+    "camada": "pmrv",
+    "rotulo": "BOP 270/2 – Cotia",
+    "pagina": 12,
+    "papel": "base",
+    "prec": {
+     "tipo": "graus",
+     "casas": 6,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "6 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.945549,
+     -23.604836
+    ]
+   }
+  }
+ ]
+}

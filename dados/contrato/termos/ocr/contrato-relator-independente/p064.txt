@@ -1,0 +1,85 @@
+Página Protocolo nº 3.751.816 de 09/11/2023 às 08:36:22h: Documento registrado eletronicamente para fins de
+000006/000008 publicidade e/ou eficácia contra terceiros sob nº 3.727.808 em 14/11/2023 neste 1º Oficial de Registro de Títulos
+e Documentos da Comarca de São Paulo. Assinado digitalmente por Adriana Araujo Paulo Rego - Escrevente
+
+j Autorizado.
+Registro Nº
+3.727.808
+14/11/2023 Oficial | Estado [ Secretaria Fazenda [| ReeCivil | Tustiça | MPúblico |] ISS [Condução | Despesas | Total
+
+RS 100,08 | R$ 28,50 | RS 19,48 | R$ 5,28 | RS 6,84 | R$4,82 | R$ 2,09 | R$ 0.00 | R$ 0,00 | RS 167,09
+
+DocuSign Envelope ID: DSD49CE4-ED40-495B-8CD2-4244A2EC263F
+
+“=
+
+EeCORODOVIAS
+
+um plano de ação que pondere os fatores que levaram à causa do Incidente de Segurança e
+aplique medidas que visem garantir a não recorrência de Incidentes da mesma natureza.
+
+CLÁUSULA NONA - SUBCONTRATAÇÃO
+
+9.1. O PRESTADOR DE SERVIÇOS deve garantir que todos os seus subcontratados, prestadores de
+serviços e parceiros (doravante denominados "Parceiro(s)") forneçam garantias suficientes quanto à
+implementação de medidas técnicas e organizacionais adequadas para a Segurança de seu Sistema
+de Informação e Dados, impondo-lhes compromissos e obrigações equivalentes às constantes nesse
+ANEXO e no Contrato. Caso um Parceiro do Prestador de Serviços não cumpra com suas obrigações
+de Segurança, o Prestador permanecerá totalmente responsável perante a ECORODOVIAS.
+
+9.2. O Prestador de Serviços só pode conceder aos seus Parceiros acesso aos Sl do Cliente e aos
+Dados do Cliente após obter a permissão prévia por escrito e especifica do Cliente.
+
+CLÁUSULA DÉCIMA — VIOLAÇÕES E RESPONSABILIDADE PELA SEGURANÇA
+
+10.1. O PRESTADOR DE SERVIÇOS cumprirá todos os compromissos previstos no presente ANEXO
+durante a vigência do Contrato e dos Serviços e até o termo das operações de restituição e destruição
+previstas nesse ANEXO.
+
+10.2. Violações. O cumprimento, pelo PRESTADOR DE SERVIÇOS, das obrigações previstas nesse
+ANEXO é essencial para a ECORODOVIAS. Portanto, o Contrato poderá ser rescindido imediatamente
+pela ECORODOVIAS, caso o PRESTADOR DE SERVIÇOS não cumpra suas obrigações nos termos
+do presente ANEXO. A rescisão entrará em vigor, caso o PRESTADOR DE SERVIÇOS não regularize
+suas obrigações, depois de ter recebido uma notificação formal enviada pela ECORODOVIAS
+concedendo-lhe o prazo de 10 (dez) dias para regularizar suas obrigações.
+
+10.3. Responsabilidade. O PRESTADOR DE SERVIÇOS será responsável por qualquer perda ou
+dano direto e/ou indireto sofrido pela ECORODOVIAS como resultado de uma violação pelo
+PRESTADOR DE SERVIÇOS, sua Equipe ou um de seus Parceiros de toda ou parte de suas
+obrigações de Segurança previstas nesse ANEXO, em particular, aqueles sofridos pela
+ECORODOVIAS como resultado de uma violação do Sistema de Informação da ECORODOVIAS ou
+dos Dados da ECORODOVIAS.
+
+CLÁUSULA DÉCIMA PRIMEIRA - AUDITORIA
+
+11,1. Além das varreduras e testes que a ECORODOVIAS está autorizada a realizar de acordo com o
+presente ANEXO, a ECORODOVIAS pode realizar ou solicitar a terceiros que realizem auditorias ou
+inspeções e realizar ou solicitar a terceiros para realizar todas as verificações que considere úteis, 1
+(uma) vez por ano, em particular com o objetivo de garantir que o PRESTADOR DE SERVIÇOS cumpra
+suas obrigações de Segurança e confidencialidade. A ECORODOVIAS ou o terceiro designado pode
+realizar quaisquer verificações úteis com a Equipe do PRESTADOR DE SERVIÇOS ou um Parceiro
+encarregado de realizar as obrigações do PRESTADOR DE SERVIÇOS.
+
+11.2. O PRESTADOR DE SERVIÇOS deve cooperar ativamente com a ECORODOVIAS, ou o terceiro
+designado pela ECORODOVIAS, sem nenhum custo para a ECORODOVIAS, e deve garantir a
+cooperação de sua Equipe e Parceiros.
+
+11.3. Se forem revelados riscos à Segurança do Sistema de Informação da ECORODOVIAS ou dos
+Dados da ECORODOVIAS ou uma violação pelo PRESTADOR DE SERVIÇOS ou um de seus
+Parceiros, o PRESTADOR DE SERVIÇOS tomará todas as medidas apropriadas para remediar a
+situação sem demora, às suas próprias custas, se necessário, de acordo com as instruções que lhe
+forem dadas pela ECORODOVIAS.
+
+11.4. O PRESTADOR DE SERVIÇOS garante verificar regularmente, e pelo menos 1 (uma) vez por
+ano, o cumprimento e suficiência das medidas de Segurança técnicas e organizacionais implementadas
+e poder demonstrar a sua eficácia e eficiência, bem como o cumprimento das obrigações estabelecidas
+no presente ANEXO. A ECORODOVIAS poderá solicitar o Sumário Executivo dos resultados dessas
+verificações.
+
+DocuSigned by: RDI
+nr Co
+
+Página 5 de 5 Hestiralio ves
+
+E4CSCASFROAFASS. ori
+

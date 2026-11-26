@@ -1,0 +1,20 @@
+{
+ "ancoras": {
+  "i1": "item 1",
+  "i1-a": "alínea a do item i1",
+  "i1-b": "alínea b do item i1",
+  "i1-c": "alínea c do item i1",
+  "i1-d": "alínea d do item i1",
+  "i1-e": "alínea e do item i1",
+  "i1-a-2": "alínea a do item i1",
+  "i1-b-2": "alínea b do item i1",
+  "pg1": "pg. 1",
+  "pg2": "pg. 2",
+  "pg3": "pg. 3",
+  "pg4": "pg. 4",
+  "pg5": "pg. 5",
+  "pg6": "pg. 6",
+  "pg7": "pg. 7"
+ },
+ "clausulas": {}
+}

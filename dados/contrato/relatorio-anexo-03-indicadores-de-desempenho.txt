@@ -1,0 +1,46 @@
+tabela p.6: 18 linhas do PDF juntadas em 8 pelas réguas pretas (célula de várias linhas de texto)
+tabela p.6: 18x8 | ['Tema', 'Peso Tema', 'Indicador']
+tabela p.7: 10x8 | ['3. Meio Ambiente', '8,0%', '3.1']
+tabela p.8: 4x8 | ['', '', '6.2']
+fórmula recortada: anexo-03-indicadores-de-desempenho-p8-f1.png | 𝑁𝑇𝑡𝑟𝑖𝑚𝑒𝑠𝑡𝑟𝑒= ∑( ∑𝑁𝐼𝐷𝑛 𝑛 𝑁 ∙𝑝𝑒𝑠𝑜𝑖) 𝐼
+fórmula recortada: anexo-03-indicadores-de-desempenho-p9-f1.png | 𝐶𝑆𝑃𝑡𝑟𝑖𝑚𝑒𝑠𝑡𝑟𝑒= ∑(𝑁𝑇𝑡𝑟𝑖𝑚𝑒𝑠𝑡𝑟𝑒∙𝑝𝑒𝑠𝑜𝑡) 𝑇
+fórmula recortada: anexo-03-indicadores-de-desempenho-p10-f1.png | 𝐼𝑄𝐷𝑎𝑛𝑜= ∑ (𝐶𝑆𝑃𝑗+ 𝐵𝐼𝑅𝑎𝑝) 𝑝 𝑗=1 𝑃
+tabela p.11: 8x2 | ['Pedestres', '']
+tabela p.11: 4x2 | ['Ciclistas', '']
+tabela p.12: 3x2 | ['121%-130%', '0,015']
+tabela p.12: 7x2 | ['Motocicletas', '']
+tabela p.12: 7x2 | ['Veículos', '']
+token colado descartado: 1Os
+token colado descartado: 2Conforme
+token colado descartado: 3No
+token colado descartado: 4No
+token colado descartado: 5Conforme
+token colado descartado: 6No
+token colado descartado: 7No
+imagem extraída: anexo-03-indicadores-de-desempenho-p8-f1.png (5 KB)
+imagem extraída: anexo-03-indicadores-de-desempenho-p9-f1.png (4 KB)
+imagem extraída: anexo-03-indicadores-de-desempenho-p10-f1.png (4 KB)
+nota de rodapé p.9: ...relatórios(1) -> [^p12-1]
+nota de rodapé p.10: ...DESEMPENHO(2) -> [^p13-1]
+nota de rodapé p.10: ...45(3) -> [^p13-2]
+nota de rodapé p.10: ...45(4) -> [^p13-3]
+nota de rodapé p.10: ...(5) -> [^p13-4]
+nota de rodapé p.10: ...(6) -> [^p13-5]
+nota de rodapé p.10: ...(7) -> [^p13-6]
+nota de rodapé p.12: [^p12-1] = Os resultados e relatórios não são vinculantes para a fiscalização, de
+nota de rodapé p.13: [^p13-1] = Conforme detalhamento nas fichas que compõem o APÊNDICE C, estes Indic
+nota de rodapé p.13: [^p13-2] = No penúltimo mês do quarto Relatório Trimestral de Apuração do CSP, de
+nota de rodapé p.13: [^p13-3] = No último mês do quarto Relatório Trimestral de Apuração do CSP, dentr
+nota de rodapé p.13: [^p13-4] = Conforme detalhamento nas fichas que compõem o APÊNDICE C, estes Indic
+nota de rodapé p.13: [^p13-5] = No penúltimo mês do quarto Relatório Trimestral de Apuração do CSP, de
+nota de rodapé p.13: [^p13-6] = No último mês do quarto Relatório Trimestral de Apuração do CSP, dentr
+original: número repetido; âncora i1-2-i -> i1-2-i-2 (p.3)
+original: número repetido; âncora i1-2-i-a -> i1-2-i-a-2 (p.3)
+original: número repetido; âncora i1-2-i-b -> i1-2-i-b-2 (p.3)
+original: número repetido; âncora i1-2-ii -> i1-2-ii-2 (p.3)
+original: número repetido; âncora i1-2-ii-a -> i1-2-ii-a-2 (p.3)
+original: número repetido; âncora i1-2-ii-b -> i1-2-ii-b-2 (p.3)
+tabela p.11: linha 3 junta-se à linha de cima (continuação do texto do cabeçalho)
+tabela p.11: linha 3 junta-se à linha de cima (continuação do texto do cabeçalho)
+tabela p.12: linha 3 junta-se à linha de cima (continuação do texto do cabeçalho)
+tabela p.12: linha 3 junta-se à linha de cima (continuação do texto do cabeçalho)

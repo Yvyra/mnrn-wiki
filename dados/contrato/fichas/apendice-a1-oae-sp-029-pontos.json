@@ -1,0 +1,66 @@
+{
+ "fonte": "apendice-a1-oae-sp-029",
+ "gerado_por": "scripts/contrato_fichas.py",
+ "pontos": [
+  {
+   "id": "a1-f200",
+   "rodovia": "SP-029",
+   "km": 32.4,
+   "km_fim": null,
+   "sentido": "N/S",
+   "lat": -23.519011,
+   "lon": -46.92857,
+   "pagina": 200,
+   "ancora": "^f200",
+   "rotulo": "OAE Viaduto Y entroncamento Via de Acesso João de Góes"
+  },
+  {
+   "id": "a1-f203",
+   "rodovia": "SP-029",
+   "km": 35.97,
+   "km_fim": null,
+   "sentido": "N/S",
+   "lat": -23.538761,
+   "lon": -46.934317,
+   "pagina": 203,
+   "ancora": "^f203",
+   "rotulo": "OAE Ponte sobre Córrego Paim"
+  },
+  {
+   "id": "a1-f205",
+   "rodovia": "SP-029",
+   "km": 36.23,
+   "km_fim": null,
+   "sentido": "N/S",
+   "lat": null,
+   "lon": null,
+   "pagina": 205,
+   "ancora": "^f205",
+   "rotulo": "OAE Ponte sobre Córrego"
+  },
+  {
+   "id": "a1-f208",
+   "rodovia": "SP-029",
+   "km": 36.43,
+   "km_fim": null,
+   "sentido": "N/S",
+   "lat": -23.544384,
+   "lon": -46.933512,
+   "pagina": 208,
+   "ancora": "^f208",
+   "rotulo": "OAE Viaduto sobre Ferrovia (Viaduto José dos Santos Novaes)"
+  },
+  {
+   "id": "a1-f211",
+   "rodovia": "SP-029",
+   "km": 37.5,
+   "km_fim": null,
+   "sentido": "T",
+   "lat": null,
+   "lon": null,
+   "pagina": 211,
+   "ancora": "^f211",
+   "rotulo": "OAE Ponte sobre Córrego Paim"
+  }
+ ]
+}

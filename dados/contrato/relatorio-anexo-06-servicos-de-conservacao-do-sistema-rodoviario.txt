@@ -1,0 +1,37 @@
+tabela p.9: 50x14 | ['Descrição Atividades', 'Mês Limite para Conclusão da Atividade', 'Mês de Operação']
+tabela p.10: 25x14 | ['Descrição Atividades', 'Mês Limite para Conclusão da Atividade', 'Mês de Operação']
+tabela p.10: 22x8 | ['Descrição Atividades', 'Mês Limite para Conclusão da Atividade', 'Mês de Operação']
+tabela p.11: 27x8 | ['Descrição Atividades', 'Mês Limite para Conclusão da Atividade', 'Mês de Operação']
+tabela p.33: 5x5 | ['Velocidade da via', '', 'Índice mínimo de']
+tabela p.68 #0 ignorada: cabeçalho de página em moldura (Anexo 6 – Lote Nova Raposo Folha 68 de 113)
+tabela p.68: 26x19 | ['Parâmetros de Desempenho de Pavimento - Rodovias Troncais (SPs, SPIs, SPAs) e Vias Marginais', '', '']
+tabela p.69: 9x17 | ['Parâmetros de Desempenho de Pavimento - Rodovias Troncais (SPs, SPIs, SPAs) e Vias Marginais', '', '']
+tabela p.70: 50x3 | ['Parâmetros de Desempenho de Pavimentos - Ramos e Dispositivos', '', '']
+tabela p.71: 7x3 | ['Periodicidade do controle dos parâmetros mínimos exigidos', 'Do 1º ao 20º', 'Do 21º ao 30º']
+tabela p.94: 6x3 | ['Evento Climático', 'Potencial risco físico associado*', 'Possível medida de adaptação']
+tabela p.111: 11x5 | ['ATIVIDADE', '', 'ITEM DO']
+tabela p.112: 19x5 | ['ATIVIDADE', '', 'ITEM DO']
+tabela p.113: 6x5 | ['ATIVIDADE', '', 'ITEM DO']
+cabeçalho repetido descartado (p.10): Descrição Atividades | Mês Limite para Conclusão da Atividade | Mês de Operação | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12
+cabeçalho repetido descartado (p.11): Descrição Atividades | Mês Limite para Conclusão da Atividade | Mês de Operação | 1 | 2 | 3 | 4 | 5 | 6
+cabeçalho repetido descartado (p.112): ATIVIDADE | ITEM DO | PRAZO | ANEXO
+cabeçalho repetido descartado (p.113): ATIVIDADE | ITEM DO | PRAZO | ANEXO
+tabela p.33: coluna 2 é uma fita de 6 pt: juntada à coluna 3
+tabela p.33: linha 2 junta-se à linha de cima (continuação do texto do cabeçalho)
+tabela p.68: coluna 1 é uma fita de 5 pt: juntada à coluna 2
+tabela p.68: coluna 2 é uma fita de 6 pt: juntada à coluna 3
+tabela p.68: coluna 3 é uma fita de 5 pt: juntada à coluna 4
+tabela p.68: coluna 4 é uma fita de 5 pt: juntada à coluna 5
+tabela p.68: coluna 5 é uma fita de 6 pt: juntada à coluna 6
+tabela p.68: coluna 6 é uma fita de 6 pt: juntada à coluna 7
+tabela p.68: linha 5 junta-se à linha de cima (continuação do texto do cabeçalho)
+tabela p.68: linha 5 junta-se à linha de cima (continuação do texto do cabeçalho)
+tabela p.69: coluna 2 é uma fita de 6 pt: juntada à coluna 3
+tabela p.69: coluna 4 é uma fita de 5 pt: juntada à coluna 5
+tabela p.69: coluna 5 é uma fita de 6 pt: juntada à coluna 6
+tabela p.69: coluna 6 é uma fita de 5 pt: juntada à coluna 7
+tabela p.69: linha 5 junta-se à linha de cima (continuação do texto do cabeçalho)
+tabela p.69: linha 5 junta-se à linha de cima (continuação do texto do cabeçalho)
+tabela p.70: linha 2 é subcabeçalho: mantida como linha de dados em negrito
+tabela p.111: coluna 2 é uma fita de 5 pt: juntada à coluna 3
+tabela p.111: linha 2 junta-se à linha de cima (continuação do texto do cabeçalho)

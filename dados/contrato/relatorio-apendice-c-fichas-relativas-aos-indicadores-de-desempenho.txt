@@ -1,0 +1,77 @@
+tabela p.2: 4x5 | ['Indicador', '1.1', 'Indicador de Conformidade da Atualização Periódica do Sistema de Gerenciamento de Pavimentos (ICASGP)']
+tabela p.2: 5x3 | ['Fórmula do Indicador', 'Faixas de performance', '']
+tabela p.5: 4x5 | ['Indicador', '1.2', 'Indicador das Condições de Conforto do Pavimento (ICCP)']
+tabela p.5: 9x7 | ['Fórmula do Indicador', 'Faixas de performance', 'Nota']
+token colado descartado: 1Deverão
+fórmulas em células de tabela, mantidas como texto: p.5 (4 linhas)
+tabela p.6: 2x3 | ['', '80% ≤ ICCP < 85%', '0,4']
+tabela p.9: 4x5 | ['Indicador', '1.3', 'Indicador das Condições de Segurança do Pavimento (ICSP)']
+tabela p.9: 8x4 | ['Fórmula do Indicador', 'Faixas de performance', 'Nota']
+fórmulas em células de tabela, mantidas como texto: p.9 (4 linhas)
+tabela p.12: 4x5 | ['Indicador', '1.4', 'Indicador das Condições de Superfície do Pavimento (ICSPP)']
+tabela p.12: 10x5 | ['Fórmula do Indicador', 'Faixas de performance', 'Nota']
+fórmulas em células de tabela, mantidas como texto: p.12 (4 linhas)
+tabela p.16: 4x5 | ['Indicador', '2.1.', 'Indicador de Tempo de Chegada do Serviço de Guincho (ITCSG)']
+tabela p.16: 6x3 | ['Fórmula', 'Faixas de performance', 'Nota']
+fórmulas em células de tabela, mantidas como texto: p.16 (3 linhas)
+tabela p.18: 4x5 | ['Indicador', '2.2', 'Indicador de Tempo de Chegada do Serviço de Socorro Mecânico (ITCSM)']
+tabela p.18: 6x3 | ['Fórmula', 'Faixas de performance', 'Nota']
+fórmulas em células de tabela, mantidas como texto: p.18 (3 linhas)
+tabela p.20: 4x5 | ['Indicador', '2.3', 'Indicador de Tempo de Chegada dos Serviços de Atendimento Pré-Hospitalar (ITCSAPH)']
+tabela p.20: 6x3 | ['Fórmula', 'Faixa de performance', 'Nota']
+fórmulas em células de tabela, mantidas como texto: p.20 (3 linhas)
+tabela p.22: 3x5 | ['Indicador', '3.1', 'Indicador Socioambiental: Recuperação de Não Conformidades Ambientais (ISA)']
+tabela p.22: 5x3 | ['Fórmula:', 'Faixa de performance', 'Nota']
+fórmulas em células de tabela, mantidas como texto: p.22 (4 linhas)
+tabela p.24: 4x5 | ['Indicador', '4.1', 'Indicador de Conformidade dos Programas de Conservação de Rotina (ICPCR)']
+tabela p.24: 10x5 | ['Fórmula: Índice de Conservação de Rotina de', '', '']
+fórmulas em células de tabela, mantidas como texto: p.24 (3 linhas)
+tabela p.25: 10x5 | ['Fórmula: Índice de Conservação de Rotina de Faixa de', '', '']
+fórmulas em células de tabela, mantidas como texto: p.25 (3 linhas)
+tabela p.26: 10x5 | ['Fórmula: Índice de Conservação de Rotina de', '', '']
+fórmulas em células de tabela, mantidas como texto: p.26 (3 linhas)
+tabela p.27: 10x5 | ['Fórmula: Índice de Conservação de Rotina de', '', '']
+fórmulas em células de tabela, mantidas como texto: p.27 (3 linhas)
+tabela p.28: 10x5 | ['Fórmula: Índice de Conservação de Rotina de', '', '']
+fórmulas em células de tabela, mantidas como texto: p.28 (3 linhas)
+tabela p.29: 10x5 | ['Fórmula: Índice de Conservação de Rotina de Prédios', '', '']
+fórmulas em células de tabela, mantidas como texto: p.29 (3 linhas)
+tabela p.30: 10x5 | ['Fórmula: Índice de Conservação de Rotina de', '', '']
+fórmula recortada: apendice-c-fichas-relativas-aos-indicadores-de-desempenho-p30-f1.png | 𝑁𝑜𝑡𝑎 𝐹𝑖𝑛𝑎𝑙𝐼𝐶𝑃𝐶𝑅 = (𝑃𝑒𝑠𝑜𝐼𝐶𝑅𝑃 × 𝑁𝑜𝑡𝑎 𝑑𝑒 𝑃𝑒𝑟𝑓𝑜𝑟𝑚𝑎𝑛𝑐𝑒𝐼𝐶𝑅𝑃 ) + (𝑃𝑒𝑠𝑜𝐼𝐶𝑅𝐹𝐷 × 𝑁𝑜𝑡𝑎 𝑑𝑒 𝑃𝑒𝑟𝑓𝑜𝑟𝑚𝑎𝑛𝑐𝑒
+fórmulas em células de tabela, mantidas como texto: p.30 (3 linhas)
+tabela p.32: 4x5 | ['Indicador', '5.1', 'Indicador de Tempo de Atraso em Função de Intervenções (ITAFI)']
+tabela p.32: 8x3 | ['Fórmula: Índice de Tempo de Atraso em Função de Intervenções (por segmento', 'Faixas de performance', 'Nota']
+fórmula recortada: apendice-c-fichas-relativas-aos-indicadores-de-desempenho-p33-f1.png | 𝑁𝑜𝑡𝑎 𝐹𝑖𝑛𝑎𝑙𝐼𝑇𝐴𝐹𝐼 = ∑𝑛 𝑁𝑜𝑡𝑎𝑠 𝐼𝑇𝐴𝐹𝐼𝑃𝐼 𝑛
+tabela p.34: 3x5 | ['Indicador', '6.1', 'Indicador de Integridade e Conservação da Sinalização Vertical (IICSV)']
+tabela p.34: 6x3 | ['Fórmula:', 'Faixas de performance', 'Nota']
+fórmulas em células de tabela, mantidas como texto: p.34 (4 linhas)
+tabela p.36: 3x5 | ['Indicador', '6.2', 'Indicador de Integridade e Conservação da Sinalização Horizontal (IICSH)']
+tabela p.36: 10x3 | ['Fórmula:', 'Faixas de performance', 'Nota']
+fórmulas em células de tabela, mantidas como texto: p.36 (5 linhas)
+fórmula recortada: apendice-c-fichas-relativas-aos-indicadores-de-desempenho-p37-f1.png | 𝑄𝑡𝑑𝑒. 𝑡𝑜𝑡𝑎𝑙 𝑑𝑒 𝑠𝑒𝑔𝑚𝑒𝑛𝑡𝑜𝑠 𝑓𝑖𝑠𝑐𝑎𝑙𝑖𝑧𝑎𝑑𝑜𝑠 = (1 × 𝑒𝑥𝑡𝑒𝑛𝑠ã𝑜 𝑑𝑎 𝑝𝑖𝑠𝑡𝑎 𝑠𝑖𝑚𝑝𝑙𝑒𝑠) + (2 × 𝑒𝑥𝑡𝑒𝑛𝑠ã𝑜 𝑑𝑎
+tabela p.38: 5x5 | ['Indicador', '7.1', 'Indicador de Operacionalidade de PMV Fixos (IOPMV)']
+tabela p.38: 4x3 | ['Fórmula: Indicador Operacionalidade de PMV (IOPMV)', 'Faixas de performance', '']
+fórmulas em células de tabela, mantidas como texto: p.38 (3 linhas)
+tabela p.40: 4x5 | ['Indicador', '7.2', 'Indicador de Operacionalidade de CFTV (IOCFTV)']
+tabela p.40: 4x3 | ['Fórmula: Indicador Operacionalidade de CFTV (IOCFTV)', 'Faixas de performance', '']
+fórmulas em células de tabela, mantidas como texto: p.40 (3 linhas)
+tabela p.42: 5x5 | ['Indicador', '7.3', 'Indicador de Operacionalidade do Sistema de Comunicação com o Usuário via Rede de Dados Sem Fio (IORD)']
+tabela p.42: 4x3 | ['Fórmula: Indicador Conformidade de Disponibilidade do Sistema de', 'Faixas de performance', '']
+fórmulas em células de tabela, mantidas como texto: p.42 (2 linhas)
+tabela p.44: 4x5 | ['Indicador', '8.1', 'Indicador de Metodologia de Inspeção de Segurança Viária']
+tabela p.44: 5x10 | ['Usuários', 'ANO 0', 'ANO 2']
+imagem extraída: apendice-c-fichas-relativas-aos-indicadores-de-desempenho-p7-2.png (18 KB)
+imagem extraída: apendice-c-fichas-relativas-aos-indicadores-de-desempenho-p11-2.png (18 KB)
+imagem extraída: apendice-c-fichas-relativas-aos-indicadores-de-desempenho-p15-2.png (18 KB)
+imagem extraída: apendice-c-fichas-relativas-aos-indicadores-de-desempenho-p37-2.png (99 KB)
+imagem extraída: apendice-c-fichas-relativas-aos-indicadores-de-desempenho-p30-f1.png (28 KB)
+imagem extraída: apendice-c-fichas-relativas-aos-indicadores-de-desempenho-p33-f1.png (4 KB)
+imagem extraída: apendice-c-fichas-relativas-aos-indicadores-de-desempenho-p37-f1.png (12 KB)
+token colado descartado: 61
+sobrescrito sem texto de nota, mantido como sup: p.2: ...61
+token colado descartado: vigentes1
+nota de rodapé p.5: ...vigentes1 -> [^p5-1]
+token colado descartado: vigentes1
+sobrescrito sem texto de nota, mantido como sup: p.12: ...vigentes1
+nota de rodapé p.5: [^p5-1] = Deverão ser expurgadas da medição do indicador as marginais onde a vel
+tabela p.32: linha 2 junta-se à linha de cima (continuação do texto do cabeçalho)

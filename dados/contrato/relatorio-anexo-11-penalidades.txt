@@ -1,0 +1,136 @@
+tabela p.8: 6x2 | ['Grupos', 'Valores de Multas']
+tabela p.8: 4x2 | ['Nível', 'Classificação das Penalidades']
+tabela p.9: 4x2 | ['Nível', 'Classificação das Penalidades']
+tabela p.10: 15x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.11: 32x5 | ['9', 'Não Implantar Equipamentos não Metrológicos para captura de evasão de Pedágio, devidamente autorizados e homologados pelo DER/SP para início de operação, junto ao PÓRTICO, de acordo com prazos estabelecidos em CONTRATO, ANEXOS e APÊNDICES.', 'II']
+tabela p.12: 22x5 | ['2', 'o CONTRATO, ANEXOS e APÊNDICES.', 'II']
+tabela p.13: 23x6 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.14: 29x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.15: 26x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.16: 23x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.17: 21x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.18: 15x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.19: 14x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.20: 16x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.21: 22x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.22: 19x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.23: 17x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.24: 16x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.25: 18x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.26: 24x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.27: 17x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.28: 13x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.29: 12x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.30: 21x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.31: 13x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.32: 13x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.33: 15x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.34: 16x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.35: 15x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.36: 19x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.37: 16x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.38: 17x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.39: 14x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.40: 21x6 | ['ITEM', 'INFRAÇÃO', '']
+tabela p.41: 19x6 | ['10', 'Não concluir obra para implantação de Pavimentação, conforme Cronograma Físico- Executivo vigente, respeitado o marco final previsto.', '']
+tabela p.42: 19x6 | ['1', 'Não cumprir as solicitações, diretrizes, normas, instruções de projeto, especificações, padrões, regulamentos, índices e parâmetros de acordo com prazos e/ou etapas dos cronogramas estabelecidos e em conformidade com o CONTRATO, ANEXOS e APÊNDICES.', '']
+tabela p.43: 21x6 | ['2', 'Não concluir execução do Programa de conservação e manutenção das obras de arte especiais conforme Cronograma Físico-Executivo vigente, respeitados os marcos e etapas que o constituem e/ou ET-00.000.000-0- C21/002, ou outra ET que venha a substitui-la.', '']
+tabela p.44: 18x6 | ['14', 'Não implantar estruturas de passagem de fauna, caixas de contenção de produtos perigosos, estruturas de mitigação de ruídos e de outras medidas mitigadoras, conforme estabelecido nas LICENÇAS AMBIENTAIS, CONTRATO, ANEXOS e APÊNDICES.', '']
+tabela p.45: 18x5 | ['2', 'Não manter as condições de conforto da superfície do pavimento, de acordo com prazos e etapas dos cronogramas estabelecidos e em conformidade com o CONTRATO, ANEXOS e APÊNDICES, por segmento de avaliação com extensão máxima de 1 quilômetro, definido entre dois marcos quilométricos sequenciais, separados por sentido, ou por canteiro central, se houver.', 'I']
+tabela p.46: 17x5 | ['7', 'Não reparar degrau entre a pista e acostamento pavimentado ou não, nos termos e prazos estabelecidos em CONTRATO, ANEXOS e APÊNDICES.', 'I']
+tabela p.47: 20x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.48: 21x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.49: 23x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.50: 17x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.51: 19x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.52: 21x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.53: 20x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.54: 18x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.55: 8x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.56: 20x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.57: 16x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+tabela p.58: 8x5 | ['ITEM', 'INFRAÇÃO', 'GRUPO']
+cabeçalho repetido descartado (p.9): Nível | Classificação das Penalidades
+cabeçalho repetido descartado (p.15): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO | ARTESP | ARTESP
+cabeçalho repetido descartado (p.16): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO | ARTESP | ARTESP
+cabeçalho repetido descartado (p.17): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO | ARTESP | ARTESP
+cabeçalho repetido descartado (p.18): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO | ARTESP | ARTESP
+cabeçalho repetido descartado (p.20): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO | ARTESP | ARTESP
+cabeçalho repetido descartado (p.21): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO | ARTESP | ARTESP
+cabeçalho repetido descartado (p.22): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO | ARTESP | ARTESP
+cabeçalho repetido descartado (p.23): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO | ARTESP | ARTESP
+cabeçalho repetido descartado (p.26): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO | ARTESP | ARTESP
+cabeçalho repetido descartado (p.27): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO | ARTESP | ARTESP
+cabeçalho repetido descartado (p.28): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO | ARTESP | ARTESP
+cabeçalho repetido descartado (p.29): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO | ARTESP | ARTESP
+cabeçalho repetido descartado (p.30): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO | ARTESP | ARTESP
+tabela p.30: linha partida entre páginas, texto junto à linha de cima
+cabeçalho repetido descartado (p.31): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO | ARTESP | ARTESP
+cabeçalho repetido descartado (p.32): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO | ARTESP | ARTESP
+tabela p.32: linha partida entre páginas, texto junto à linha de cima
+cabeçalho repetido descartado (p.33): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO | ARTESP | ARTESP
+cabeçalho repetido descartado (p.34): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO | ARTESP | ARTESP
+cabeçalho repetido descartado (p.35): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO | ARTESP | ARTESP
+cabeçalho repetido descartado (p.36): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO | ARTESP | ARTESP
+cabeçalho repetido descartado (p.37): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO | ARTESP | ARTESP
+cabeçalho repetido descartado (p.38): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO | ARTESP | ARTESP
+cabeçalho repetido descartado (p.39): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO | ARTESP | ARTESP
+cabeçalho repetido descartado (p.10-12): GRUPO | NÍVEL
+cabeçalho repetido descartado (p.10-12): ITEM | INFRAÇÃO | CLASSIFICAÇÃO
+cabeçalho repetido descartado (p.10-12): ARTESP | ARTESP
+cabeçalho repetido descartado (p.10-12): GRUPO | NÍVEL
+cabeçalho repetido descartado (p.10-12): ITEM | INFRAÇÃO | CLASSIFICAÇÃO
+cabeçalho repetido descartado (p.10-12): ARTESP | ARTESP
+cabeçalho repetido descartado (p.40-44): GRUPO | NÍVEL
+cabeçalho repetido descartado (p.40-44): ITEM | INFRAÇÃO | CLASSIFICAÇÃO
+cabeçalho repetido descartado (p.40-44): ARTESP | ARTESP
+cabeçalho repetido descartado (p.40-44): GRUPO | NÍVEL
+cabeçalho repetido descartado (p.40-44): ITEM | INFRAÇÃO | CLASSIFICAÇÃO
+cabeçalho repetido descartado (p.40-44): ARTESP | ARTESP
+cabeçalho repetido descartado (p.40-44): GRUPO | NÍVEL
+cabeçalho repetido descartado (p.40-44): ITEM | INFRAÇÃO | CLASSIFICAÇÃO
+cabeçalho repetido descartado (p.40-44): ARTESP | ARTESP
+cabeçalho repetido descartado (p.40-44): GRUPO | NÍVEL
+cabeçalho repetido descartado (p.40-44): ITEM | INFRAÇÃO | CLASSIFICAÇÃO
+cabeçalho repetido descartado (p.40-44): ARTESP | ARTESP
+cabeçalho repetido descartado (p.40-44): GRUPO | NÍVEL
+cabeçalho repetido descartado (p.40-44): ITEM | INFRAÇÃO | CLASSIFICAÇÃO
+cabeçalho repetido descartado (p.40-44): ARTESP | ARTESP
+cabeçalho repetido descartado (p.45-58): GRUPO | NÍVEL
+cabeçalho repetido descartado (p.45-58): ITEM | INFRAÇÃO | CLASSIFICAÇÃO
+cabeçalho repetido descartado (p.45-58): ARTESP | ARTESP
+cabeçalho repetido descartado (p.45-58): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO
+cabeçalho repetido descartado (p.45-58): ARTESP | ARTESP
+cabeçalho repetido descartado (p.45-58): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO
+cabeçalho repetido descartado (p.45-58): ARTESP | ARTESP
+cabeçalho repetido descartado (p.45-58): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO
+cabeçalho repetido descartado (p.45-58): ARTESP | ARTESP
+cabeçalho repetido descartado (p.45-58): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO
+cabeçalho repetido descartado (p.45-58): ARTESP | ARTESP
+cabeçalho repetido descartado (p.45-58): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO
+cabeçalho repetido descartado (p.45-58): ARTESP | ARTESP
+cabeçalho repetido descartado (p.45-58): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO
+cabeçalho repetido descartado (p.45-58): ARTESP | ARTESP
+cabeçalho repetido descartado (p.45-58): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO
+cabeçalho repetido descartado (p.45-58): ARTESP | ARTESP
+cabeçalho repetido descartado (p.45-58): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO
+cabeçalho repetido descartado (p.45-58): ARTESP | ARTESP
+cabeçalho repetido descartado (p.45-58): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO
+cabeçalho repetido descartado (p.45-58): ARTESP | ARTESP
+cabeçalho repetido descartado (p.45-58): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO
+cabeçalho repetido descartado (p.45-58): ARTESP | ARTESP
+cabeçalho repetido descartado (p.45-58): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO
+cabeçalho repetido descartado (p.45-58): ARTESP | ARTESP
+cabeçalho repetido descartado (p.45-58): ITEM | INFRAÇÃO | GRUPO | NÍVEL | CLASSIFICAÇÃO
+cabeçalho repetido descartado (p.45-58): ARTESP | ARTESP
+original: índice diverge do corpo: o índice numera '5. VALORES DE MULTAS' (p. 8); o corpo numera '6. VALORES DE MULTAS'
+original: índice diverge do corpo: o índice numera '6. TABELA DE CLASSIFICAÇÃO DE INFRAÇÕES' (p. 9); o corpo numera '7. TABELA DE CLASSIFICAÇÃO DE INFRAÇÕES'
+tabela p.10: linha 2 junta-se à linha de cima (continuação do texto do cabeçalho)
+tabela p.10: linha 3 junta-se à linha de cima (continuação do texto do cabeçalho)
+tabela p.10: linha 3 junta-se à linha de cima (continuação do texto do cabeçalho)
+tabela p.13: linha 2 junta-se à linha de cima (continuação do texto do cabeçalho)
+tabela p.14: linha 2 junta-se à linha de cima (continuação do texto do cabeçalho)
+tabela p.19: linha 2 junta-se à linha de cima (continuação do texto do cabeçalho)
+tabela p.24: linha 2 junta-se à linha de cima (continuação do texto do cabeçalho)
+tabela p.25: linha 2 junta-se à linha de cima (continuação do texto do cabeçalho)
+tabela p.40: linha 2 junta-se à linha de cima (continuação do texto do cabeçalho)

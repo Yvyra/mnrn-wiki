@@ -1,0 +1,666 @@
+{
+ "fonte": "ata-esclarecimentos-2-lote-nova-raposo",
+ "gerado_por": "scripts/termos_para_md.py",
+ "perguntas": [
+  {
+   "n": 152,
+   "pagina": 1,
+   "ref": "Ref.: Anexo 7",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 153,
+   "pagina": 1,
+   "ref": "Ref.: ANEXO 15 - Folha 04",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 154,
+   "pagina": 3,
+   "ref": "Ref.: ANEXO 15 - Folha 07 a 09",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 155,
+   "pagina": 3,
+   "ref": "Ref.: Anexo 10",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 156,
+   "pagina": 3,
+   "ref": "Ref.: Anexo 7",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 157,
+   "pagina": 5,
+   "ref": "Ref.: EDITAL Item 3.1 e MEF",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 158,
+   "pagina": 5,
+   "ref": "Ref.: Anexo 7 e Anexo 21",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 159,
+   "pagina": 6,
+   "ref": "Ref.: Anexo 15",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 160,
+   "pagina": 7,
+   "ref": "",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 161,
+   "pagina": 7,
+   "ref": "Ref.: Edital, item 5.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 162,
+   "pagina": 7,
+   "ref": "Ref.: Edital, item 10.8",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 163,
+   "pagina": 8,
+   "ref": "Ref.: Edital, item 10.11",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 164,
+   "pagina": 8,
+   "ref": "Ref.: Edital, item 10.15",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 165,
+   "pagina": 8,
+   "ref": "Ref.: Minuta do Contrato de Concessão, subcláusula 11.6.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 166,
+   "pagina": 8,
+   "ref": "Ref.: Minuta do Contrato de Concessão, subcláusula 12.1 \"ii\"",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 167,
+   "pagina": 8,
+   "ref": "Ref.: Minuta do Contrato de Concessão, subcláusula 12.16",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 168,
+   "pagina": 9,
+   "ref": "Ref.: Edital, itens 14.14.1, 14.27 e 15.21",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 169,
+   "pagina": 9,
+   "ref": "Ref.: Edital, item 15.18",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 170,
+   "pagina": 9,
+   "ref": "Ref.: Minuta do Contrato de Concessão, subcláusula 14.12",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 171,
+   "pagina": 9,
+   "ref": "Ref.: Minuta do Contrato de Concessão, subcláusula 14.5.6",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 172,
+   "pagina": 10,
+   "ref": "Ref.: Minuta de Contrato de Concessão, subcláusula 16.1, inciso xxix",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 173,
+   "pagina": 10,
+   "ref": "Ref.: Minuta de Contrato de Concessão, subcláusula 16.1, inciso xliv",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 174,
+   "pagina": 10,
+   "ref": "Ref.: Minuta de Contrato de Concessão, subcláusula 16.2",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 175,
+   "pagina": 11,
+   "ref": "Ref.: Minuta de Contrato de Concessão, subcláusula 16.6 (ix)",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 176,
+   "pagina": 11,
+   "ref": "Ref.: Minuta de Contrato de Concessão, subcláusula 19.1 (xxviii)",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 177,
+   "pagina": 11,
+   "ref": "Ref.: Minuta de Contrato de Concessão, subcláusula 19.1 (xvi)",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 178,
+   "pagina": 11,
+   "ref": "Ref.: Minuta de Contrato de Concessão, subcláusula 19.2 (xx)",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 179,
+   "pagina": 11,
+   "ref": "Ref.: Minuta de Contrato de Concessão, subcláusula 21.3.3",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 180,
+   "pagina": 12,
+   "ref": "Ref.: Minuta de Contrato de Concessão, subcláusula 23.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 181,
+   "pagina": 12,
+   "ref": "Ref.: Minuta de Contrato de Concessão, subcláusula 26.14",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 182,
+   "pagina": 12,
+   "ref": "Ref.: Minuta de Contrato de Concessão, subcláusula 36.3.2",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 183,
+   "pagina": 13,
+   "ref": "Ref.: Anexo 2 – Sistema Rodoviário - Item 4",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 184,
+   "pagina": 13,
+   "ref": "Ref.: Anexo 4 - Item 2.1.",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 185,
+   "pagina": 13,
+   "ref": "Ref.: Anexo 4 - Fórmula 2 e 3",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 186,
+   "pagina": 14,
+   "ref": "Ref.: Anexo 04 – item 4.3.1.2.",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 187,
+   "pagina": 14,
+   "ref": "Ref.: Anexo 5 - Item 4.2.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 188,
+   "pagina": 14,
+   "ref": "Ref.: Anexo 07 - Item 3.2.13",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 189,
+   "pagina": 15,
+   "ref": "Ref.: Anexo 12 - Item 3. ABERTURA E FECHAMENTO DE ACESSOS E RETORNOS",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 190,
+   "pagina": 15,
+   "ref": "Ref.: Anexo 13",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 191,
+   "pagina": 15,
+   "ref": "Ref.: Anexo 19",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 192,
+   "pagina": 15,
+   "ref": "Ref.: Anexo 19",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 193,
+   "pagina": 16,
+   "ref": "Ref.: Anexo 20 - Item 2",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 194,
+   "pagina": 16,
+   "ref": "Ref.: Anexo 20 - Item 3.13",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 195,
+   "pagina": 16,
+   "ref": "Ref.: Anexo 20 - Item 6.2",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 196,
+   "pagina": 16,
+   "ref": "Ref.: Anexo 20 - Item 7.5.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 197,
+   "pagina": 17,
+   "ref": "Ref.: Anexo 20 - Item 7.6",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 198,
+   "pagina": 17,
+   "ref": "Ref.: Anexo 20 - Item 7.7",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 199,
+   "pagina": 17,
+   "ref": "Ref.: Anexo 22 - Item 1.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 200,
+   "pagina": 17,
+   "ref": "Ref.: Anexo 22 - Item 1.9.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 201,
+   "pagina": 18,
+   "ref": "Ref.: Apêndice C",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 202,
+   "pagina": 18,
+   "ref": "Ref.: Apêndice D - Item 3.1.1.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 203,
+   "pagina": 18,
+   "ref": "Ref.: Apêndice I - Item 1.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 204,
+   "pagina": 18,
+   "ref": "Ref.: Anexo 07",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 205,
+   "pagina": 19,
+   "ref": "Ref.: Minuta de Contrato - Cl. 13.1. e seguintes; Anexos 7 e 21.",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 206,
+   "pagina": 20,
+   "ref": "Ref.: Minuta de Contrato - Cláusulas 40.1., 45.2.1., 44.11.",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 207,
+   "pagina": 20,
+   "ref": "Ref.: Anexo 7 – Serviços de Ampliação - Item 3.1.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 208,
+   "pagina": 21,
+   "ref": "",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 209,
+   "pagina": 21,
+   "ref": "Ref.: Minuta de Contrato - Cláusula 24.7",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 210,
+   "pagina": 22,
+   "ref": "Ref.: N/A",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 211,
+   "pagina": 23,
+   "ref": "Ref.: Anexo 5 - Item 4.2.1; MEF",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 212,
+   "pagina": 23,
+   "ref": "Ref.: Anexo 6, item 3.3",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 213,
+   "pagina": 24,
+   "ref": "Ref.: Item 9.6, Edital",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 214,
+   "pagina": 24,
+   "ref": "Ref.: Item 3.1, Anexo 15",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 215,
+   "pagina": 24,
+   "ref": "Ref.: Item 6, Anexo 15",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 216,
+   "pagina": 25,
+   "ref": "Ref.: Item 8.7, Anexo 20",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 217,
+   "pagina": 25,
+   "ref": "Ref.: Item 4.1.1, Anexo 20",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 218,
+   "pagina": 25,
+   "ref": "Ref.: Item 7.1, Edital",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 219,
+   "pagina": 26,
+   "ref": "Ref.: Edital, item 12.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 220,
+   "pagina": 26,
+   "ref": "Ref.: Minuta do Contrato, Cláusula 6.2.3",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 221,
+   "pagina": 26,
+   "ref": "Ref.: Minuta do Contrato, Cláusula 43.2",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 222,
+   "pagina": 27,
+   "ref": "Ref.: Contrato, Cláusula 19.1, item “vi”",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 223,
+   "pagina": 27,
+   "ref": "Ref.: Anexo 4, item 4.4.2 e Anexo 20, item 4.2",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 224,
+   "pagina": 27,
+   "ref": "Ref.: Anexo 4, item 4.8, fórmula 2",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 225,
+   "pagina": 27,
+   "ref": "Ref.: Anexo 4, item 5.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 226,
+   "pagina": 28,
+   "ref": "Ref.: Anexo 4, item 4.13.3",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 227,
+   "pagina": 28,
+   "ref": "Ref.: Anexo 15, item 4.13",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 228,
+   "pagina": 28,
+   "ref": "Ref.: Anexo 4, item 4.4.2, subitem “i”",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 229,
+   "pagina": 29,
+   "ref": "Ref.: Anexo 4, item 5.2",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 230,
+   "pagina": 29,
+   "ref": "Ref.: Anexo 4, item 4.7.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 231,
+   "pagina": 29,
+   "ref": "Ref.: Anexo 4, item 4.8",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 232,
+   "pagina": 29,
+   "ref": "Ref.: Anexo 4, item 5.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 233,
+   "pagina": 30,
+   "ref": "Ref.: Apêndice I, item 1.4.5",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 234,
+   "pagina": 30,
+   "ref": "Ref.: Apêndice I, 1.6",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 235,
+   "pagina": 30,
+   "ref": "Ref.: Anexo 20, item 7.9.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 236,
+   "pagina": 30,
+   "ref": "Ref.: Anexo 20, item 7.11.3",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 237,
+   "pagina": 31,
+   "ref": "Ref.: Anexo 20, item 7.13",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 238,
+   "pagina": 31,
+   "ref": "Ref.: Anexo 20, item 8.2",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 239,
+   "pagina": 31,
+   "ref": "Ref.: Anexo 20, item 8.2",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 240,
+   "pagina": 32,
+   "ref": "Ref.: Anexo 20, item 4.3",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 241,
+   "pagina": 32,
+   "ref": "Ref.: Anexo 4, item 4.3.2",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 242,
+   "pagina": 33,
+   "ref": "Ref.: Anexo 20, item 6.5",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 243,
+   "pagina": 33,
+   "ref": "",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 244,
+   "pagina": 33,
+   "ref": "Ref.: Anexo 20, item 7.6",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 245,
+   "pagina": 33,
+   "ref": "Ref.: Anexo 4",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 246,
+   "pagina": 34,
+   "ref": "Ref.: Anexo 22, item 1.5",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 247,
+   "pagina": 34,
+   "ref": "Ref.: Anexo 22, item 1.5",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 248,
+   "pagina": 34,
+   "ref": "Ref.: Anexo 22, itens 1.5 e 1.5.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 249,
+   "pagina": 34,
+   "ref": "Ref.: Anexo 22, item 1.5",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 250,
+   "pagina": 35,
+   "ref": "Ref.: Anexo 22, item 1.8.2",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 251,
+   "pagina": 35,
+   "ref": "Ref.: Anexo 22, itens 1.9 e 1.17",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 252,
+   "pagina": 35,
+   "ref": "Ref.: Anexo 22, item 1.10",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 253,
+   "pagina": 36,
+   "ref": "Ref.: Anexo 22, item 1.11",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 254,
+   "pagina": 36,
+   "ref": "Ref.: Anexo 22, item 1.14",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 255,
+   "pagina": 36,
+   "ref": "Ref.: Anexo 22, item 1.15",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 256,
+   "pagina": 36,
+   "ref": "Ref.: Anexo 22, item 1.17.2",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 257,
+   "pagina": 37,
+   "ref": "Ref.: Anexo 22, item 1.19",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 258,
+   "pagina": 37,
+   "ref": "Ref.: Apêndice D, Cláusula 8.4",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 259,
+   "pagina": 37,
+   "ref": "Ref.: Anexo 6, item 4.2.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 260,
+   "pagina": 38,
+   "ref": "Ref.: Edital e Anexos",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 261,
+   "pagina": 38,
+   "ref": "Ref.: Apêndice C, item 9.1",
+   "fora_da_faixa": false
+  }
+ ]
+}

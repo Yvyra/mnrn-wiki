@@ -1,0 +1,67 @@
+Página Protocolo nº 3.751.817 de 09/11/2023 às 08:37:45h: Documento registrado eletronicamente para fins de
+000005/000014 publicidade e/ou eficácia contra terceiros sob nº 3.727.809 em 14/11/2023 neste 1º Oficial de Registro de Títulos
+e Documentos da Comarca de São Paulo. Assinado digitalmente por Adriana Araujo Paulo Rego - Escrevente
+j Autorizado.
+Registro Nº
+3.727.809
+Oficial | Estado [ Secretaria Fazenda | RegCivil | Tustiça | MpPúblico |] ISS [Condução [| Despesas
+141 1/2023 R$ 139,80 | R$39.84 | R$27.22 | - R$ 7,38 | Rs 9,54 | R$ 6,74 | R$2,93 | Rs 0,00 | ” R$ 0.00 |
+
+DocuSign Envelope ID; 44D22DAC-F53B-4BBB-A98F-8466107EF9CB
+
+“e
+
+ECORODOVIAS
+
+CONTRATANTE em tal situação e não se aplicando qualquer limitação de responsabilidade; (iii)
+responsável por ressarcir integralmente a CONTRATANTE eventuais perdas e danos suportados
+por essa em decorrência da reclamação do Titular ou terceiros afetados pelo Tratamento
+inadequado de Dados Pessoais.
+
+1.6. Não obstante quaisquer obrigações previstas no Contrato ou neste ANEXO
+estabelecendo padrões para sistemas, aplicações, arquivos de dados e outras ferramentas de
+tecnologia, a CONTRATADA garante que adotou e implementou, e manterá durante o prazo do
+Contrato, as medidas organizacionais e técnicas de segurança para proteger todos os tipos de
+Dados Pessoais contra destruição indevida, compartilhamento irregular ou não-autorizado, perda
+acidental, alteração, acesso ou divulgação irregulares e/ou qualquer forma de Tratamento
+inadequado ou ilícito dos Dados Pessoais. A adequabilidade dessas medidas será avaliada à luz
+das técnicas mais modernas, custo de implementação, natureza dos Dados Pessoais e risco aos
+quais os Dados Pessoais estejam expostos. Essas medidas serão pelo menos iguais ou
+superiores a, cumulativamente: (i) qualquer regulamentação definida pela ANPD ou outro órgão
+governamental competente; (ii) padrões do ramo da CONTRATANTE, e (iii) medidas que a
+CONTRATADA adota para proteger outro Dado Pessoal em sua posse ou controle, bem como
+dados confidenciais.
+
+1.6.1. Sem prejuízo do disposto na cláusula acima, as medidas organizacionais e técnicas
+de segurança adotadas pela CONTRATADA devem garantir: (i) a confidencialidade,
+integridade, disponibilidade e resiliência continuada do Tratamento dos Dados
+Pessoais; (li) a capacidade de restaurar a disponibilidade e o acesso aos Dados
+Pessoais rapidamente no caso de um Incidente de Segurança físico ou técnico; e
+(iii) um processo de verificação regular e avaliação da eficácia das medidas técnicas
+e organizacionais, a fim de garantir a segurança do Tratamento.
+
+1.6.2. À CONTRATADA compromete-se a prestar auxílio à CONTRATANTE para garantir
+o cumprimento tempestivo de todos os comandos da Legislação de Proteção de
+Dados.
+
+1.6.3. Quando realizar operações de Tratamento envolvendo Dados Pessoais Sensíveis,
+a CONTRATADA declara plena ciência de que deverá garantir que as medidas de
+proteções técnicas apropriadas, aptas a manter a integridade, confidencialidade e
+segurança destas informações sejam implementadas de forma criteriosa e restrita,
+concordando restringir o acesso aos seus colaboradores estritamente necessários
+para cumprir com o Contrato.
+
+1.6.4. A CONTRATADA se compromete a fornecer os subsídios necessários para que o
+CONTRATANTE possa elaborar Relatórios de Impacto em relação às atividades de
+Tratamento de Dados Pessoais decorrentes do Contrato.
+
+1.7. | Imediatamente e nunca em prazo superior a 24 (vinte e quatro) horas após tomar ciência
+ou suspeitar razoavelmente de qualquer Incidente de Segurança que possa comprometer a
+integridade, confidencialidade e/ou disponibilidade de qualquer Dado Pessoal, a CONTRATADA
+deverá notificar a ECORODOVIAS, por escrito, sobre tal fato. Referida notificação deverá, no
+mínimo:
+
+(a) informar data e hora do Incidente de Segurança e da ciência pela CONTRATADA;
+
+Página 4 de 11
+

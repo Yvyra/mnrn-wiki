@@ -1,0 +1,5 @@
+Er: https://sei.sp.gov.br/sei/controlador externo.php?
+
+“dl acao=documento conferir&id orgao acesso externo=0 , informando o código verificador
+0061625503 e o código CRC AEF20F6A.
+

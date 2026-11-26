@@ -1,0 +1,71 @@
+D docusign
+
+Certificado de Conclusão
+
+Identificação de envelope: 058CA5E0-1974-4536-95C5-EC6778D48802 Status: Concluído
+Assunto: Assinatura de Contrato - Relator Independente Raposo Castelo - ECS - GEN - C T 00002.25
+
+Número do Contrato: ECS - GEN - C T 00002.25
+
+Tipo de Documento: Contrato
+
+WS ARIBA (aplicável para Suprimentos):
+
+Unidade: Raposo
+
+Envelope fonte:
+
+Documentar páginas: 5 Assinaturas: 5 Remetente do envelope:
+
+Certificar páginas: 6 Rubrica: 1 Juliana Silva Silveira
+
+Assinatura guiada: Ativado Rodovia dos Imigrantes, SN, KM 28,5, 1º e 2º
+Selo com Envelopeld (ID do envelope): Ativado Andar, Alvarenga
+
+Fuso horário: (UTC-03:00) Brasília São Bernardo do Campo, 09845-000
+
+Juliana.SilveiraDecorodovias.com.br
+Endereço IP: 15.229.49.255
+
+Rastreamento de registros
+
+Status: Original Portador: Juliana Silva Silveira Local: DocuSign
+
+28/03/2025 17:15:40 Juliana.SilveiraDecorodovias.com.br
+Eventos do signatário Assinatura Registro de hora e data
+Fabricio Souto Maffini os Enviado: 28/03/2025 17:19:11
+Fabricio.Maffini(Deconoroeste.com.br FSM Visualizado: 28/03/2025 17:19:39
+Nível de segurança: E-mail, Autenticação da conta Assinado: 28/03/2025 17:19:59
+
+(Nenhuma), Entrar com SSO
+Adoção de assinatura: Estilo pré-selecionado
+
+Usando endereço IP: 18.230.21.251
+
+Termos de Assinatura e Registro Eletrônico:
+Não oferecido através da Docusign
+
+Cezar Mantovan DocuSigned by: Enviado: 28/03/2025 17:20:01
+Cezar.Souzaecorodovias.com.br Cego Punlaam Visualizado: 28/03/2025 17:41:40
+Especialista de Suprimentos Técnico EAsSBnOaPSDEaÃA Assinado: 28/03/2025 17:41:54
+ECORODOVIAS º o
+
+Nível de segurança: E-mail, Autenticação da conta Adoção de assinatura: Estilo pré-selecionado
+
+(Nenhuma) Usando endereço IP: 56.124.35.209
+
+Termos de Assinatura e Registro Eletrônico:
+Não oferecido através da Docusign
+
+Mateus Moreira DocuSigned by: Enviado: 28/03/2025 17:20:01
+mateus.moreiraQhouer.com.br Matuus Morura Visualizado: 28/03/2025 17:45:48
+
+Nível de segurança: E-mail, Autenticação da conta psBnabZFA0SadE Assinado: 28/03/2025 19:15:28
+(Nenhuma)
+
+Adoção de assinatura: Estilo pré-selecionado
+Usando endereço IP: 177.182.136.14
+
+Termos de Assinatura e Registro Eletrônico:
+Aceito: 28/03/2025 17:45:48
+ID: 079382fb-cbe4-43e6-a85a-a2 1fe4a5cb40

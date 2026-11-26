@@ -1,0 +1,382 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-04-estrutura-tarifaria",
+    "camada": "portico",
+    "nome": "Pórtico P01",
+    "codigo": "P01",
+    "rodovia": "SP-270",
+    "km": "11,81",
+    "cobranca": "Bidirecional",
+    "pagina": 2,
+    "papel": "pórtico",
+    "rotulo": "Pórtico P01",
+    "prec": {
+     "tipo": "graus",
+     "casas": 7,
+     "gms_seg": null,
+     "alta": true,
+     "txt": "7 casas decimais em graus – alta precisão (≥ 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7191546,
+     -23.5757432
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-04-estrutura-tarifaria",
+    "camada": "portico",
+    "nome": "Pórtico P02",
+    "codigo": "P02",
+    "rodovia": "SP-270",
+    "km": "15,11",
+    "cobranca": "Bidirecional",
+    "pagina": 2,
+    "papel": "pórtico",
+    "rotulo": "Pórtico P02",
+    "prec": {
+     "tipo": "graus",
+     "casas": 7,
+     "gms_seg": null,
+     "alta": true,
+     "txt": "7 casas decimais em graus – alta precisão (≥ 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7480622,
+     -23.5860703
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-04-estrutura-tarifaria",
+    "camada": "portico",
+    "nome": "Pórtico P03",
+    "codigo": "P03",
+    "rodovia": "SP-270",
+    "km": "19,76",
+    "cobranca": "Bidirecional",
+    "pagina": 2,
+    "papel": "pórtico",
+    "rotulo": "Pórtico P03",
+    "prec": {
+     "tipo": "graus",
+     "casas": 7,
+     "gms_seg": null,
+     "alta": true,
+     "txt": "7 casas decimais em graus – alta precisão (≥ 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7914292,
+     -23.5876541
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-04-estrutura-tarifaria",
+    "camada": "portico",
+    "nome": "Pórtico P04",
+    "codigo": "P04",
+    "rodovia": "SP-270",
+    "km": "24,700",
+    "cobranca": "Bidirecional",
+    "pagina": 2,
+    "papel": "pórtico",
+    "rotulo": "Pórtico P04",
+    "prec": {
+     "tipo": "graus",
+     "casas": 7,
+     "gms_seg": null,
+     "alta": true,
+     "txt": "7 casas decimais em graus – alta precisão (≥ 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.8353318,
+     -23.592102
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-04-estrutura-tarifaria",
+    "camada": "portico",
+    "nome": "Pórtico P05",
+    "codigo": "P05",
+    "rodovia": "SP-270",
+    "km": "29,000",
+    "cobranca": "Bidirecional",
+    "pagina": 2,
+    "papel": "pórtico",
+    "rotulo": "Pórtico P05",
+    "prec": {
+     "tipo": "graus",
+     "casas": 7,
+     "gms_seg": null,
+     "alta": true,
+     "txt": "7 casas decimais em graus – alta precisão (≥ 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.872951,
+     -23.5952178
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-04-estrutura-tarifaria",
+    "camada": "portico",
+    "nome": "Pórtico P06",
+    "codigo": "P06",
+    "rodovia": "SP-280",
+    "km": "14,520",
+    "cobranca": "Bidirecional",
+    "pagina": 2,
+    "papel": "pórtico",
+    "rotulo": "Pórtico P06",
+    "prec": {
+     "tipo": "graus",
+     "casas": 7,
+     "gms_seg": null,
+     "alta": true,
+     "txt": "7 casas decimais em graus – alta precisão (≥ 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7613117,
+     -23.5230435
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-04-estrutura-tarifaria",
+    "camada": "portico",
+    "nome": "Pórtico P07 (leste)",
+    "codigo": "P07 (leste)",
+    "rodovia": "SP-280",
+    "km": "20,545",
+    "cobranca": "Unidirecional",
+    "pagina": 2,
+    "papel": "pórtico",
+    "rotulo": "Pórtico P07 (leste)",
+    "prec": {
+     "tipo": "graus",
+     "casas": 6,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "6 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.817198,
+     -23.509725
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-04-estrutura-tarifaria",
+    "camada": "portico",
+    "nome": "Pórtico P07 (oeste)",
+    "codigo": "P07 (oeste)",
+    "rodovia": "SP-280",
+    "km": "18,920",
+    "cobranca": "Unidirecional",
+    "pagina": 2,
+    "papel": "pórtico",
+    "rotulo": "Pórtico P07 (oeste)",
+    "prec": {
+     "tipo": "graus",
+     "casas": 6,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "6 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.801439,
+     -23.51182
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-04-estrutura-tarifaria",
+    "camada": "portico",
+    "nome": "Pórtico P08",
+    "codigo": "P08",
+    "rodovia": "SP-280",
+    "km": "25,200",
+    "cobranca": "Bidirecional",
+    "pagina": 2,
+    "papel": "pórtico",
+    "rotulo": "Pórtico P08",
+    "prec": {
+     "tipo": "graus",
+     "casas": 7,
+     "gms_seg": null,
+     "alta": true,
+     "txt": "7 casas decimais em graus – alta precisão (≥ 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.8624619,
+     -23.5046144
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-04-estrutura-tarifaria",
+    "camada": "portico",
+    "nome": "Pórtico P09",
+    "codigo": "P09",
+    "rodovia": "SP-280",
+    "km": "29,180",
+    "cobranca": "Bidirecional",
+    "pagina": 2,
+    "papel": "pórtico",
+    "rotulo": "Pórtico P09",
+    "prec": {
+     "tipo": "graus",
+     "casas": 7,
+     "gms_seg": null,
+     "alta": true,
+     "txt": "7 casas decimais em graus – alta precisão (≥ 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.901225,
+     -23.5072716
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-04-estrutura-tarifaria",
+    "camada": "portico",
+    "nome": "Pórtico P10",
+    "codigo": "P10",
+    "rodovia": "SP-280",
+    "km": "33,420",
+    "cobranca": "Bidirecional",
+    "pagina": 2,
+    "papel": "pórtico",
+    "rotulo": "Pórtico P10",
+    "prec": {
+     "tipo": "graus",
+     "casas": 6,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "6 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.940891,
+     -23.518083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-04-estrutura-tarifaria",
+    "camada": "portico",
+    "nome": "Pórtico P11",
+    "codigo": "P11",
+    "rodovia": "SP-029",
+    "km": "34,600",
+    "cobranca": "Bidirecional",
+    "pagina": 2,
+    "papel": "pórtico",
+    "rotulo": "Pórtico P11",
+    "prec": {
+     "tipo": "graus",
+     "casas": 7,
+     "gms_seg": null,
+     "alta": true,
+     "txt": "7 casas decimais em graus – alta precisão (≥ 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.9386974,
+     -23.5346393
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-04-estrutura-tarifaria",
+    "camada": "portico",
+    "nome": "Pórtico P12",
+    "codigo": "P12",
+    "rodovia": "SP-029",
+    "km": "40,655",
+    "cobranca": "Bidirecional",
+    "pagina": 2,
+    "papel": "pórtico",
+    "rotulo": "Pórtico P12",
+    "prec": {
+     "tipo": "graus",
+     "casas": 7,
+     "gms_seg": null,
+     "alta": true,
+     "txt": "7 casas decimais em graus – alta precisão (≥ 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.924829,
+     -23.5722139
+    ]
+   }
+  }
+ ]
+}

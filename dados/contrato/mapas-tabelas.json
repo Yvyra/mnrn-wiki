@@ -1,0 +1,61 @@
+[
+ {
+  "slug": "anexo-02-sistema-rodoviario",
+  "contem": [
+   "Informações Gerais",
+   "Rodovias"
+  ],
+  "htm": "anexo-02-sistema-rodoviario-t3-trechos.htm",
+  "pagina": 21,
+  "tabela_id": "anexo-02-sistema-rodoviario-t3",
+  "legenda": "Mapa interativo dos trechos em km desta tabela, sobre o traçado do OpenStreetMap (ODbL). A posição pelo km é calculada (calibração com as coordenadas do contrato) [verificar]; a camada do DER-SP fica desligada por padrão."
+ },
+ {
+  "slug": "anexo-04-estrutura-tarifaria",
+  "contem": [
+   "Praça de",
+   "Localização",
+   "Km início"
+  ],
+  "htm": "anexo-04-estrutura-tarifaria-t3-trechos.htm",
+  "pagina": 6,
+  "tabela_id": "anexo-04-estrutura-tarifaria-t3",
+  "legenda": "Mapa interativo dos trechos em km desta tabela, sobre o traçado do OpenStreetMap (ODbL). A posição pelo km é calculada (calibração com as coordenadas do contrato) [verificar]; a camada do DER-SP fica desligada por padrão."
+ },
+ {
+  "slug": "anexo-04-estrutura-tarifaria",
+  "contem": [
+   "Código",
+   "Rodovia",
+   "km início"
+  ],
+  "htm": "anexo-04-estrutura-tarifaria-t4-trechos.htm",
+  "pagina": 6,
+  "tabela_id": "anexo-04-estrutura-tarifaria-t4",
+  "legenda": "Mapa interativo dos trechos em km desta tabela, sobre o traçado do OpenStreetMap (ODbL). A posição pelo km é calculada (calibração com as coordenadas do contrato) [verificar]; a camada do DER-SP fica desligada por padrão."
+ },
+ {
+  "slug": "apendice-i-adequacoes-geometricas",
+  "contem": [
+   "km inicial",
+   "km final",
+   "extensão (km)"
+  ],
+  "htm": "apendice-i-adequacoes-geometricas-t1-trechos.htm",
+  "pagina": 5,
+  "tabela_id": "apendice-i-adequacoes-geometricas-t1",
+  "legenda": "Mapa interativo dos trechos em km desta tabela, sobre o traçado do OpenStreetMap (ODbL). A posição pelo km é calculada (calibração com as coordenadas do contrato) [verificar]; a camada do DER-SP fica desligada por padrão."
+ },
+ {
+  "slug": "anexo-07-servicos-correspondentes-a-funcoes-de-ampliacao",
+  "contem": [
+   "Município",
+   "Instalação",
+   "Intervenção"
+  ],
+  "htm": "anexo-07-bases-pmrv.htm",
+  "pagina": 12,
+  "tabela_id": "anexo-07-bases-pmrv",
+  "legenda": "Mapa das bases da Polícia Militar Rodoviária, nas coordenadas em texto desta tabela (do contrato). A camada OSM de referência está ligada; a do DER-SP, desligada."
+ }
+]

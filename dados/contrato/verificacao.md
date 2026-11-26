@@ -2,7 +2,7 @@
 
 | Página | Tamanho | Palavras no .txt | Presentes no .md | Completude |
 |---|---|---|---|---|
-| contrato-0548-artesp-2025 | 448 KB | 59077 | 58966 | 99.81% |
+| contrato-0548-artesp-2025 | 448 KB | 59077 | 58992 | 99.86% |
 | anexo-16-glossario | 69 KB | 8050 | 8017 | 99.59% |
 | anexo-01-regulamento-da-concessao | 37 KB | 4901 | 4901 | 100.00% |
 | anexo-10-condicoes-de-devolucao | 44 KB | 5906 | 5906 | 100.00% |
@@ -32,7 +32,7 @@
 
 ## Palavras do .txt que faltam no .md (as 40 mais frequentes)
 
-- contrato-0548-artesp-2025: i (36), x (28), omitido (14), v (13), rg (7), cpf (7), 2 (3), desocupaçõesnas (1), 3 (1), l (1)
+- contrato-0548-artesp-2025: i (36), x (29), v (13), 2 (3), desocupaçõesnas (1), 3 (1), 7 (1), l (1)
 - anexo-16-glossario: o (8), termo (3), desapropriaçã (3), definido (3), conceito (3), a (2), s (2), credenciament (2), administrativo (1), concessionári (1), centralizador (1), integralizaçã (1), desmobilizaçã (1), monitorament (1), complementare (1)
 - anexo-01-regulamento-da-concessao: nenhuma
 - anexo-10-condicoes-de-devolucao: nenhuma

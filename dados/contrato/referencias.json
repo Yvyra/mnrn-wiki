@@ -1,0 +1,66 @@
+{
+ "links_criados": {
+  "apêndice": 217,
+  "anexo": 589,
+  "item": 385,
+  "cláusula": 412
+ },
+ "links_criados_por_documento": {
+  "anexo-02-sistema-rodoviario": 26,
+  "anexo-03-indicadores-de-desempenho": 44,
+  "anexo-04-estrutura-tarifaria": 45,
+  "anexo-05-servicos-correspondentes-a-funcoes-operacionais": 100,
+  "anexo-06-servicos-de-conservacao-do-sistema-rodoviario": 104,
+  "anexo-07-servicos-correspondentes-a-funcoes-de-ampliacao": 114,
+  "anexo-08-acordo-tripartite": 17,
+  "anexo-10-condicoes-de-devolucao": 22,
+  "anexo-11-penalidades": 43,
+  "anexo-15-transicao-do-sistema-rodoviario": 48,
+  "anexo-16-glossario": 102,
+  "anexo-17-condicoes-tecnicas-necessarias-a-assinatura-do-contrato": 10,
+  "anexo-18-modelos-de-documentos": 6,
+  "anexo-19-manual-de-procedimentos-da-b3": 6,
+  "anexo-20-sistema-automatico-livre": 65,
+  "anexo-22-mecanismo-de-compartilhamento-do-risco-de-demanda": 53,
+  "anexo-23-solucao-de-divergencias": 103,
+  "apendice-c-fichas-relativas-aos-indicadores-de-desempenho": 79,
+  "apendice-d-contrato-de-administracao-de-contas": 14,
+  "apendice-f-sistemas-digitais": 15,
+  "apendice-g-niveis-de-servico": 11,
+  "apendice-h-procedimento-para-a-apresentacao-de-projetos": 27,
+  "apendice-i-adequacoes-geometricas": 5,
+  "contrato-0548-artesp-2025": 544
+ },
+ "sem_link": {
+  "total": 194,
+  "assinatura_obrigatoria": 154,
+  "assinatura_facultativa": 40,
+  "por_documento": {
+   "anexo-02-sistema-rodoviario": 6,
+   "anexo-03-indicadores-de-desempenho": 4,
+   "anexo-04-estrutura-tarifaria": 2,
+   "anexo-05-servicos-correspondentes-a-funcoes-operacionais": 3,
+   "anexo-06-servicos-de-conservacao-do-sistema-rodoviario": 8,
+   "anexo-07-servicos-correspondentes-a-funcoes-de-ampliacao": 50,
+   "anexo-08-acordo-tripartite": 40,
+   "anexo-11-penalidades": 8,
+   "anexo-16-glossario": 5,
+   "anexo-20-sistema-automatico-livre": 3,
+   "apendice-d-contrato-de-administracao-de-contas": 43,
+   "contrato-0548-artesp-2025": 22
+  },
+  "por_motivo": {
+   "item-sem-ancora": 21,
+   "destino-sem-pagina": 87,
+   "sem-contexto": 83,
+   "destino-inexistente": 1,
+   "sem-ancora": 2
+  }
+ },
+ "destino_sem_pagina": {
+  "ANEXO 21": 68,
+  "ANEXO 12": 18,
+  "ANEXO F": 1,
+  "ANEXO 14": 1
+ }
+}

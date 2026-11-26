@@ -1,0 +1,912 @@
+{
+ "fonte": "ata-esclarecimentos-1-lote-nova-raposo",
+ "gerado_por": "scripts/termos_para_md.py",
+ "perguntas": [
+  {
+   "n": 1,
+   "pagina": 1,
+   "ref": "Ref.: Anexo 20. Item: 1.8.2. pág 6",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 2,
+   "pagina": 2,
+   "ref": "Ref.: MEF",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 3,
+   "pagina": 2,
+   "ref": "Ref.: MEF",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 4,
+   "pagina": 2,
+   "ref": "Ref.: Anexo 20. Item 2.4.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 5,
+   "pagina": 3,
+   "ref": "Ref.: Anexo 20. Item 2.4.2",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 6,
+   "pagina": 3,
+   "ref": "Ref.: Anexo 07. Item 3.3.3 (iii)",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 7,
+   "pagina": 4,
+   "ref": "Ref.: Anexo 05. Item 1.2",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 8,
+   "pagina": 4,
+   "ref": "Ref.: Anexo 05. Item 3",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 9,
+   "pagina": 5,
+   "ref": "Ref.: Anexo 06. Item 4.2.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 10,
+   "pagina": 5,
+   "ref": "Ref.: Anexo 02. Item 6 (1) (3)",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 11,
+   "pagina": 5,
+   "ref": "Ref.: Anexo 05. Item 1.4",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 12,
+   "pagina": 6,
+   "ref": "Ref.: Anexo 05. Item 1.4",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 13,
+   "pagina": 6,
+   "ref": "Ref.: Anexo 05. Item 1.3",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 14,
+   "pagina": 6,
+   "ref": "Ref.: Anexo 05. Item 1.3",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 15,
+   "pagina": 6,
+   "ref": "Ref.: Anexo 05. Item 1.7",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 16,
+   "pagina": 7,
+   "ref": "Ref.: Anexo 05. Item 1.7",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 17,
+   "pagina": 7,
+   "ref": "Ref.: Anexo 05. Item 1.7",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 18,
+   "pagina": 7,
+   "ref": "Ref.: Anexo 05. Item 1.3",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 19,
+   "pagina": 7,
+   "ref": "Ref.: Anexo 05. Item 1.3",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 20,
+   "pagina": 7,
+   "ref": "Ref.: Anexo 05. Item 1.3",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 21,
+   "pagina": 8,
+   "ref": "Ref.: Anexo 05. Item 3.",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 22,
+   "pagina": 8,
+   "ref": "Ref.: Anexo 05. Item 4.2.6.1.",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 23,
+   "pagina": 8,
+   "ref": "Ref.: Anexo 05. Item 7.2.2.",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 24,
+   "pagina": 8,
+   "ref": "Ref.: Anexo 02. Item 6.",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 25,
+   "pagina": 8,
+   "ref": "Ref.: Anexo 02. Item 6.",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 26,
+   "pagina": 9,
+   "ref": "Ref.: Anexo 02. Item 6",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 27,
+   "pagina": 9,
+   "ref": "Ref.: Anexo 02. Item 6.",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 28,
+   "pagina": 9,
+   "ref": "Ref.: Anexo 02. Item 6.",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 29,
+   "pagina": 9,
+   "ref": "Ref.: Anexo 05. Item 1.3 e Item 1.41.",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 30,
+   "pagina": 9,
+   "ref": "Ref.: Anexo 05. Item 1.3.",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 31,
+   "pagina": 10,
+   "ref": "Ref.: Anexo 05. Item 1.3.",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 32,
+   "pagina": 10,
+   "ref": "Ref.: Apêndice G",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 33,
+   "pagina": 10,
+   "ref": "Ref.: Apêndice G",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 34,
+   "pagina": 10,
+   "ref": "Ref.: Anexo 6",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 35,
+   "pagina": 11,
+   "ref": "Ref.: Anexo 6",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 36,
+   "pagina": 11,
+   "ref": "Ref.: Anexo 6",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 37,
+   "pagina": 11,
+   "ref": "Ref.: EDR",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 38,
+   "pagina": 11,
+   "ref": "Ref.: EDR",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 39,
+   "pagina": 12,
+   "ref": "Ref.: EDR",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 40,
+   "pagina": 12,
+   "ref": "Ref.: EDR",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 41,
+   "pagina": 12,
+   "ref": "Ref.: EDR",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 42,
+   "pagina": 12,
+   "ref": "Ref.: EDR",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 43,
+   "pagina": 13,
+   "ref": "Ref.: EDR",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 44,
+   "pagina": 13,
+   "ref": "Ref.: 14.17 – Edital de Licitação",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 45,
+   "pagina": 13,
+   "ref": "Ref.: d.1.2, d.2.2 e d.3.1 – Anexo 6 ao Contrato de Concessão",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 46,
+   "pagina": 13,
+   "ref": "Ref.: Anexo 20. Item 1.8.2. pág 6",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 47,
+   "pagina": 14,
+   "ref": "Ref.: MEF",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 48,
+   "pagina": 14,
+   "ref": "Ref.: Anexo 4, Item 1.3. (1)",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 49,
+   "pagina": 14,
+   "ref": "Ref.: Anexo 5. pag. 25",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 50,
+   "pagina": 14,
+   "ref": "Ref.: MEF – Viaturas PMRV",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 51,
+   "pagina": 14,
+   "ref": "Ref.: MEF - Viaturas PMRV",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 52,
+   "pagina": 15,
+   "ref": "Ref.: EVTEA – Faixa domínio áreas urbanas",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 53,
+   "pagina": 15,
+   "ref": "Ref.: Apêndice G",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 54,
+   "pagina": 15,
+   "ref": "Ref.: Anexo 05, Item 7.2.9 (b)",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 55,
+   "pagina": 15,
+   "ref": "Ref.: Iluminação",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 56,
+   "pagina": 16,
+   "ref": "Ref.: EVTEA – Desativação BSO km 18+990",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 57,
+   "pagina": 16,
+   "ref": "Ref.: Apêndice G, Item 2 – Postos SAU",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 58,
+   "pagina": 16,
+   "ref": "Ref.: Apêndice G, Item 2 – Tempos de Chegadas",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 59,
+   "pagina": 17,
+   "ref": "Ref.: Anexo 03 – Indicadores de desempenho pavimento áreas urbanas",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 60,
+   "pagina": 17,
+   "ref": "Ref.: Apêndice G, Item 2 – Sistema de Monitoração de Tráfego por CFTV e ao Sistema de Comunicação com o Usuário",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 61,
+   "pagina": 17,
+   "ref": "Ref.: Cláusulas 16.2, 16.6, 19.3 e 19.4 do Contrato de Concessão",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 62,
+   "pagina": 18,
+   "ref": "Ref.: Cláusula 16.13 do Contrato de Concessão",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 63,
+   "pagina": 19,
+   "ref": "Ref.: Cláusulas 19.1.(vi), 19.2.(v), 19.3 da minuta do Contrato de Concessão",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 64,
+   "pagina": 19,
+   "ref": "Ref.: Cláusula 19.4 do Contrato de Concessão",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 65,
+   "pagina": 20,
+   "ref": "Ref.: EDR",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 66,
+   "pagina": 20,
+   "ref": "Ref.: EDR",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 67,
+   "pagina": 20,
+   "ref": "Ref.: EDR",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 68,
+   "pagina": 20,
+   "ref": "Ref.: EDR",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 69,
+   "pagina": 20,
+   "ref": "Ref.: Anexo 7 e Anexo 21 - EVTEA",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 70,
+   "pagina": 21,
+   "ref": "Ref.: Anexo 6 e Anexo 21 - EVTEA",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 71,
+   "pagina": 21,
+   "ref": "Ref.: ANEXO 12",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 72,
+   "pagina": 21,
+   "ref": "Ref.: ANEXO 21 e ANEXO 12",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 73,
+   "pagina": 21,
+   "ref": "Ref.: ANEXO 21 e ANEXO 12",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 74,
+   "pagina": 21,
+   "ref": "Ref.: ANEXO 21",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 75,
+   "pagina": 22,
+   "ref": "Ref.: ANEXO 21 e ANEXO 12",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 76,
+   "pagina": 22,
+   "ref": "Ref.: ANEXO 21 e ANEXO 12",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 77,
+   "pagina": 22,
+   "ref": "Ref.: Anexo 7 e Anexo 21",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 78,
+   "pagina": 22,
+   "ref": "Ref.: Anexo 12",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 79,
+   "pagina": 23,
+   "ref": "Ref.: Anexo 12",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 80,
+   "pagina": 23,
+   "ref": "Ref.: Anexo 7 e Anexo 12",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 81,
+   "pagina": 23,
+   "ref": "Ref.: Anexo 7, Anexo 12, Anexo 21",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 82,
+   "pagina": 23,
+   "ref": "Ref.: Anexo 7",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 83,
+   "pagina": 24,
+   "ref": "Ref.: Anexos do contrato",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 84,
+   "pagina": 24,
+   "ref": "Ref.: Anexo 7",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 85,
+   "pagina": 24,
+   "ref": "Ref.: Anexo 7",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 86,
+   "pagina": 25,
+   "ref": "Ref.: Anexo 12 e Anexo 21",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 87,
+   "pagina": 25,
+   "ref": "Ref.: Anexo 7, Anexo 21",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 88,
+   "pagina": 25,
+   "ref": "Ref.: Anexo 7, Anexo 21",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 89,
+   "pagina": 25,
+   "ref": "Ref.: Anexo 7, Anexo 21",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 90,
+   "pagina": 25,
+   "ref": "Ref.: Anexo 7, Anexo 21",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 91,
+   "pagina": 26,
+   "ref": "Ref.: Anexo 7",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 92,
+   "pagina": 26,
+   "ref": "Ref.: Anexo 7",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 93,
+   "pagina": 26,
+   "ref": "Ref.: 1.4, 1.12 e 1.14 do Anexo 17 do Edital de Licitação",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 94,
+   "pagina": 27,
+   "ref": "Ref.: Minuta de Contrato - Cláusulas 6.4 e 45.2",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 95,
+   "pagina": 27,
+   "ref": "Ref.: Minuta de Contrato - Cláusulas 6.4 e 45.2",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 96,
+   "pagina": 27,
+   "ref": "Ref.: Minuta de Contrato - Cláusulas 6.4 e 45.2",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 97,
+   "pagina": 28,
+   "ref": "Ref.: Anexo 4 – Estrutura Tarifária - Item 4.13.3 e 4.13.4",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 98,
+   "pagina": 28,
+   "ref": "Ref.: Minuta do Contrato - Cláusulas 14.8 e 14.8.3.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 99,
+   "pagina": 28,
+   "ref": "Ref.: Anexo 20 – Sistema Automático Livre - Item 2.4.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 100,
+   "pagina": 29,
+   "ref": "Ref.: Minuta de Contrato - Cláusula 19.3 e 19.3.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 101,
+   "pagina": 29,
+   "ref": "Ref.: Minuta de Contrato - Cláusula 19.3 e 19.3.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 102,
+   "pagina": 30,
+   "ref": "Ref.: Apêndice D – Contrato de Administração de Contas - Item 17.3; 17.3.1; e 17.3.2",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 103,
+   "pagina": 30,
+   "ref": "Ref.: Minuta de Contrato - Cláusulas 34.1.iv; 34.1.v; e 53.12",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 104,
+   "pagina": 31,
+   "ref": "Ref.: Minuta de Contrato - Cláusulas 11.2.iii e 16.1.xxxii",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 105,
+   "pagina": 31,
+   "ref": "Ref.: Minuta de Contrato - Cláusulas 19.1.xxiii e 19.2.xx",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 106,
+   "pagina": 31,
+   "ref": "Ref.: Minuta de Contrato - Cláusulas 19.1.vii e 19.2.ii",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 107,
+   "pagina": 32,
+   "ref": "Ref.: Anexo 17 – Condições Técnicas - Item 1.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 108,
+   "pagina": 32,
+   "ref": "Ref.: Edital - Item 14.9. 'iv'",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 109,
+   "pagina": 33,
+   "ref": "Ref.: Contrato - Cláusula 19.1.4",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 110,
+   "pagina": 33,
+   "ref": "Ref.: Minuta de Contrato - Cláusula 21.2.3",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 111,
+   "pagina": 33,
+   "ref": "Ref.: Minuta de Contrato - Cláusula 20.2.4",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 112,
+   "pagina": 34,
+   "ref": "Ref.: Anexo 13",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 113,
+   "pagina": 34,
+   "ref": "Ref.: Contrato - Cláusula 26.8",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 114,
+   "pagina": 34,
+   "ref": "Ref.: Contrato - Cláusula 32.2.2",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 115,
+   "pagina": 34,
+   "ref": "Ref.: Contrato - Cláusula 49.3",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 116,
+   "pagina": 35,
+   "ref": "Ref.: Contrato - Cláusula 53.8.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 117,
+   "pagina": 35,
+   "ref": "Ref.: Anexo 4 – Estrutura Tarifária - Item 1.4 Anexo 22 – Mecanismo de Compartilhamento do Risco de Demanda - Item 1.5.3.i",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 118,
+   "pagina": 35,
+   "ref": "Ref.: Anexo 7 – Serviços Correspondentes às Funções de Ampliação - Item 1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 119,
+   "pagina": 36,
+   "ref": "Ref.: Anexo 15 – Regulamento da Transição do Sistema Rodoviário para a Concessionária - Item 1.4",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 120,
+   "pagina": 36,
+   "ref": "Ref.: Anexo 15 – Regulamento da Transição do Sistema Rodoviário para a Concessionária - Item 4.9. (i)",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 121,
+   "pagina": 37,
+   "ref": "Ref.: Anexo 15 – Regulamento da Transição do Sistema Rodoviário para a Concessionária - Item 4.10.3",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 122,
+   "pagina": 37,
+   "ref": "Ref.: Apêndice D – Contrato de Administração de Contas - Item 4.2.1 Anexo 3 – Indicadores de Desempenho dos Serviços Prestados - Item 1.2.i",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 123,
+   "pagina": 38,
+   "ref": "Ref.: Apêndice D – Contrato de Administração de Contas - Item 8.4",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 124,
+   "pagina": 38,
+   "ref": "Ref.: Contrato - Cláusulas 19.2.viii.a e 19.2.ix",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 125,
+   "pagina": 39,
+   "ref": "Ref.: Anexo 7 – Serviços Correspondentes às Funções de Ampliação - Item 3.2.13",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 126,
+   "pagina": 39,
+   "ref": "Ref.: Anexo 7 – Serviços Correspondentes às Funções De Ampliação - Item 3.2.14",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 127,
+   "pagina": 40,
+   "ref": "Ref.: Anexo 20 – Adoção do Sistema Automático Livre - Item 5.1.16.ii",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 128,
+   "pagina": 40,
+   "ref": "Ref.: Anexo 20 – Adoção do Sistema Automático Livre - Item 2",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 129,
+   "pagina": 40,
+   "ref": "Ref.: Anexo 20 – Adoção do Sistema Automático Livre - Item 2.5.1",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 130,
+   "pagina": 41,
+   "ref": "Ref.: Item 14.19.2 do Edital",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 131,
+   "pagina": 41,
+   "ref": "Ref.: Itens 14.17 e 14.19 do Edital",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 132,
+   "pagina": 42,
+   "ref": "Ref.: Anexos 6 e 7",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 133,
+   "pagina": 43,
+   "ref": "Ref.: Anexo 7",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 134,
+   "pagina": 43,
+   "ref": "Ref.: Anexo 07",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 135,
+   "pagina": 44,
+   "ref": "Ref.: Anexo 07",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 136,
+   "pagina": 44,
+   "ref": "Ref.: Anexo 07",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 137,
+   "pagina": 44,
+   "ref": "Ref.: Anexo 7",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 138,
+   "pagina": 45,
+   "ref": "Ref.: Anexo 02",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 139,
+   "pagina": 45,
+   "ref": "Ref.: Anexo 21 - Item 2.10.20",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 140,
+   "pagina": 46,
+   "ref": "Ref.: Anexo 2",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 141,
+   "pagina": 46,
+   "ref": "Ref.: Anexo 7",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 142,
+   "pagina": 46,
+   "ref": "Ref.: Anexo 7",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 143,
+   "pagina": 47,
+   "ref": "Ref.: Estudo de Tráfego",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 144,
+   "pagina": 47,
+   "ref": "Ref.: Estudo de Tráfego",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 145,
+   "pagina": 47,
+   "ref": "Ref.: Estudo de Tráfego",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 146,
+   "pagina": 48,
+   "ref": "Ref.: Projeto Funcional",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 147,
+   "pagina": 48,
+   "ref": "Ref.: Projeto Funcional",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 148,
+   "pagina": 48,
+   "ref": "Ref.: Anexo 21",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 149,
+   "pagina": 48,
+   "ref": "Ref.: Cláusulas 16.2, 16.6, 19.3 e 19.4 do Contrato de Concessão",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 150,
+   "pagina": 49,
+   "ref": "Ref.: Cláusula 16.13 do Contrato de Concessão",
+   "fora_da_faixa": false
+  },
+  {
+   "n": 151,
+   "pagina": 50,
+   "ref": "Ref.: Cláusulas 19.1.(vi), 19.2.(v), 19.3 da minuta do Contrato de Concessão",
+   "fora_da_faixa": false
+  }
+ ]
+}

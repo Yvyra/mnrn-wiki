@@ -1,0 +1,2534 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "existente",
+    "nome": "SP-270",
+    "rodovia": "SP-270",
+    "km": "10,940 ao 34,065",
+    "pagina": 3,
+    "extensao_declarada_km": 23.125,
+    "reta_km": 22.37,
+    "razao": 0.967,
+    "desenho": "2 pontos (início e fim)",
+    "papel": "início",
+    "rotulo": "SP-270 – início",
+    "prec": {
+     "tipo": "GMS",
+     "casas": 5.6,
+     "gms_seg": 2,
+     "alta": false,
+     "txt": "GMS, centésimos de segundo (≈5,6 casas em graus) – menor precisão"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.71125,
+     -23.5731583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "existente",
+    "nome": "SP-270",
+    "rodovia": "SP-270",
+    "km": "10,940 ao 34,065",
+    "pagina": 3,
+    "extensao_declarada_km": 23.125,
+    "reta_km": 22.37,
+    "razao": 0.967,
+    "desenho": "2 pontos (início e fim)",
+    "papel": "fim",
+    "rotulo": "SP-270 – fim",
+    "prec": {
+     "tipo": "GMS",
+     "casas": 5.6,
+     "gms_seg": 2,
+     "alta": false,
+     "txt": "GMS, centésimos de segundo (≈5,6 casas em graus) – menor precisão"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.9284472,
+     -23.6023472
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "existente",
+    "nome": "SP-029",
+    "rodovia": "SP-029",
+    "km": "32,58 ao 43,70",
+    "pagina": 3,
+    "extensao_declarada_km": 11.12,
+    "reta_km": 9.478,
+    "razao": 0.852,
+    "desenho": "2 pontos (início e fim)",
+    "papel": "início",
+    "rotulo": "SP-029 – início",
+    "prec": {
+     "tipo": "GMS",
+     "casas": 5.6,
+     "gms_seg": 2,
+     "alta": false,
+     "txt": "GMS, centésimos de segundo (≈5,6 casas em graus) – menor precisão"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.9288639,
+     -23.5182472
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "existente",
+    "nome": "SP-029",
+    "rodovia": "SP-029",
+    "km": "32,58 ao 43,70",
+    "pagina": 3,
+    "extensao_declarada_km": 11.12,
+    "reta_km": 9.478,
+    "razao": 0.852,
+    "desenho": "2 pontos (início e fim)",
+    "papel": "fim",
+    "rotulo": "SP-029 – fim",
+    "prec": {
+     "tipo": "GMS",
+     "casas": 5.6,
+     "gms_seg": 2,
+     "alta": false,
+     "txt": "GMS, centésimos de segundo (≈5,6 casas em graus) – menor precisão"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.9184944,
+     -23.6029556
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "existente",
+    "nome": "Trecho Cotia – Embu das Artes",
+    "rodovia": "Trecho Cotia – Embu das Artes",
+    "km": null,
+    "pagina": 3,
+    "extensao_declarada_km": null,
+    "reta_km": null,
+    "razao": null,
+    "desenho": "só ponto de início (fim sem coordenada: BR-116)",
+    "papel": "início",
+    "rotulo": "Trecho Cotia – Embu das Artes – início",
+    "prec": {
+     "tipo": "GMS",
+     "casas": 5.6,
+     "gms_seg": 2,
+     "alta": false,
+     "txt": "GMS, centésimos de segundo (≈5,6 casas em graus) – menor precisão"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.9247083,
+     -23.6042583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "remanescente",
+    "nome": "SP-280",
+    "rodovia": "SP-280",
+    "km": "13,290 ao 54,140",
+    "pagina": 4,
+    "extensao_declarada_km": 40.85,
+    "reta_km": 37.735,
+    "razao": 0.924,
+    "desenho": "2 pontos (início e fim)",
+    "papel": "início",
+    "rotulo": "SP-280 – início",
+    "prec": {
+     "tipo": "GMS",
+     "casas": 5.6,
+     "gms_seg": 2,
+     "alta": false,
+     "txt": "GMS, centésimos de segundo (≈5,6 casas em graus) – menor precisão"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.747925,
+     -23.52045
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "remanescente",
+    "nome": "SP-280",
+    "rodovia": "SP-280",
+    "km": "13,290 ao 54,140",
+    "pagina": 4,
+    "extensao_declarada_km": 40.85,
+    "reta_km": 37.735,
+    "razao": 0.924,
+    "desenho": "2 pontos (início e fim)",
+    "papel": "fim",
+    "rotulo": "SP-280 – fim",
+    "prec": {
+     "tipo": "GMS",
+     "casas": 5.6,
+     "gms_seg": 2,
+     "alta": false,
+     "txt": "GMS, centésimos de segundo (≈5,6 casas em graus) – menor precisão"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -47.1071972,
+     -23.4393472
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Ponte sobre o Rio Tietê (av. Da Consolação)",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Faixa adicional nos dois sentidos",
+    "intervencao_herdada": false,
+    "pagina": 19,
+    "extensao_declarada_km": 0.35,
+    "reta_km": 0.31,
+    "razao": 0.885,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Ponte sobre o Rio Tietê (av. Da Consolação) – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 7,
+     "gms_seg": null,
+     "alta": true,
+     "txt": "7 casas decimais em graus – alta precisão (≥ 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.8331498,
+     -23.5097209
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Ponte sobre o Rio Tietê (av. Da Consolação)",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Faixa adicional nos dois sentidos",
+    "intervencao_herdada": false,
+    "pagina": 19,
+    "extensao_declarada_km": 0.35,
+    "reta_km": 0.31,
+    "razao": 0.885,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Ponte sobre o Rio Tietê (av. Da Consolação) – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 5,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "5 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.83418,
+     -23.51234
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua da Minha",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": false,
+    "pagina": 19,
+    "extensao_declarada_km": 0.2,
+    "reta_km": 0.195,
+    "razao": 0.974,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Rua da Minha – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.9185,
+     -23.6035
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua da Minha",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": false,
+    "pagina": 19,
+    "extensao_declarada_km": 0.2,
+    "reta_km": 0.195,
+    "razao": 0.974,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Rua da Minha – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.9166,
+     -23.6033
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "R. Esmeralda",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.966,
+    "reta_km": 0.961,
+    "razao": 0.995,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "R. Esmeralda – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.9166,
+     -23.6033
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "R. Esmeralda",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.966,
+    "reta_km": 0.961,
+    "razao": 0.995,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "R. Esmeralda – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.9074,
+     -23.6014
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Alameda Tuca",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.67,
+    "reta_km": 0.656,
+    "razao": 0.978,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Alameda Tuca – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.8928,
+     -23.5993
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Alameda Tuca",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.67,
+    "reta_km": 0.656,
+    "razao": 0.978,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Alameda Tuca – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.8864,
+     -23.5999
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Copersúcar",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.107,
+    "reta_km": 0.099,
+    "razao": 0.922,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Rua Copersúcar – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.8826,
+     -23.6005
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Copersúcar",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.107,
+    "reta_km": 0.099,
+    "razao": 0.922,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Rua Copersúcar – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 1,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "1 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.8818,
+     -23.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "R. Maria do Rosário",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.104,
+    "reta_km": 0.068,
+    "razao": 0.65,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "R. Maria do Rosário – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.8753,
+     -23.5959
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "R. Maria do Rosário",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.104,
+    "reta_km": 0.068,
+    "razao": 0.65,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "R. Maria do Rosário – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.8758,
+     -23.5955
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Avenida Marginal",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.973,
+    "reta_km": 0.862,
+    "razao": 0.886,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Avenida Marginal – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.8422,
+     -23.5975
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Avenida Marginal",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.973,
+    "reta_km": 0.862,
+    "razao": 0.886,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Avenida Marginal – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.8506,
+     -23.5984
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Jaime Cunha",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.201,
+    "reta_km": 0.204,
+    "razao": 1.014,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Rua Jaime Cunha – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.8481,
+     -23.5995
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Jaime Cunha",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.201,
+    "reta_km": 0.204,
+    "razao": 1.014,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Rua Jaime Cunha – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.8463,
+     -23.6003
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Perucaia",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.31,
+    "reta_km": 0.306,
+    "razao": 0.988,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Rua Perucaia – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7126,
+     -23.5736
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Perucaia",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.31,
+    "reta_km": 0.306,
+    "razao": 0.988,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Rua Perucaia – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7154,
+     -23.5746
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Martinho Claro",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.815,
+    "reta_km": 0.773,
+    "razao": 0.948,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Rua Martinho Claro – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 5,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "5 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.71739,
+     -23.57495
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Martinho Claro",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.815,
+    "reta_km": 0.773,
+    "razao": 0.948,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Rua Martinho Claro – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 5,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "5 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.72454,
+     -23.57727
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Emmanuel Guedes",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.37,
+    "reta_km": 0.359,
+    "razao": 0.969,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Rua Emmanuel Guedes – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 5,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "5 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.72521,
+     -23.57744
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Emmanuel Guedes",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.37,
+    "reta_km": 0.359,
+    "razao": 0.969,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Rua Emmanuel Guedes – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 5,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "5 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.72839,
+     -23.57882
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Esplanada",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.095,
+    "reta_km": 0.091,
+    "razao": 0.953,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Rua Esplanada – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 3,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "3 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7177,
+     -23.576
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Esplanada",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.095,
+    "reta_km": 0.091,
+    "razao": 0.953,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Rua Esplanada – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7171,
+     -23.5754
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Antônio Mariani",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.683,
+    "reta_km": 0.319,
+    "razao": 0.468,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Rua Antônio Mariani – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7208,
+     -23.5764
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Antônio Mariani",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.683,
+    "reta_km": 0.319,
+    "razao": 0.468,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Rua Antônio Mariani – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 5,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "5 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.71768,
+     -23.57612
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Hugo Carolini",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.643,
+    "reta_km": 0.64,
+    "razao": 0.995,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Rua Hugo Carolini – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7266,
+     -23.5786
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Hugo Carolini",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.643,
+    "reta_km": 0.64,
+    "razao": 0.995,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Rua Hugo Carolini – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7208,
+     -23.5764
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Prof. Maximo Ribeiro Nunes",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 1.174,
+    "reta_km": 1.157,
+    "razao": 0.986,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Rua Prof. Maximo Ribeiro Nunes – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7385,
+     -23.5853
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Prof. Maximo Ribeiro Nunes",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 1.174,
+    "reta_km": 1.157,
+    "razao": 0.986,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Rua Prof. Maximo Ribeiro Nunes – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7286,
+     -23.5802
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Benedito Branco de Abreu",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.299,
+    "reta_km": 0.296,
+    "razao": 0.989,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Rua Benedito Branco de Abreu – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7439,
+     -23.5853
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Benedito Branco de Abreu",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.299,
+    "reta_km": 0.296,
+    "razao": 0.989,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Rua Benedito Branco de Abreu – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 3,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "3 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.741,
+     -23.5854
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Bernardo dos Santos",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.601,
+    "reta_km": 0.581,
+    "razao": 0.967,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Rua Bernardo dos Santos – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7526,
+     -23.5868
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Bernardo dos Santos",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.601,
+    "reta_km": 0.581,
+    "razao": 0.967,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Rua Bernardo dos Santos – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 3,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "3 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.747,
+     -23.5858
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Noronha Santos",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.216,
+    "reta_km": 0.221,
+    "razao": 1.024,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Rua Noronha Santos – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 3,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "3 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.767,
+     -23.585
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Noronha Santos",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.216,
+    "reta_km": 0.221,
+    "razao": 1.024,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Rua Noronha Santos – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7649,
+     -23.5855
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Av. Valeriano Sousa",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.22,
+    "reta_km": 0.219,
+    "razao": 0.994,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Av. Valeriano Sousa – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7911,
+     -23.5873
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Av. Valeriano Sousa",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.22,
+    "reta_km": 0.219,
+    "razao": 0.994,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Av. Valeriano Sousa – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7894,
+     -23.5861
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "R. Camélia Morano",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.314,
+    "reta_km": 0.311,
+    "razao": 0.99,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "R. Camélia Morano – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 3,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "3 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.795,
+     -23.5895
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "R. Camélia Morano",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.314,
+    "reta_km": 0.311,
+    "razao": 0.99,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "R. Camélia Morano – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7925,
+     -23.5879
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Cachoeira Poraquê",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.508,
+    "reta_km": 0.51,
+    "razao": 1.005,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Cachoeira Poraquê – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7929,
+     -23.5876
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Cachoeira Poraquê",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.508,
+    "reta_km": 0.51,
+    "razao": 1.005,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Cachoeira Poraquê – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7971,
+     -23.5901
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Sylvio Lagreca",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 1.262,
+    "reta_km": 1.127,
+    "razao": 0.893,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Rua Sylvio Lagreca – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.8072,
+     -23.5932
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Sylvio Lagreca",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 1.262,
+    "reta_km": 1.127,
+    "razao": 0.893,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Rua Sylvio Lagreca – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7966,
+     -23.5903
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Viaduto Procurador Silvio de Ulhoa Cintra",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.862,
+    "reta_km": 0.814,
+    "razao": 0.945,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Viaduto Procurador Silvio de Ulhoa Cintra – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7991,
+     -23.5912
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Viaduto Procurador Silvio de Ulhoa Cintra",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.862,
+    "reta_km": 0.814,
+    "razao": 0.945,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Viaduto Procurador Silvio de Ulhoa Cintra – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 3,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "3 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.807,
+     -23.5923
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Avenida Luciano Laurana",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.687,
+    "reta_km": 0.668,
+    "razao": 0.973,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Avenida Luciano Laurana – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7686,
+     -23.5838
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Avenida Luciano Laurana",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.687,
+    "reta_km": 0.668,
+    "razao": 0.973,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Avenida Luciano Laurana – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 3,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "3 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7751,
+     -23.583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua José Cerqueira Bastos",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.123,
+    "reta_km": 0.124,
+    "razao": 1.011,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Rua José Cerqueira Bastos – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 3,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "3 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7581,
+     -23.586
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua José Cerqueira Bastos",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.123,
+    "reta_km": 0.124,
+    "razao": 1.011,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Rua José Cerqueira Bastos – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7593,
+     -23.5858
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Azem Abdalla Azem",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.733,
+    "reta_km": 0.764,
+    "razao": 1.042,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Rua Azem Abdalla Azem – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 5,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "5 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.72988,
+     -23.58089
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Azem Abdalla Azem",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 0.733,
+    "reta_km": 0.764,
+    "razao": 1.042,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Rua Azem Abdalla Azem – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 5,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "5 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.73659,
+     -23.58395
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Ari Aps",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 1.042,
+    "reta_km": 1.011,
+    "razao": 0.97,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Rua Ari Aps – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7374,
+     -23.5842
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Ari Aps",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vias marginais contínuas com a recuperação das vias locais existentes",
+    "intervencao_herdada": true,
+    "pagina": 19,
+    "extensao_declarada_km": 1.042,
+    "reta_km": 1.011,
+    "razao": 0.97,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Rua Ari Aps – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7472,
+     -23.5856
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Av Francisco Morato",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vala e túnel",
+    "intervencao_herdada": false,
+    "pagina": 19,
+    "extensao_declarada_km": null,
+    "reta_km": 0.941,
+    "razao": null,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Av Francisco Morato – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.6985,
+     -23.5719
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Av Francisco Morato",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vala e túnel",
+    "intervencao_herdada": false,
+    "pagina": 19,
+    "extensao_declarada_km": null,
+    "reta_km": 0.941,
+    "razao": null,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Av Francisco Morato – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 3,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "3 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.707,
+     -23.5752
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Avenida Escola Politécnica",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de Viaduto",
+    "intervencao_herdada": false,
+    "pagina": 19,
+    "extensao_declarada_km": null,
+    "reta_km": 0.27,
+    "razao": null,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Avenida Escola Politécnica – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 5,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "5 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.73204,
+     -23.54945
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Avenida Escola Politécnica",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de Viaduto",
+    "intervencao_herdada": false,
+    "pagina": 19,
+    "extensao_declarada_km": null,
+    "reta_km": 0.27,
+    "razao": null,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Avenida Escola Politécnica – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 5,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "5 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.73214,
+     -23.54702
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Marginal Pinheiros",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de nova Ponte",
+    "intervencao_herdada": false,
+    "pagina": 19,
+    "extensao_declarada_km": null,
+    "reta_km": 0.758,
+    "razao": null,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Marginal Pinheiros – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7035,
+     -23.5694
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Marginal Pinheiros",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de nova Ponte",
+    "intervencao_herdada": false,
+    "pagina": 19,
+    "extensao_declarada_km": null,
+    "reta_km": 0.758,
+    "razao": null,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Marginal Pinheiros – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.6991,
+     -23.5749
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Marginal Pinheiros",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de nova Ponte",
+    "intervencao_herdada": false,
+    "pagina": 19,
+    "extensao_declarada_km": null,
+    "reta_km": 0.758,
+    "razao": null,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "observacao": "original: linha repetida",
+    "papel": "início",
+    "rotulo": "Marginal Pinheiros – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7035,
+     -23.5694
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Marginal Pinheiros",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de nova Ponte",
+    "intervencao_herdada": false,
+    "pagina": 19,
+    "extensao_declarada_km": null,
+    "reta_km": 0.758,
+    "razao": null,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "observacao": "original: linha repetida",
+    "papel": "fim",
+    "rotulo": "Marginal Pinheiros – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.6991,
+     -23.5749
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Praca Oliveira Penteado",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Inversão de sentido na Praça Oliveira Penteado",
+    "intervencao_herdada": false,
+    "pagina": 19,
+    "extensao_declarada_km": null,
+    "reta_km": 0.181,
+    "razao": null,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Praca Oliveira Penteado – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7025,
+     -23.5721
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Praca Oliveira Penteado",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Inversão de sentido na Praça Oliveira Penteado",
+    "intervencao_herdada": false,
+    "pagina": 19,
+    "extensao_declarada_km": null,
+    "reta_km": 0.181,
+    "razao": null,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Praca Oliveira Penteado – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7032,
+     -23.5706
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Alvarenga",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Ampliação da alça da Rua Alvarenga",
+    "intervencao_herdada": false,
+    "pagina": 19,
+    "extensao_declarada_km": null,
+    "reta_km": 0.37,
+    "razao": null,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Rua Alvarenga – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7116,
+     -23.5703
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Alvarenga",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Ampliação da alça da Rua Alvarenga",
+    "intervencao_herdada": false,
+    "pagina": 19,
+    "extensao_declarada_km": null,
+    "reta_km": 0.37,
+    "razao": null,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Rua Alvarenga – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7111,
+     -23.5736
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Reação",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Inversão de sentido",
+    "intervencao_herdada": false,
+    "pagina": 19,
+    "extensao_declarada_km": null,
+    "reta_km": 0.358,
+    "razao": null,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Rua Reação – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7085,
+     -23.5723
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Reação",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Inversão de sentido",
+    "intervencao_herdada": false,
+    "pagina": 19,
+    "extensao_declarada_km": null,
+    "reta_km": 0.358,
+    "razao": null,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Rua Reação – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 4,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "4 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.7119,
+     -23.5731
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Sapetuba",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vala e túnel e inversão de sentido",
+    "intervencao_herdada": false,
+    "pagina": 19,
+    "extensao_declarada_km": null,
+    "reta_km": 0.552,
+    "razao": null,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "início",
+    "rotulo": "Rua Sapetuba – início",
+    "prec": {
+     "tipo": "graus",
+     "casas": 3,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "3 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.712,
+     -23.5732
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "doc": "anexo-02-sistema-rodoviario",
+    "camada": "devolvido",
+    "nome": "Rua Sapetuba",
+    "rodovia": null,
+    "km": null,
+    "intervencao": "Implantação de vala e túnel e inversão de sentido",
+    "intervencao_herdada": false,
+    "pagina": 19,
+    "extensao_declarada_km": null,
+    "reta_km": 0.552,
+    "razao": null,
+    "desenho": "2 pontos (início e fim); o traçado OSM, quando aceito, é acrescentado no mapa",
+    "papel": "fim",
+    "rotulo": "Rua Sapetuba – fim",
+    "prec": {
+     "tipo": "graus",
+     "casas": 3,
+     "gms_seg": null,
+     "alta": false,
+     "txt": "3 casas decimais em graus – menor precisão (< 7 casas)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.707,
+     -23.5751
+    ]
+   }
+  }
+ ]
+}

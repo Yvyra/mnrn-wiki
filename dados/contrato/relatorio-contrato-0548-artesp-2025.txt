@@ -1,0 +1,14 @@
+tabela p.10: 2x2 | ['Anexo 1', 'Regulamento da Concessão']
+tabela p.11: 18x2 | ['Anexo 3', 'Indicadores de Desempenho']
+tabela p.12: 3x2 | ['Anexo 21', 'Estudo de Viabilidade Técnico-Econômica (EVTE)']
+tabela p.12: 10x2 | ['A.1', 'Cadastro de OAEs e OACs']
+imagem extraída: contrato-0548-artesp-2025-p118-1.png (1 KB)
+imagem extraída: contrato-0548-artesp-2025-p119-1.png (1 KB)
+imagem extraída: contrato-0548-artesp-2025-p119-2.png (1 KB)
+título com diferença índice/corpo (0.996): 'DO COMPARTILHAMENTO DO RISCO DE VARIAÇÃO DO VALOR DESTINADO A DESAPROPRIAÇÕES E DESOCUPAÇÕESNAS INTERVENÇÕES RAPOSO TAVARES' | corpo: 'DO COMPARTILHAMENTO DO RISCO DE VARIAÇÃO DO VALOR DESTINADO A DESAPROPRIAÇÕES E DESOCUPAÇÕES NAS INTERVENÇÕES RAPOSO TAVARES'
+título com diferença índice/corpo (0.997): 'Da Consulta e Audiência Públicas e demais procedimentos de transparência e de participação da sociedade no planejamento da execução de adequações, intervenções e investimentos' | corpo: 'Da Consulta e Audiência Pública e demais procedimentos de transparência e de participação da sociedade no planejamento da execução de adequações, intervenções e investimentos'
+original: número repetido; âncora c43-4 -> c43-4-2 (p.118)
+original: número 51.2 dentro da Cláusula 52 (p.129); âncora com o número literal
+original: o índice numera 19.20; o corpo numera 19.14 (p.58)
+original: o índice numera 19.21; o corpo numera 19.15 (p.58)
+dado pessoal omitido: 14

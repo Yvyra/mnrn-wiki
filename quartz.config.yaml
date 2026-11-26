@@ -133,6 +133,23 @@ plugins:
     enabled: true
   - source: "@quartz-community/explorer"
     enabled: true
+    options:
+      # Ordem: pasta do contrato primeiro; dentro dela, contrato integral, anexos, apêndices, demais documentos.
+      mapFn: >-
+        (node) => { if (node.isFolder && node.slugSegment === "contrato") node.displayName = "Contrato 0548/ARTESP/2025";
+        else if (!node.isFolder && node.slugSegment === "contrato-0548-artesp-2025") node.displayName = "★ Contrato completo (texto integral)"; }
+      sortFn: >-
+        (a, b) => { const r = (n) => { const s = n.slugSegment || "";
+        if (n.isFolder) return s === "contrato" ? -2 : -1;
+        if (s === "contrato-0548-artesp-2025") return 0;
+        if (s.startsWith("anexo-")) return 1;
+        if (s.startsWith("apendice-")) return 2;
+        if (s === "referencias-sem-link") return 4;
+        return 3; };
+        const ra = r(a), rb = r(b); if (ra !== rb) return ra - rb;
+        const ka = ra === 3 ? (a.displayName || "") : (a.slugSegment || "");
+        const kb = rb === 3 ? (b.displayName || "") : (b.slugSegment || "");
+        return ka.localeCompare(kb, undefined, { numeric: true, sensitivity: "base" }); }
     layout:
       position: left
       priority: 50

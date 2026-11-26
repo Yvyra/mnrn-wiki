@@ -1,0 +1,28 @@
+token colado descartado: 1Observação:
+tabela p.18: 7x5 | ['Data de Emissão', 'Data de Execução Prevista', 'Número de Mudas Previstas']
+tabela p.19: 34x8 | ['Lista de Trechos', 'exten', '']
+tabela p.20: 3x8 | ['Lista de Trechos', 'exten', '']
+tabela p.21: 39x6 | ['', '', '']
+número de página descartado: 2
+original: número solto no topo da p.21 ("2"), descartado
+tabela p.22: 10x6 | ['', '', '']
+número de página descartado: 2
+original: número solto no topo da p.22 ("2"), descartado
+imagem extraída: anexo-02-sistema-rodoviario-p5-2.jpg (511 KB)
+imagem extraída: anexo-02-sistema-rodoviario-p6-2.jpg (479 KB)
+imagem extraída: anexo-02-sistema-rodoviario-p7-2.jpg (509 KB)
+imagem extraída: anexo-02-sistema-rodoviario-p8-2.jpg (490 KB)
+imagem extraída: anexo-02-sistema-rodoviario-p9-2.jpg (462 KB)
+imagem extraída: anexo-02-sistema-rodoviario-p10-2.jpg (395 KB)
+imagem extraída: anexo-02-sistema-rodoviario-p11-2.jpg (388 KB)
+imagem extraída: anexo-02-sistema-rodoviario-p12-2.jpg (474 KB)
+imagem extraída: anexo-02-sistema-rodoviario-p13-2.jpg (399 KB)
+imagem extraída: anexo-02-sistema-rodoviario-p14-2.jpg (480 KB)
+token colado descartado: Artes1
+nota de rodapé p.3: ...Artes1 -> [^p3-1]
+nota de rodapé p.3: [^p3-1] = Observação: A CONCESSIONÁRIA será responsável por desenvolver o PROJET
+cabeçalho repetido descartado (p.20): Lista de Trechos | exten | Lat i | Long i | Lat f | Long f | Intervenção
+cabeçalho repetido descartado (p.22): Caso 1 – Raposo Tavares Urbana | Caso 2 – Castello Branco | Caso 3 – Trecho Urbano da SP-029 e trecho Cotia-Embu | Informações Gerais | Rodovias | SP-270 entre km 10,94 ao km 34,065 | SP-280 entre o km 13,29 ao km 26,66 | SP-029 entre km 32,58 e km 43,70 e trecho urbano do trecho Embu-Cotia
+tabela p.19: colunas 2 e 3 juntadas em uma (coluna partida no original)
+mapa interativo embutido após a tabela p.19: anexo-02-sistema-rodoviario.htm
+mapa interativo embutido após a tabela p.21: anexo-02-sistema-rodoviario-t3-trechos.htm

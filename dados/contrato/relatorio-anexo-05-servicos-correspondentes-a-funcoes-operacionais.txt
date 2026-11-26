@@ -1,0 +1,33 @@
+tabela p.5: 7x7 | ['ATIVIDADE', '', '']
+tabela p.6: 11x7 | ['ATIVIDADE', '', '']
+tabela p.6: 6x7 | ['ATIVIDADE', '', '']
+tabela p.7: 7x7 | ['ATIVIDADE', '', '']
+tabela p.67: 20x9 | ['', 'DISCRIMINAÇÃO', '']
+tabela p.71: 11x7 | ['ATIVIDADE', '', '']
+tabela p.72: 15x7 | ['ATIVIDADE', '', '']
+tabela p.73: 11x7 | ['ATIVIDADE', '', '']
+original: número repetido; âncora i5-2-7-v -> i5-2-7-v-2 (p.42)
+original: número repetido; âncora i7-2-3-a -> i7-2-3-a-2 (p.54)
+original: número repetido; âncora i7-2-3-b -> i7-2-3-b-2 (p.54)
+original: número repetido; âncora i7-2-3-c -> i7-2-3-c-2 (p.54)
+original: número repetido; âncora i7-2-3-a -> i7-2-3-a-3 (p.54)
+original: número repetido; âncora i7-2-3-b -> i7-2-3-b-3 (p.55)
+original: número repetido; âncora i7-2-3-c -> i7-2-3-c-3 (p.55)
+original: número repetido; âncora i7-2-3-d -> i7-2-3-d-2 (p.55)
+original: número repetido; id i13 -> i13-2
+cabeçalho repetido descartado (p.6): ATIVIDADE | ITEM DO | PRAZO | ANEXO | PROGRAMA INICIAL
+cabeçalho repetido descartado (p.7): ATIVIDADE | ITEM DO | PRAZO | ANEXO | PROGRAMA DE ADEQUAÇÃO INICIAL
+cabeçalho repetido descartado (p.72): ATIVIDADE | ITEM DO | PRAZO | ANEXO | DEMAIS PRAZOS
+cabeçalho repetido descartado (p.73): ATIVIDADE | ITEM DO | PRAZO | ANEXO | DEMAIS PRAZOS
+tabela p.5: coluna 1 é uma fita de 5 pt: juntada à coluna 2
+tabela p.5: coluna 2 é uma fita de 5 pt: juntada à coluna 3
+tabela p.5: linha 2 junta-se à linha de cima (continuação do texto do cabeçalho)
+tabela p.6: coluna 1 é uma fita de 5 pt: juntada à coluna 2
+tabela p.6: coluna 2 é uma fita de 5 pt: juntada à coluna 3
+tabela p.6: linha 2 junta-se à linha de cima (continuação do texto do cabeçalho)
+tabela p.67: coluna 1 é uma fita de 5 pt: juntada à coluna 2
+tabela p.67: coluna 2 é uma fita de 5 pt: juntada à coluna 3
+tabela p.67: coluna 3 é uma fita de 5 pt: juntada à coluna 4
+tabela p.71: coluna 1 é uma fita de 5 pt: juntada à coluna 2
+tabela p.71: coluna 2 é uma fita de 5 pt: juntada à coluna 3
+tabela p.71: linha 2 junta-se à linha de cima (continuação do texto do cabeçalho)

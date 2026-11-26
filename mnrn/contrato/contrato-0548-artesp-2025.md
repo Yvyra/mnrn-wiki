@@ -13,6 +13,7 @@ termos_do_contrato: true
 
 > [!note] Texto integral reproduzido do documento oficial; não editar à mão
 > Página gerada por `scripts/contrato_para_md.py`. Cabeçalhos e rodapés repetidos foram removidos. Os marcadores "pg. N" indicam o início de cada página do PDF. Análises ficam em páginas próprias, como [[contrato-concessao-nova-raposo]].
+> Dados pessoais dos signatários (CPF, RG, e-mail pessoal, conta bancária) foram omitidos nesta página. Consulte-os no documento original publicado pela ARTESP: [pacote do documento](https://dadosabertos.artesp.sp.gov.br/dataset/b2ac626a-6425-4c74-80ef-9e95a5409f5f/resource/4371010d-1b39-461a-9e53-92c66fd40633/download/raposo-castello-contrato_anexos-e-apendices.rar) ([conjunto de dados](https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias)).
 
 ---
 pg. 1 ^pg1
@@ -139,19 +140,19 @@ Este CONTRATO DE CONCESSÃO tem por finalidade disciplinar a relação de delega
 
 De um lado, na qualidade de PODER CONCEDENTE:
 
-o ESTADO DE SÃO PAULO , por intermédio da Secretaria de Parcerias em Investimentos - SPI, inscrita no CNPJ/MF sob o nº 96.480.850/0001-03, com sede na Rua Iaiá, nº 126, Itaim Bibi, CEP.: 04542-906, São Paulo/SP, neste ato representada por seu Secretário de Estado, Sr. Rafael Antonio Cren Benini, portador do RG nº 25.243.050-5 e CPF/MF nº 223.011.918-42.
+o ESTADO DE SÃO PAULO , por intermédio da Secretaria de Parcerias em Investimentos - SPI, inscrita no CNPJ/MF sob o nº 96.480.850/0001-03, com sede na Rua Iaiá, nº 126, Itaim Bibi, CEP.: 04542-906, São Paulo/SP, neste ato representada por seu Secretário de Estado, Sr. Rafael Antonio Cren Benini, portador do RG nº [RG omitido] e CPF/MF nº [CPF omitido].
 
 De outro lado, na qualidade de CONCESSIONÁRIA ou CONTRATADA:
 
-CONCESSIONÁRIA ECOVIAS RAPOSO-CASTELO S.A. , inscrita no CNPJ sob o nº 58.607.200/0001-97, com sede na Avenida Tamboré, nº 267, Conj. 201B, 20º andar, Torre Norte do Condomínio Corporate Alphaville, Alphaville, CEP.: 06460-000, Barueri/SP, neste ato representada por seu Diretor Presidente, Sr. Rui Juarez Klein, portador do RG nº 1064167776 – SSP/RS e CPF nº 938.683.830-34 e por seu Diretor Superintendente, Sr. Igor Freitas Barros, portador do RG nº 13.324.152 – SSP/MG e CPF nº 076.904.896-05.
+CONCESSIONÁRIA ECOVIAS RAPOSO-CASTELO S.A. , inscrita no CNPJ sob o nº 58.607.200/0001-97, com sede na Avenida Tamboré, nº 267, Conj. 201B, 20º andar, Torre Norte do Condomínio Corporate Alphaville, Alphaville, CEP.: 06460-000, Barueri/SP, neste ato representada por seu Diretor Presidente, Sr. Rui Juarez Klein, portador do RG nº [RG omitido] e CPF nº [CPF omitido] e por seu Diretor Superintendente, Sr. Igor Freitas Barros, portador do RG nº [RG omitido] e CPF nº [CPF omitido].
 
 Com a interveniência-anuência da:
 
-AGÊNCIA REGULADORA DE SERVIÇOS PÚBLICOS DELEGADOS DE TRANSPORTE DO ESTADO DE SÃO PAULO – ARTESP, inscrita no CNPJ sob o nº 05.051.955/0001- 91, com sede na Rua Iguatemi, 105 – Itaim Bibi – CEP.: 01451-011 - São Paulo/SP, neste ato representada por seu Diretor-Presidente, Sr. André Isper Rodrigues Barnabé, portador do RG nº 47.871.103-7 e CPF nº 409.636.828-81, doravante denominada simplesmente ARTESP;
+AGÊNCIA REGULADORA DE SERVIÇOS PÚBLICOS DELEGADOS DE TRANSPORTE DO ESTADO DE SÃO PAULO – ARTESP, inscrita no CNPJ sob o nº 05.051.955/0001- 91, com sede na Rua Iguatemi, 105 – Itaim Bibi – CEP.: 01451-011 - São Paulo/SP, neste ato representada por seu Diretor-Presidente, Sr. André Isper Rodrigues Barnabé, portador do RG nº [RG omitido] e CPF nº [CPF omitido], doravante denominada simplesmente ARTESP;
 
 e do:
 
-DEPARTAMENTO DE ESTRADAS DE RODAGEM – DER , autarquia vinculada à Secretaria Estadual de Meio Ambiente, Infraestrutura e Logística de São Paulo – SEMIL, com sede na Avenida do Estado, nº 777, Ponte Pequena, CEP.: 01107-901, na Cidade de São Paulo, no Estado de São Paulo, neste ato representado por seu Superintendente, Sr. Sergio Henrique Codelo Nascimento, portador do RG nº 018.458.733-5 e CPF nº 981.034.157-15, doravante denominada simplesmente DER/SP.
+DEPARTAMENTO DE ESTRADAS DE RODAGEM – DER , autarquia vinculada à Secretaria Estadual de Meio Ambiente, Infraestrutura e Logística de São Paulo – SEMIL, com sede na Avenida do Estado, nº 777, Ponte Pequena, CEP.: 01107-901, na Cidade de São Paulo, no Estado de São Paulo, neste ato representado por seu Superintendente, Sr. Sergio Henrique Codelo Nascimento, portador do RG nº [RG omitido] e CPF nº [CPF omitido], doravante denominada simplesmente DER/SP.
 
 CONSIDERANDO QUE:
 
@@ -3405,8 +3406,8 @@ TESTEMUNHAS:
 |  |  |
 |---|---|
 | Ícaro Leandro Mendes de Souza | Luciana Cheosorim Gomes Magalhães |
-| RG nº 44.187.250-5 | RG nº 34.681.120-X |
-| CPF nº 403.599.368-90 | CPF nº 305.203.258-50 |
+| RG nº [RG omitido] | RG nº [RG omitido] |
+| CPF nº [CPF omitido] | CPF nº [CPF omitido] |
 
 Documento assinado eletronicamente por Ícaro Leandro Mendes de Souza, Assistente de Regulação de Transporte, em 14/03/2025, às 15:58, conforme horário oficial de Brasília, com fundamento no [Decreto Estadual nº 67.641, de 10 de abril de 2023](https://www.al.sp.gov.br/repositorio/legislacao/decreto/2023/decreto-67641-10.04.2023.html).
 

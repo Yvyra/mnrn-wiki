@@ -1,0 +1,29 @@
+tabela p.3: 22x18 | ['Ano de CONTRATO', 'DEMANDA ESTIMADA (1) (R$)', '']
+fórmula recortada: anexo-22-mecanismo-de-compartilhamento-do-risco-de-demanda-p4-f1.png | 𝐷𝑂𝑖= (𝑅𝑇𝑖+ 𝐶𝐴𝑖+ 5% × 𝑇𝑉𝑖+ 𝑇𝐼𝑖+ 𝐷𝑈𝐹)
+fórmula recortada: anexo-22-mecanismo-de-compartilhamento-do-risco-de-demanda-p5-f1.png | Hipótese 1: Se, 𝐷𝑂𝑖≥108% × 𝐷𝐸𝑖∶ 𝐴𝐷𝑖= ([108% × 𝐷𝐸𝑖] −𝐷𝑂𝑖) × 𝐹𝐶 Hipótese 2: Se, 𝐷𝑂𝑖< 98% × 𝐷
+tabela p.6: 1x2 | ['𝐷𝑂𝐴𝐴𝑖', 'É a DEMANDA OBSERVADA, conforme definição do item 1.7.1, no conjunto de PÓRTICOS e PRAÇAS DE PEDÁGIO em operação, acumulada até o ano contratual i.']
+fórmula recortada: anexo-22-mecanismo-de-compartilhamento-do-risco-de-demanda-p6-f1.png | 𝐴𝐷𝑖= (98% × 𝐷𝐸𝑖−𝑅𝑇𝑖−𝐶𝐴𝑖−𝐷𝑈𝐹𝒊−𝑇𝐼𝑖 )
+fórmula recortada: anexo-22-mecanismo-de-compartilhamento-do-risco-de-demanda-p6-f2.png | 𝐷𝑂𝐴𝐴𝑖≥108% × 𝐷𝐸𝐴𝐴𝑖
+fórmula recortada: anexo-22-mecanismo-de-compartilhamento-do-risco-de-demanda-p6-f3.png | 𝐴𝐷𝐴𝑖≥([108% × 𝐷𝐸𝐴𝐴𝑖] −𝐷𝑂𝐴𝐴𝑖) × 𝐹𝐶
+fórmulas em células de tabela, mantidas como texto: p.6 (2 linhas)
+tabela p.7: 3x2 | ['𝐷𝐸𝐴𝐴𝑖', 'É a DEMANDA ESTIMADA, no conjunto de PÓRTICOS e PRAÇAS DE PEDÁGIO em operação, acumulada até o ano contratual i.']
+tabela p.7: 6x2 | ['𝐷𝑃𝐶𝑖', 'Desequilíbrio decorrente do mecanismo de compartilhamento do risco de demanda, no ano contratual i.']
+tabela p.7: 3x2 | ['𝐷𝑂𝐴𝐴𝑖', 'Possui o significado atribuído no item 1.11.']
+fórmula recortada: anexo-22-mecanismo-de-compartilhamento-do-risco-de-demanda-p7-f1.png | 𝐷𝑃𝐶𝑖= −{([108% × 𝐷𝐸𝐴𝐴𝑖] −𝐷𝑂𝐴𝐴𝑖) × 𝐹𝐶−𝐴𝐷𝐴𝑖} −𝐷𝑃𝐶𝐴
+fórmula recortada: anexo-22-mecanismo-de-compartilhamento-do-risco-de-demanda-p7-f2.png | 𝐴𝐷𝐴𝑖≥([98% × 𝐷𝐸𝐴𝐴𝑖] −𝐷𝑂𝐴𝐴𝑖)
+fórmula recortada: anexo-22-mecanismo-de-compartilhamento-do-risco-de-demanda-p7-f3.png | 𝐷𝑃𝐶𝑖= −{([98% × 𝐷𝐸𝐴𝐴𝑖] −𝐷𝑂𝐴𝐴𝑖)−𝐴𝐷𝐴𝑖} −𝐷𝑃𝐶𝐴
+fórmulas em células de tabela, mantidas como texto: p.7 (21 linhas)
+tabela p.8: 5x2 | ['𝐷𝑃𝐶𝑖', 'Possui o significado atribuído no item 1.11.']
+fórmula recortada: anexo-22-mecanismo-de-compartilhamento-do-risco-de-demanda-p8-f1.png | 𝐷𝐸𝑚= 𝐷𝐸𝐴𝑖× 𝐷𝐷𝑚 365
+fórmulas em células de tabela, mantidas como texto: p.8 (9 linhas)
+fórmula recortada: anexo-22-mecanismo-de-compartilhamento-do-risco-de-demanda-p10-f1.png | 1. Caso 1: 𝑫𝑶𝒊≥𝟏𝟎𝟖% × 𝑫𝑬𝒊∶ 𝑨𝑫𝒊= ([𝟏𝟎𝟖% × 𝑫𝑬𝒊] −𝑫𝑶𝒊) × 𝑭𝑪 Ou seja: (𝑅𝑇𝑖+ 𝐶𝐴𝑖+ 5% × 𝑇𝑉𝑖+ 𝑇𝐼𝑖
+imagem extraída: anexo-22-mecanismo-de-compartilhamento-do-risco-de-demanda-p4-f1.png (4 KB)
+imagem extraída: anexo-22-mecanismo-de-compartilhamento-do-risco-de-demanda-p5-f1.png (20 KB)
+imagem extraída: anexo-22-mecanismo-de-compartilhamento-do-risco-de-demanda-p6-f1.png (4 KB)
+imagem extraída: anexo-22-mecanismo-de-compartilhamento-do-risco-de-demanda-p6-f2.png (3 KB)
+imagem extraída: anexo-22-mecanismo-de-compartilhamento-do-risco-de-demanda-p6-f3.png (4 KB)
+imagem extraída: anexo-22-mecanismo-de-compartilhamento-do-risco-de-demanda-p7-f1.png (5 KB)
+imagem extraída: anexo-22-mecanismo-de-compartilhamento-do-risco-de-demanda-p7-f2.png (4 KB)
+imagem extraída: anexo-22-mecanismo-de-compartilhamento-do-risco-de-demanda-p7-f3.png (5 KB)
+imagem extraída: anexo-22-mecanismo-de-compartilhamento-do-risco-de-demanda-p8-f1.png (2 KB)
+imagem extraída: anexo-22-mecanismo-de-compartilhamento-do-risco-de-demanda-p10-f1.png (47 KB)

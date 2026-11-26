@@ -1,0 +1,42 @@
+{
+ "fonte": "apendice-a1-oae-cotia-embu",
+ "gerado_por": "scripts/contrato_fichas.py",
+ "pontos": [
+  {
+   "id": "a1-f215",
+   "rodovia": "COTIA-EMBU",
+   "km": 2.88,
+   "km_fim": null,
+   "sentido": "N/S",
+   "lat": -23.620558,
+   "lon": -46.913609,
+   "pagina": 215,
+   "ancora": "^f215",
+   "rotulo": "OAE Ponte sobre Rio Cotia"
+  },
+  {
+   "id": "a1-f217",
+   "rodovia": "COTIA-EMBU",
+   "km": 2.88,
+   "km_fim": null,
+   "sentido": "N/S",
+   "lat": -23.620558,
+   "lon": -46.913609,
+   "pagina": 217,
+   "ancora": "^f217",
+   "rotulo": "OAE Ponte sobre Córrego"
+  },
+  {
+   "id": "a1-f219",
+   "rodovia": "COTIA-EMBU",
+   "km": 15.25,
+   "km_fim": null,
+   "sentido": "N/S",
+   "lat": -23.67969,
+   "lon": -46.859995,
+   "pagina": 219,
+   "ancora": "^f219",
+   "rotulo": "OAE Ponte sobre Rio Embú-Mirim"
+  }
+ ]
+}

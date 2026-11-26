@@ -1,0 +1,76 @@
+Página Protocolo nº 3.751.816 de 09/11/2023 às 08:36:22h: Documento registrado eletronicamente para fins de
+000002/000008 publicidade e/ou eficácia contra terceiros sob nº 3.727.808 em 14/11/2023 neste 1º Oficial de Registro de Títulos
+e Documentos da Comarca de São Paulo. Assinado digitalmente por Adriana Araujo Paulo Rego - Escrevente
+j Autorizado.
+Registro Nº
+3.727.808
+Oficial | Estado [ Secretaria Fazenda [| ReeCivil | Tustiça | MPúblico |] ISS [Condução | Despesas | Total
+14/11/2023 R$ 100,08 | R$ 28,50 | R$ 19,48 | Ê R$ 5,28 | REGE | R$4,82 | R$ 2,09 | as 0,00 | E R$ 0,00 |
+
+DocuSign Envelope ID: DSD49CE4-ED40-495B-8CD2-4244A2EC263F
+
+“=
+
+EeCORODOVIAS
+ANEXO - CONDIÇÕES GERAIS DE SEGURANÇA DA INFORMAÇÃO
+
+Estas Condições Gerais de Segurança da Informação (“Condições Gerais”) aplicam-se aos contratos
+celebrados por empresa(s) do Grupo EcoRodovias, por meio de instrumentos próprios, que conterão
+as Condições Específicas de Contratação ("Condições Específicas”) e serão integrados pelos demais
+anexos neles listados (“Anexos”). Cada contrato, acompanhado de seus respectivos Anexos e
+Condições Gerais e Específicas de Contratação, bem como eventuais alterações supervenientes, serão
+doravante denominados “Contrato”.
+
+O “Grupo EcoRodovias” é integrado pela Ecorodovias Infraestrutura e Logística S.A, Ecorodovias
+Concessões e Serviços S.A. e todas as sociedades por elas controladas, direta ou indiretamente.
+Referidas sociedades são autônomas, individualizadas e sem vínculo de solidariedade entre si no que
+se refere às obrigações assumidas em cada Contrato.
+
+A sociedade do Grupo EcoRodovias indicada como “CONTRATANTE” no Contrato e denominada
+“ECORODOVIAS" nestas Condições Gerais, sendo o prestador de serviços por ela contratada
+denominado “PRESTADOR DE SERVIÇOS" e, ambas em conjunto, “Partes”.
+
+CLÁUSULA PRIMEIRA - CIBERSEGURANÇA
+
+1.1. Além de outras disposições do Contrato que estabelecem condições sobre cibersegurança, a
+presente cláusula define as obrigações do PRESTADOR DE SERVIÇOS em matéria de
+cibersegurança.
+
+1.2. Para fins de interpretação deste ANEXO e do Contrato, os termos "Serviços", "Dados da
+ECORODOVIAS”", "Segurança", "Sistema de Informação”, "Sistema da ECORODOVIAS" e "Estado da
+Arte" terão os significados que lhes são atribuídos nas definições abaixo:
+
+- “PRESTADOR DE SERVIÇOS” significa a pessoa, empresa, entidade ou terceiro em geral que irá
+celebrar o Contrato com a ECORODOVIAS, independentemente do Contrato ser de prestação de
+serviços, locação, licença ou de qualquer outra natureza. No Contrato, o PRESTADOR DE SERVIÇOS
+adotará a denominação de “CONTRATADA”.
+
+- "Serviços" significa os serviços executados pelo PRESTADOR DE SERVIÇOS para a
+ECORODOVIAS na execução do objeto do Contrato ou em quaisquer outros instrumentos que tenham
+sido firmados entre as mesmas Partes.
+
+- "Dados da ECORODOVIAS" significa representação digital de atos, fatos ou informações e qualquer
+compilação de tais atos, fatos ou informações (elementos, conteúdos, arquivos, documentos e dados
+estruturados e não estruturados, incluindo dados pessoais) que são (i) disponibilizados ao
+PRESTADOR DE SERVIÇOS pela ECORODOVIAS ou (ii) ao qual o PRESTADOR DE SERVIÇOS
+possa ter acesso ou que seria gerado no decorrer da execução dos Serviços.
+
+- "Segurança" deve ser entendida como cibersegurança e significa a capacidade do Sistema de
+Informação (definição abaixo) de resistir a qualquer evento que possa comprometer a disponibilidade,
+autenticidade, integridade ou confidencialidade dos dados, elementos, conteúdos, arquivos
+armazenados, transmitidos ou processados, ou dos Serviços oferecidos ou acessíveis por meio desse
+Sistema de Informação.
+
+- "Sistema de Informação” significa os meios e recursos materiais, imateriais e de software, bem como
+qualquer infraestrutura lógica e/ou física, capaz de recolher, armazenar, processar e/ou distribuir
+informação, nomeadamente qualquer site, plataforma, servidor, e-mail, armazenamento em nuvem,
+rede, mecanismo de busca, software, aplicativo, programa de computador, banco de dados, API
+(Application Programming Interface, em português: “Interface de Programação de Aplicação”).
+
+- “Estado da Arte” significa todas as melhores práticas, tecnologias e documentos de referência
+relacionados com a Segurança dos Sistemas de Informação, e a informação que deles é derivada, que
+pode resultar, com relação aos regulamentos aplicáveis, normas ISO e/ou NIST CSF, ou as
+recomendações das autoridades competentes em segurança de dados e sistemas de informação.
+
+Página 1 de 5
+

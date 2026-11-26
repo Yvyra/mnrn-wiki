@@ -1,0 +1,99 @@
+tabela p.2 #0 ignorada: moldura de parágrafo (2x2)
+tabela p.2 #1 ignorada: moldura de parágrafo (5x2)
+tabela p.2: 4x6 | ['Código', 'Praça de Pedágio Existente', 'Rodovia']
+tabela p.2 #3 ignorada: moldura de parágrafo (3x2)
+tabela p.2: 15x6 | ['Código', 'Rodovia', 'Cobrança']
+tabela p.2 #5 ignorada: moldura de parágrafo (2x2)
+tabela p.2 #6 ignorada: moldura de parágrafo (2x2)
+tabela p.3 #0 ignorada: moldura de parágrafo (3x2)
+tabela p.3 #1 ignorada: moldura de parágrafo (3x2)
+tabela p.3 #2 ignorada: moldura de parágrafo (4x2)
+tabela p.3 #3 ignorada: moldura de parágrafo (2x2)
+tabela p.3 #4 ignorada: moldura de parágrafo (4x2)
+tabela p.3 #5 ignorada: moldura de parágrafo (2x2)
+tabela p.3 #6 ignorada: moldura de parágrafo (3x2)
+tabela p.3 #7 ignorada: moldura de parágrafo (6x2)
+tabela p.4 #0 ignorada: moldura de parágrafo (4x2)
+tabela p.4 #1 ignorada: moldura de parágrafo (4x2)
+tabela p.4 #2 ignorada: moldura de parágrafo (5x2)
+tabela p.4 #3 ignorada: moldura de parágrafo (3x2)
+tabela p.4 #4 ignorada: moldura de parágrafo (4x2)
+tabela p.4 #5 ignorada: moldura de parágrafo (4x2)
+tabela p.4 #6 ignorada: moldura de parágrafo (2x2)
+tabela p.4 #7 ignorada: moldura de parágrafo (3x2)
+tabela p.5 #0 ignorada: moldura de parágrafo (4x3)
+tabela p.5 #1 ignorada: moldura de parágrafo (3x3)
+tabela p.5 #2 ignorada: moldura de parágrafo (6x6)
+tabela p.5 #3 ignorada: moldura de parágrafo (5x2)
+tabela p.5 #4 ignorada: moldura de parágrafo (2x2)
+tabela p.6: 6x13 | ['', 'Praça de', 'Localização']
+tabela p.6: 18x13 | ['Código', 'Rodovia', 'km início']
+tabela p.7 #0 ignorada: moldura de parágrafo (4x2)
+tabela p.7: 9x5 | ['CATEGORIA', 'TIPO', 'Nº']
+tabela p.8: 8x5 | ['CATEGORIA', 'TIPO', 'Nº']
+tabela p.8 #1 ignorada: moldura de parágrafo (3x2)
+fórmula recortada: anexo-04-estrutura-tarifaria-p8-f1.png | 𝐓B𝐏𝐭 = (𝐓𝐐𝐭 × 𝐓𝐂𝐏s,t+ 1,1×𝐓𝐐𝐭 × 𝐓𝐂𝐏sFA,t + 1,4×𝐓𝐐𝐭 × 𝐓𝐂𝐏d,t + 1,61×𝐓𝐐𝐭 × 𝐓𝐂𝐏dFA,t )
+fórmula recortada: anexo-04-estrutura-tarifaria-p8-f2.png | 𝐓𝐏𝐭 = 𝐓BP𝐭× 𝐌𝐮𝐥𝐭𝐢𝐩𝐥𝐢𝐜𝐚𝐝𝐨𝐫
+tabela p.9 #0 ignorada: moldura de parágrafo (3x3)
+tabela p.9 #1 ignorada: moldura de parágrafo (2x3)
+fórmula recortada: anexo-04-estrutura-tarifaria-p9-f1.png | 𝐓𝐂𝐏FA,t = 50%*(EXTFA,t,C + EXTFA,t,D)
+fórmula recortada: anexo-04-estrutura-tarifaria-p9-f2.png | 𝐓𝐐𝟎 = 𝐓𝐐 março/2024 × 𝐈𝐏𝐂𝐀𝟎⁄ março/2024 𝐈𝐏𝐂𝐀
+tabela p.10 #0 ignorada: moldura de parágrafo (3x2)
+tabela p.10 #1 ignorada: moldura de parágrafo (4x2)
+fórmula recortada: anexo-04-estrutura-tarifaria-p10-f1.png | 𝐓𝐐𝐭 = 𝐓𝐐 março/2024 × 𝐈𝐏𝐂𝐀𝐭⁄ março/2024 𝐈𝐏𝐂𝐀
+fórmula recortada: anexo-04-estrutura-tarifaria-p10-f2.png | 𝐓B𝐃𝐏𝐭 = (𝟎, 𝟗𝟎 + 𝟎, 𝟏𝟎 𝐈𝐐𝐃) × 𝐓B𝐏𝐭
+fórmula recortada: anexo-04-estrutura-tarifaria-p10-f3.png | 𝐓𝐃𝐏𝐭 = 𝐓B𝐃𝐏𝐭× 𝐌𝐮𝐥𝐭𝐢𝐩𝐥𝐢𝐜𝐚𝐝𝐨𝐫
+token colado descartado: 1Dezembro
+token colado descartado: 2Dezembro
+tabela p.11 #0 ignorada: moldura de parágrafo (4x3)
+tabela p.11 #1 ignorada: moldura de parágrafo (4x3)
+tabela p.11 #2 ignorada: moldura de parágrafo (4x3)
+tabela p.11 #3 ignorada: moldura de parágrafo (3x3)
+fórmula recortada: anexo-04-estrutura-tarifaria-p11-f1.png | SRPCd = ∑ RTB − RTD
+tabela p.12 #0 ignorada: moldura de parágrafo (3x3)
+tabela p.12 #1 ignorada: moldura de parágrafo (5x3)
+tabela p.12 #2 ignorada: moldura de parágrafo (2x3)
+tabela p.12 #3 ignorada: moldura de parágrafo (3x2)
+tabela p.12 #4 ignorada: moldura de parágrafo (3x2)
+tabela p.12 #5 ignorada: moldura de parágrafo (2x3)
+tabela p.12 #6 ignorada: moldura de parágrafo (3x3)
+tabela p.12 #7 ignorada: moldura de parágrafo (6x3)
+tabela p.12 #8 ignorada: moldura de parágrafo (2x3)
+tabela p.12 #9 ignorada: moldura de parágrafo (2x3)
+tabela p.13 #0 ignorada: moldura de parágrafo (2x3)
+tabela p.13 #1 ignorada: moldura de parágrafo (2x3)
+tabela p.13 #2 ignorada: moldura de parágrafo (4x3)
+tabela p.13 #3 ignorada: moldura de parágrafo (6x3)
+tabela p.13 #4 ignorada: moldura de parágrafo (2x2)
+tabela p.14 #0 ignorada: moldura de parágrafo (3x2)
+imagem extraída: anexo-04-estrutura-tarifaria-p8-f1.png (6 KB)
+imagem extraída: anexo-04-estrutura-tarifaria-p8-f2.png (3 KB)
+imagem extraída: anexo-04-estrutura-tarifaria-p9-f1.png (4 KB)
+imagem extraída: anexo-04-estrutura-tarifaria-p9-f2.png (6 KB)
+imagem extraída: anexo-04-estrutura-tarifaria-p10-f1.png (5 KB)
+imagem extraída: anexo-04-estrutura-tarifaria-p10-f2.png (3 KB)
+imagem extraída: anexo-04-estrutura-tarifaria-p10-f3.png (3 KB)
+imagem extraída: anexo-04-estrutura-tarifaria-p11-f1.png (2 KB)
+token colado descartado: índice1
+nota de rodapé p.9: ...índice1 -> [^p10-1]
+token colado descartado: índice1
+nota de rodapé p.10: ...índice1 -> [^p10-1]
+token colado descartado: índice2
+nota de rodapé p.10: ...índice2 -> [^p10-2]
+nota de rodapé p.10: [^p10-1] = Dezembro de 93 = 100
+nota de rodapé p.10: [^p10-2] = Dezembro de 93 = 100
+original: número repetido; âncora i6-1 -> i6-1-2 (p.14)
+cabeçalho repetido descartado (p.8): CATEGORIA | TIPO | Nº | RODAGEM | MULTIPLICADOR | EIXOS
+tabela p.8: linha partida entre páginas, texto junto à linha de cima
+mapa interativo embutido após a tabela p.2: anexo-04-estrutura-tarifaria.htm
+tabela p.6: coluna 1 é uma fita de 5 pt: juntada à coluna 2
+tabela p.6: coluna 5 é uma fita de 5 pt: juntada à coluna 6
+tabela p.6: coluna 7 é uma fita de 6 pt: juntada à coluna 8
+tabela p.6: linha 3 junta-se à linha de cima (continuação do texto do cabeçalho)
+mapa interativo embutido após a tabela p.6: anexo-04-estrutura-tarifaria-t3-trechos.htm
+tabela p.6: linha 3 junta-se à linha de cima (continuação do texto do cabeçalho)
+tabela p.6: linha 3 junta-se à linha de cima (continuação do texto do cabeçalho)
+tabela p.6: linha 3 junta-se à linha de cima (continuação do texto do cabeçalho)
+tabela p.6: linha 2 é subcabeçalho: mantida como linha de dados em negrito
+mapa interativo embutido após a tabela p.6: anexo-04-estrutura-tarifaria-t4-trechos.htm
+tabela p.7: linha 2 junta-se à linha de cima (continuação do texto do cabeçalho)

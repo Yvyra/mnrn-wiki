@@ -1,0 +1,78 @@
+Página Protocolo nº 3.751.816 de 09/11/2023 às 08:36:22h: Documento registrado eletronicamente para fins de
+000004/000008 publicidade e/ou eficácia contra terceiros sob nº 3.727.808 em 14/11/2023 neste 1º Oficial de Registro de Títulos
+e Documentos da Comarca de São Paulo. Assinado digitalmente por Adriana Araujo Paulo Rego - Escrevente
+
+j Autorizado.
+Registro Nº
+3.727.808
+14/11/2023 Oficial | Estado [ Secretaria Fazenda [| ReeCivil | Tustiça | MPúblico |] ISS [Condução | Despesas | Total
+
+RS 100,08 | R$ 28,50 | RS 19,48 | R$ 5,28 | RS 6,84 | R$4,82 | R$ 2,09 | R$ 0.00 | R$ 0,00 | RS 167,09
+
+DocuSign Envelope ID: DSD49CE4-ED40-495B-8CD2-4244A2EC263F
+
+“=
+
+EeCORODOVIAS
+
+de Informação da ECORODOVIAS e, na falta dessas instruções, validar previamente junto da
+ECORODOVIAS o acesso.
+
+CLÁUSULA QUINTA — ENGAJAMENTO DA EQUIPE DO PRESTADOR DE SERVIÇOS
+
+5.1. O PRESTADOR DE SERVIÇOS e a ECORODOVIAS estão cientes de que o cumprimento dos
+compromissos de Segurança e a prevenção de violações de dados e de Segurança de Informação é
+responsabilidade de ambas as Partes. Consequentemente, o PRESTADOR DE SERVIÇOS é obrigado
+a informar e treinar seus empregados, funcionários, estagiários, aprendizes, suplentes, colaboradores
+ou qualquer terceiro agindo em nome do PRESTADOR DE SERVIÇOS que tenha acesso ao Sistema
+de Informação ou Dados da ECORODOVIAS (doravante denominado "Equipe") em Segurança e na
+prevenção de violações de dados e violações de Sistema de Informação em geral, e em particular dos
+Sistemas de Informação da ECORODOVIAS e dos Dados da ECORODOVIAS. O PRESTADOR DE
+SERVIÇOS deve garantir que sua Equipe cumpra todas as disposições relativas à Segurança.
+
+CLÁUSULA SEXTA - SEGURANÇA DO SISTEMA DE INFORMAÇÃO E DADOS DO PRESTADOR
+DE SERVIÇO
+
+6.1. A fim de evitar qualquer propagação de ataque sofrido pelo PRESTADOR DE SERVIÇOS aos
+Dados da ECORODOVIAS ou ao Sistemas de Informação da ECORODOVIAS, o PRESTADOR DE
+SERVIÇOS deverá agir com a mesma precaução descrita nesse ANEXO com relação aos seus
+próprios Sistema de Informação e seus dados.
+
+6.2. Se as verificações mencionadas acima revelarem vulnerabilidades, o PRESTADOR DE
+SERVIÇOS deverá saná-las no menor prazo possível e acordado a partir da notificação pela
+ECORODOVIAS sobre a(s) vulnerabilidade(s). Além disso, caso essas operações revelem
+vulnerabilidades graves ou importantes ou mesmo criticas, o PRESTADOR DE SERVIÇOS se
+compromete a saná-las no prazo máximo de 7 (sete) dias úteis e a reembolsar a ECORODOVIAS pelo
+custo de implementação das referidas operações (scans de vulnerabilidade e/ou testes de
+penetração/intrusão).
+
+CLÁUSULA SÉTIMA — RESTITUIÇÃO E DESTRUIÇÃO
+
+7.1. No prazo de 15 (quinze) dias corridos (a) após os dados da ECORODOVIAS não mais serem
+necessários para os propósitos do Contrato, ou (b) após o término do Contrato ou, no caso de serviços
+que não tenham sido formalizados por meio de um Contrato, (c) o término dos Serviços, o PRESTADOR
+DE SERVIÇOS deverá:
+
+- devolver à ECORODOVIAS todos os Dados da ECORODOVIAS, em formato legível, utilizável,
+interoperável e de acordo com o Estado da Arte no momento da devolução, bem como qualquer
+material fornecido ao PRESTADOR DE SERVIÇOS ou disponibilizado a ele pela
+ECORODOVIAS; e
+
+- em seguida, destruir todos os arquivos (papéis ou digitais) que armazenam os Dados da
+ECORODOVIAS e suas cópias, devendo enviar notificação por escrito à ECORODOVIAS
+dentro de 5 (cinco) dias corridos de tal destruição, a menos que a legislação a qual o
+PRESTADOR DE SERVIÇOS esteja sujeito exija a retenção dos Dados da ECORODOVIAS.
+Nesse caso, o PRESTADOR DE SERVIÇOS deverá informar, por escrito, a ECORODOVIAS,
+devendo reter os dados estritamente necessários para o cumprimento da legislação aplicável,
+sendo certo que tal retenção somente será permitida se o PRESTADOR DE SERVIÇOS
+apresentar a fundamentação legal que exija referida guarda de dados. Além disso, o
+PRESTADOR DE SERVIÇOS deverá (i) assegurar que os Dados da ECORODOVIAS ficarão
+com acesso restrito e controlado, (ii) garantir a Segurança dos Dados da ECORODOVIAS, (iii)
+excluir quaisquer Dados da ECORODOVIAS que não sejam estritamente necessário para
+cumprir com a legislação aplicável, (iv) assumir responsabilidade por indenizar integralmente a
+ECORODOVIAS ou terceiros em caso de incidente que gere perdas e/ou danos, assim como
+ressarcir integralmente a ECORODOVIAS eventuais perdas e danos suportados por essa em
+decorrência de reclamação de terceiros afetados por eventual exposição dos dados.
+
+Página 3 de 5
+

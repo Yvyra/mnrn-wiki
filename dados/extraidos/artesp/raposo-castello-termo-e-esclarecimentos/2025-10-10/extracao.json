@@ -1,0 +1,78 @@
+{
+ "tesseract": true,
+ "lang": "por",
+ "arquivos": [
+  {
+   "arquivo": "Nova Raposo - Comitê de Prevenção e Resolução de Divergências/Termo de Constituição do Comitê de Prevenção e Resolução de Divergências - Nova Raposo assinado.pdf",
+   "txt": "dados/extraidos/artesp/raposo-castello-termo-e-esclarecimentos/2025-10-10/Nova Raposo - Comitê de Prevenção e Resolução de Divergências/Termo de Constituição do Comitê de Prevenção e Resolução de Divergências - Nova Raposo assinado.txt",
+   "paginas": 3,
+   "paginas_ocr": 0,
+   "paginas_sem_texto_puladas": 0,
+   "chars": 4668
+  },
+  {
+   "arquivo": "Nova Raposo - Contrato de Administração de Contas/Contrato_de_Administracao_de_Contas_EcoVias_Raposo_LOTE_1_Apendice_D_Manifesto.pdf",
+   "txt": "dados/extraidos/artesp/raposo-castello-termo-e-esclarecimentos/2025-10-10/Nova Raposo - Contrato de Administração de Contas/Contrato_de_Administracao_de_Contas_EcoVias_Raposo_LOTE_1_Apendice_D_Manifesto.txt",
+   "paginas": 38,
+   "paginas_ocr": 0,
+   "paginas_sem_texto_puladas": 0,
+   "chars": 108671
+  },
+  {
+   "arquivo": "Nova Raposo - Contrato do Relator Independente/Contrato Relator Independente assinado.pdf",
+   "txt": "dados/extraidos/artesp/raposo-castello-termo-e-esclarecimentos/2025-10-10/Nova Raposo - Contrato do Relator Independente/Contrato Relator Independente assinado.txt",
+   "paginas": 97,
+   "paginas_ocr": 51,
+   "paginas_sem_texto_puladas": 0,
+   "chars": 246295
+  },
+  {
+   "arquivo": "Nova Raposo - Esclarecimentos/1ª Ata de Esclarecimentos - Lote Nova Raposo - (01 ao 151).pdf",
+   "txt": "dados/extraidos/artesp/raposo-castello-termo-e-esclarecimentos/2025-10-10/Nova Raposo - Esclarecimentos/1ª Ata de Esclarecimentos - Lote Nova Raposo - (01 ao 151).txt",
+   "paginas": 51,
+   "paginas_ocr": 0,
+   "paginas_sem_texto_puladas": 0,
+   "chars": 145987
+  },
+  {
+   "arquivo": "Nova Raposo - Esclarecimentos/2ª Ata de Esclarecimentos - Lote Nova Raposo - (152 ao 261).pdf",
+   "txt": "dados/extraidos/artesp/raposo-castello-termo-e-esclarecimentos/2025-10-10/Nova Raposo - Esclarecimentos/2ª Ata de Esclarecimentos - Lote Nova Raposo - (152 ao 261).txt",
+   "paginas": 39,
+   "paginas_ocr": 0,
+   "paginas_sem_texto_puladas": 0,
+   "chars": 110685
+  },
+  {
+   "arquivo": "Nova Raposo - Esclarecimentos/3ª Ata de Esclarecimentos - Lote Nova Raposo - (262 ao 566).pdf",
+   "txt": "dados/extraidos/artesp/raposo-castello-termo-e-esclarecimentos/2025-10-10/Nova Raposo - Esclarecimentos/3ª Ata de Esclarecimentos - Lote Nova Raposo - (262 ao 566).txt",
+   "paginas": 100,
+   "paginas_ocr": 0,
+   "paginas_sem_texto_puladas": 0,
+   "chars": 288467
+  },
+  {
+   "arquivo": "Nova Raposo - Esclarecimentos/4ª Ata de Esclarecimentos - Lote Nova Raposo - (567 ao 616 ).pdf",
+   "txt": "dados/extraidos/artesp/raposo-castello-termo-e-esclarecimentos/2025-10-10/Nova Raposo - Esclarecimentos/4ª Ata de Esclarecimentos - Lote Nova Raposo - (567 ao 616 ).txt",
+   "paginas": 21,
+   "paginas_ocr": 0,
+   "paginas_sem_texto_puladas": 0,
+   "chars": 53263
+  },
+  {
+   "arquivo": "Nova Raposo - Termos de Transferência/Publicacao_DOE_Exec_I_01_04_25_Extrato_do_Termo_de_Transferencia_Inicial.pdf",
+   "txt": "dados/extraidos/artesp/raposo-castello-termo-e-esclarecimentos/2025-10-10/Nova Raposo - Termos de Transferência/Publicacao_DOE_Exec_I_01_04_25_Extrato_do_Termo_de_Transferencia_Inicial.txt",
+   "paginas": 1,
+   "paginas_ocr": 0,
+   "paginas_sem_texto_puladas": 0,
+   "chars": 1311
+  },
+  {
+   "arquivo": "Nova Raposo - Termos de Transferência/Termo de Transferência Inicial + Termo de Ciência TCE.pdf",
+   "txt": "dados/extraidos/artesp/raposo-castello-termo-e-esclarecimentos/2025-10-10/Nova Raposo - Termos de Transferência/Termo de Transferência Inicial + Termo de Ciência TCE.txt",
+   "paginas": 7,
+   "paginas_ocr": 7,
+   "paginas_sem_texto_puladas": 0,
+   "chars": 9148
+  }
+ ]
+}

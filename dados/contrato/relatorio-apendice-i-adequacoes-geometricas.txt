@@ -1,0 +1,6 @@
+tabela p.5: 12x9 | ['Rodovia (1)', '', '']
+tabela p.5: coluna 1 é uma fita de 4 pt: juntada à coluna 2
+tabela p.5: coluna 5 é uma fita de 4 pt: juntada à coluna 6
+tabela p.5: linha 2 junta-se à linha de cima (continuação do texto do cabeçalho)
+tabela p.5: linha 2 junta-se à linha de cima (continuação do texto do cabeçalho)
+mapa interativo embutido após a tabela p.5: apendice-i-adequacoes-geometricas-t1-trechos.htm

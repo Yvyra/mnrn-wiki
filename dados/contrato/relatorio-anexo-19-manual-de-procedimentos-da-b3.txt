@@ -1,0 +1,32 @@
+número de página descartado: 2
+número de página descartado: 3
+número de página descartado: 4
+número de página descartado: 5
+número de página descartado: 6
+número de página descartado: 7
+número de página descartado: 8
+número de página descartado: 9
+número de página descartado: 10
+número de página descartado: 11
+número de página descartado: 12
+número de página descartado: 13
+número de página descartado: 14
+número de página descartado: 15
+número de página descartado: 16
+número de página descartado: 17
+número de página descartado: 18
+número de página descartado: 19
+número de página descartado: 20
+número de página descartado: 21
+número de página descartado: 22
+número de página descartado: 23
+número de página descartado: 24
+número de página descartado: 25
+número de página descartado: 26
+número de página descartado: 27
+número de página descartado: 28
+original: título 'CAPÍTULO 4 SESSÃO PÚBLICA DA LICITAÇÃO' separado do subtítulo 'OBJETO, LOCAL, DIA E HORA' (p.19)
+original: título 'CAPÍTULO 5 REMUNERAÇÃO DA B3' separado do subtítulo 'HOMOLOGAÇÃO, ADJUDICAÇÃO DO OBJETO DA LICITAÇÃO E REMUNERAÇÃO DA B3' (p.22)
+original: índice diverge do corpo: o índice diz 'CAPÍTULO 1 PARTICIPANTE CREDENCIADAS' (p. 5); o corpo diz 'CAPÍTULO 1 PARTICIPANTES CREDENCIADAS'
+original: índice diverge do corpo: o índice diz 'CAPÍTULO 2 DATA DE ENTREGA DOS ENVELOPEENVELOPES' (p. 6); o corpo diz 'CAPÍTULO 2 ENTREGA DOS ENVELOPES'
+original: índice diverge do corpo: o índice diz 'CAPÍTULO 3 GARANTIA DE PROPOSTA' (p. 7); o corpo diz 'CAPÍTULO 3 GARANTIA DA PROPOSTA'

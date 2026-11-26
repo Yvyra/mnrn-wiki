@@ -1,6 +1,42 @@
-# Índice do Wiki — Movimento Nova Raposo, NÃO!
+# Wiki do Movimento Nova Raposo, NÃO!
 
-Base de conhecimento sobre o Movimento Nova Raposo, NÃO! e o projeto de concessão da Rodovia Raposo Tavares (SP-270 + SP-280 + SP-029).
+**Resumo**: Página inicial do wiki. Explica o que é o projeto, por onde começar a leitura e como as páginas estão organizadas.
+
+**Fontes**: as fontes de cada página estão listadas nela; a lista de fontes ingeridas está abaixo.
+
+**Última atualização**: 2026-11-26
+
+---
+
+## O que é este wiki
+
+Este wiki reúne documentos e análises sobre a concessão da Rodovia Raposo Tavares (SP-270, SP-280 e SP-029) à iniciativa privada por 30 anos. Ele também documenta o Movimento Nova Raposo, NÃO! (MNRN), que se opõe a essa concessão.
+
+O conteúdo vem de fontes primárias: o contrato e os anexos publicados pela ARTESP, ações judiciais, pareceres técnicos, ofícios e documentos do próprio movimento. Cada página cita os arquivos que usou.
+
+## Por onde começar
+
+1. **[[contrato-0548-artesp-2025|Contrato completo (texto integral)]]** — o Contrato nº 0548/ARTESP/2025, com links para cada anexo e apêndice citado.
+2. [[contrato-concessao-nova-raposo]] — guia do contrato: estrutura, anexos, apêndices e pontos de atenção.
+3. [[trechos-km-do-contrato]] — mapas interativos e trechos em quilômetros citados no contrato.
+4. [[por-que-dizemos-nao]] — os motivos da oposição, organizados por eixo.
+5. [[linha-tempo]] — a cronologia do projeto e do movimento.
+
+## Como o wiki está organizado
+
+- **Contrato** (pasta `contrato` no Explorador): o contrato integral, os anexos, os apêndices e os documentos do pacote [[termo-e-esclarecimentos-artesp|Termo e Esclarecimentos]] da ARTESP. Scripts geram essas páginas a partir dos PDFs originais. Os Anexos 12, 14 e 21 ainda não têm página própria.
+- **Análises**: páginas curtas sobre impactos, atores, ações judiciais e propostas. Elas seguem três eixos: (1) Meio Ambiente, (2) Habitação e Urbanismo, (3) Patrimônio Público e Interesses Difusos.
+- **Legislação** (pasta `legislacao`): análises das normas citadas nos documentos.
+- **Registros**: fontes ingeridas (abaixo), [[linha-tempo]] e [[noticias-relacionadas]].
+
+## Como ler as páginas
+
+- Cada fato cita a sua fonte no texto, no formato `(fonte: nome-do-arquivo.pdf)`.
+- A marca `[verificar]` indica uma afirmação ainda sem prova nos documentos originais.
+- Nas páginas do contrato, os termos definidos no próprio contrato têm link para a sua definição.
+- Os mapas mostram posições aproximadas, calculadas a partir do km citado. O texto do contrato prevalece sobre o mapa.
+- As páginas do contrato omitem dados pessoais dos signatários (CPF, RG, e-mail pessoal). Cada página indica o link do documento original.
+- Use a busca (no alto, à esquerda) ou o Explorador para navegar. O grafo (à direita) mostra as ligações entre as páginas.
 
 ---
 

@@ -147,8 +147,13 @@ flowchart TB
 - **Apêndice A.2 — Interferências**: ~22 MB (não processado)
 - **Anexo 12 — Projetos Funcionais**: DWG (AutoCAD) e PDFs de até ~94 MB (não processados)
 
+## Pontos de atenção
+
+- A quilometragem do contrato (Anexos 2 e 4) não coincide com a do DER-SP na SP-270: ver [[quilometragem-contrato-e-der]].
+
 ## Páginas relacionadas
 
+- [[quilometragem-contrato-e-der]]
 - [[projeto-nova-raposo]]
 - [[estrutura-tarifaria]]
 - [[tarifas-pedagio]]

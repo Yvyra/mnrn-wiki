@@ -1,0 +1,356 @@
+# Origem de cada documento do contrato. O gerador escreve a linha **Fontes** a partir daqui.
+# Para trocar a origem raw/ pelo link da ARTESP, preencha artesp_pdf e gere de novo.
+# artesp_confere: o SHA-256 do arquivo no zip local é igual ao do RAR da ARTESP.
+
+[[documento]]
+arquivo = "Anexo 01 - Regulamento da concessão.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 01 - Regulamento da concessão.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "73890603dffd2ad6cd60e8a64e5e260e1c59193f2c6de94553e1b132914494bd"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 02 - Sistema Rodoviário.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 02 - Sistema Rodoviário.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "1446b4e0a5966f9f4bfac95552f3758e945b38949aed22edb4119a8e95160f79"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 03 - Indicadores de Desempenho.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 03 - Indicadores de Desempenho.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "40c27f14d72bc9d4221ed6af37e2bc5e8ca78d06b1472e44d0aed3aafd9c46dd"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 04 - Estrutura Tarifária.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 04 - Estrutura Tarifária.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "e01417d0e3321330c27b2435d40ad23d45ac93a65423f63a79bbb93de777e0e2"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 05 - Serviços correspondentes a funções operacionais.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 05 - Serviços correspondentes a funções operacionais.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "30b8a321a8a1f3a765e5da083dd0a1c251d91701d73398f9a03e7bb2bfa9b4d7"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 06 - Serviços de Conservação do Sistema Rodoviário.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 06 - Serviços de Conservação do Sistema Rodoviário.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "95dfd3d55893364b1eb3fe6a258ee74861420a3963f3fa34eb652865a7b15af6"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 07 - Serviços correspondentes a funções de ampliação.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 07 - Serviços correspondentes a funções de ampliação.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "bc0dc38448b13865ed128d4295a5b47f12b682b4bb941488f7990244ecdd03d4"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 08 - Acordo Tripartite.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 08 - Acordo Tripartite.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "d38ef0095d52c955abbe248ee6c590eb1af32de46f7a307e8c387fbaf982f379"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 09 - Termos de transferência assinados.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 09 - Termos de transferência assinados.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "fd9ab27dbaf7b5491fe843045adbe1a920256fc55a8cf986c93922c5e51adfba"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 10 - Condições de devolução.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 10 - Condições de devolução.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "f6ba3d06fda7b3c0ac08979f2998b9e7952ea27db72cb884ebc0a3f1376418c0"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 11 - Penalidades.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 11 - Penalidades.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "d6eb9af0492848035a84c9a97a25387c7d31ae6d025d84c8b4d3374cbc835a75"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 12 - Projetos Funcionais da Malha Concedida.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 12 - Projetos Funcionais da Malha Concedida.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "3f0445056a1c3bfa77ddce462a1cc1024a4ba24a3b4b82079a7971f7980096f6"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 13 - Cronograma de integralizaçao do capital social.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 13 - Cronograma de integralizaçao do capital social.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "e17301cb7e6cc26d13db10ccd0e466ec6c7225b44fca0239fb8198549798983f"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 14 - Plano de Investimentos.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 14 - Plano de Investimentos.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "621b6ca761176e9ae452ef473308fa452fb67cbdb344ceb397730c7d1baaae2b"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 14 - Plano de Investimentos.xlsx"
+nota = "Hash difere do RAR da ARTESP só por metadados do SharePoint; dados idênticos (dados/contrato/etapa0-comparacao.md)."
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 14 - Plano de Investimentos.xlsx"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "fb2ab697065daf8814cab01414fc256e777c07c63ad6b0d2b62493aea1432eb8"
+artesp_confere = false
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 15 - Transição do Sistema Rodoviário.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 15 - Transição do Sistema Rodoviário.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "07715d0c49355b3dd0587267be20b80b2e94b52496d6e49f29490102321a31ed"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 16 - Glossário.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 16 - Glossário.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "95d5f1035e77f9d07da243d703e448e9224d6c1ff58bce096a2f50ac030eeb1a"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 17 - Condições técnicas necessárias à assinatura do Contrato.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 17 - Condições técnicas necessárias à assinatura do Contrato.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "4385d3b326ac43aca3fde28c040388c8f216943b0a5b2811c501fb2f5ba8ced0"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 18 - Modelos de documentos.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 18 - Modelos de documentos.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "d2eb762bd3ae2c5012d12d028c698392f551e906c6aad8cd5cd0d4a4818019d7"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 19 - Manual de Procedimentos da B3.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 19 - Manual de Procedimentos da B3.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "3933cd7626706733573734e876f5499c9d91239fc89f08c6c697869718e9e218"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 20 - Sistema Automático Livre.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 20 - Sistema Automático Livre.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "31221d403f146c516095a2eb644a4f3ee22981e9effe00c7c758bed3a5ac7825"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 21 - EVTE.xlsx"
+nota = "Hash difere do RAR da ARTESP só por metadados do SharePoint; dados idênticos (dados/contrato/etapa0-comparacao.md)."
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 21 - EVTE.xlsx"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "2b5af74fc83fb88aa399e6990410229017a112f42a2bfd89256cded12e36cdc0"
+artesp_confere = false
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 22 - Mecanismo de Compartilhamento do Risco de Demanda.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 22 - Mecanismo de Compartilhamento do Risco de Demanda.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "ecd9a4726103199a64a75ed4075d212c1c081e0c9eb1c9bd883a24297471d731"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Anexo 23 - Solução de divergências.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Anexo 23 - Solução de divergências.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "7c0f2ef5749cc2be1e034fe95e4355b93a68b809012c110500f08305b8aa4bf3"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Apêndice A.1 - CADASTRO DE OAE E OAC.pdf"
+nota = "Só no zip baixado do site da ARTESP em 2025-03 (datas internas de 2025-03-19). O RAR do CKAN de 2025-10-10 não traz este arquivo."
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Apêndice A.1 - CADASTRO DE OAE E OAC.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = ""
+artesp_pdf = ""
+sha256 = "f4d26f1f9f5bfa1441aca8dabfa6ed4d91445868d547dfb0f87888c38c26aa0c"
+artesp_confere = false
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Apêndice A.2 - INTERFERÊNCIAS.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Apêndice A.2 - INTERFERÊNCIAS.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "552e1c8a6526b4440306a321fc0770f3e737427cafb02a881756b57bacdd7362"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Apêndice B - Passivos.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Apêndice B - Passivos.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "137db9ab8fafa31631faa09070c13c2b50b0f2493e5201bfcf07dc5a895f6ab8"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Apêndice C - Fichas relativas aos indicadores de desempenho.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Apêndice C - Fichas relativas aos indicadores de desempenho.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "5aacdc24135cf78cd36f16f2e10fd914debf4e88a1c469bdb1e8a7a52f6978ae"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Apêndice D - Contrato de Administração de contas.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Apêndice D - Contrato de Administração de contas.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "f3a2dff2af1f27789063f8b3b9a395343e6548335d4227188bfa80b2db9d79e6"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Apêndice E - ACESSOS.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Apêndice E - ACESSOS.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "4e4310938e0c513f28a650633783a5b59726c637c3d62a39b4fff5a13c7223f8"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Apêndice F - Sistemas Digitais.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Apêndice F - Sistemas Digitais.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "47d3858d1f563ce87d72527b370a9efdb87cdef61da86ac2fce6ae6f9ddcf26b"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Apêndice G - Níveis de serviço.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Apêndice G - Níveis de serviço.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "dcb992b8710140923f610c44350ce739703490def6f2c4b45c8bbf5bb25b499a"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Apêndice H - Procedimento para a apresentação de projetos.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Apêndice H - Procedimento para a apresentação de projetos.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "e409a5ae7773bd23e195a38709d97923c7a062d026482a539c6899fdbd24759d"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Apêndice I - Adequações geométricas.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Apêndice I - Adequações geométricas.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "87fbd50e6abca39cd5d522b59785c7151ed41e46ebafcc131d25c89a92e086c4"
+artesp_confere = true
+conferido_em = "2026-11-25"
+
+[[documento]]
+arquivo = "Contrato nº 0548-ARTESP-2025.pdf"
+raw = "raw/Lote 34 - Ecovias Raposo-Castelo.zip › Lote 34 - Contrato, Anexos e Apêndices/Contrato nº 0548-ARTESP-2025.pdf"
+artesp_conjunto = "https://dadosabertos.artesp.sp.gov.br/dataset/editais-e-contratos-de-concessoes-rodoviarias"
+artesp_recurso = "Ecovias Raposo Castello - Contrato, anexos e apêndices (RAR)"
+artesp_pdf = ""
+sha256 = "c587592827c89d16752fb223dabb1e46c2b2c5b0ef6d900a2f9c2766d0ace9a6"
+artesp_confere = true
+conferido_em = "2026-11-25"

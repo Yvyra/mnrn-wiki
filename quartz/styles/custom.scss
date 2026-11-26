@@ -15,3 +15,46 @@ body::after {
   pointer-events: none;
   z-index: 2147483647;
 }
+
+// Botão "← Voltar" (criado por mnrn-transforms.ts). Canto inferior esquerdo, pequeno.
+// A marca d'água fica no centro da tela e não recebe cliques.
+.mnrn-voltar {
+  position: fixed;
+  left: 1rem;
+  bottom: 1rem;
+  z-index: 1000;
+  padding: 0.4rem 0.8rem;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+  color: var(--secondary);
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+
+  &:hover,
+  &:focus-visible {
+    border-color: var(--secondary);
+  }
+
+  &[hidden] {
+    display: none;
+  }
+
+  @media print {
+    display: none !important;
+  }
+}
+
+// Marcador de página das páginas do contrato (mnrn/contrato/): parágrafo "pg. N" com id pgN,
+// gerado por scripts/contrato_para_md.py. Pequeno, cinza e à direita.
+article p[id^="pg"] {
+  font-size: 0.75rem;
+  color: var(--gray);
+  text-align: right;
+  margin: 0.25rem 0;
+}
+
+// Tabelas sem cabeçalho no original: oculta a linha de cabeçalho vazia.
+article table thead:not(:has(th:not(:empty))) { display: none; }

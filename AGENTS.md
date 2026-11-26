@@ -18,6 +18,8 @@ mnrn/             Markdown pages maintained by the AI agent
   noticias-relacionadas.md  Press coverage registry
 dados/
   extraidos/      Text extracted from raw/ by scripts/extrair_txt.py (manifesto.json maps each file to its source)
+  contrato/       Data behind the contract pages: anchors, reports, km corrections, geo, fichas/, tabelas/, termos/
+  artesp/         ARTESP package monitoring (README.md, pacotes.json, inventories)
   dossie/         Derived products: dossier, infographics, draw.io diagrams
 scripts/          Python ingestion/analysis scripts (run with `uv run`)
 README.md              setup & local preview instructions (Quartz, uv)
@@ -28,7 +30,9 @@ pyproject.toml          uv manifest (Python deps); .python-version pins CPython 
 .codewhale/             Agent tool state — ignore, never edit
 ```
 
-Content subdirectories: `mnrn/legislacao/` (analyses of laws) and `mnrn/assets/grafos/` (interactive `.htm` graphs). `mnrn/projetos/` (bill analyses) does not exist yet — create it with the first bill analysis.
+Exception to "sources at the root of `raw/`": ARTESP packages downloaded by `scripts/artesp_pacotes.py` sit in `raw/artesp/<package>/<publication date>/` (RAR, SHA-256 manifest, extracted PDFs). `raw/` is git-ignored.
+
+Content subdirectories: `mnrn/contrato/` (full text of Contract 0548/ARTESP/2025 and related documents — generated, see "Contract Pages"), `mnrn/legislacao/` (analyses of laws) and `mnrn/assets/grafos/` (interactive `.htm` graphs). `mnrn/projetos/` (bill analyses) does not exist yet — create it with the first bill analysis.
 
 ## Core Rules (non-negotiable)
 
@@ -129,7 +133,35 @@ The site is built with Quartz v5, integrated in-repo (`quartz/` code, `quartz.co
 - Deploy: every push to `main` runs `.github/workflows/deploy.yml` (build + GitHub Pages). Pages source must be set to "GitHub Actions" in the repo settings (admin only).
 - Build-time text transforms live in `mnrn-transforms.ts` (registered in `quartz.ts`): they escape currency `$` (`R$`, `US$`) and strip `raw/` folder prefixes from the HTML. Write `R$` and `raw/...` normally in Markdown — do not escape or remove them by hand. The `latex` plugin is disabled, but `obsidian-flavored-markdown` still parses `$...$` as math; it has no option to turn that off.
 
+- "← Voltar" button and scroll restoration: `SCRIPT_VOLTAR` in `mnrn-transforms.ts` (via `externalResources`) and `.mnrn-voltar` in `quartz/styles/custom.scss`.
+- Contract pages (`termos_do_contrato: true` in the frontmatter) get a link on every defined term at build time (`mnrn-transforms.ts`; data in `dados/contrato/termos.json`). Do not link terms in the `.md`.
+- Test build without touching `public/`: `npx quartz build -d mnrn -o "$TEMP/mnrn-<topic>"`.
+
 `mnrn/log.md` and `mnrn/grandes-arquivos-pendentes.md` are excluded from the site via `ignorePatterns` in `quartz.config.yaml` (not just git-ignored).
+
+## Contract Pages (generated)
+
+`mnrn/contrato/*` holds the full text of Contract 0548/ARTESP/2025 (Nova Raposo lot), its annexes and appendices, the cadastro and tables, and the nine documents of the ARTESP "Termo e Esclarecimentos" package. `mnrn/trechos-km-do-contrato.md` is the km survey page. Plan, decisions and pending items: `plano_contrato_integral.md`.
+
+Scripts (run with `uv run python -X utf8 scripts/<name>.py`):
+
+- `contrato_para_md.py <docs>` — annexes and appendices of text, plus the main contract (writes `dados/contrato/ancoras.json`).
+- `contrato_fichas.py todos` — Appendix A.1 (OAE/OAC cadastro, 9 pages + index) and Appendix B (passivos): one ficha per work.
+- `contrato_tabelas_dados.py` — Appendix A.2 (interferências) and Appendix E (acessos).
+- `termos_para_md.py` — the nine PDFs of the "Termo e Esclarecimentos" package (OCR cache in `dados/contrato/termos/ocr/`).
+- `contrato_camadas_externas.py` — OSM and DER-SP reference layers (needs network; cached).
+- `contrato_km.py` + `contrato_mapas.py` — km to coordinate (calibration over OSM, error margin), maps in `mnrn/assets/contrato/mapas/`, `trechos-km-do-contrato.md`, `mapas-tabelas.json`. Manual km fixes: `dados/contrato/correcoes-km.json`.
+- `contrato_links.py` — cross-reference links and `mnrn/contrato/referencias-sem-link.md` (signature mandatory × optional).
+- `contrato_verificar.py` — completeness (≥ 99.5%) and broken anchors/headings across all contract pages and the analysis pages that link to them.
+- `contrato_checksums.py` — SHA-256 comparison of the zip with the ARTESP RAR; `artesp_pacotes.py` — list, monitor, download, extract and register ARTESP packages.
+
+Generation order: `contrato_para_md.py <all docs>` → `contrato_fichas.py todos` → `contrato_tabelas_dados.py` → `termos_para_md.py` → `contrato_mapas.py` → `contrato_para_md.py <all docs>` again if `dados/contrato/mapas-tabelas.json` changed → `contrato_links.py` → `contrato_verificar.py` → `npx quartz build -d mnrn`. A second run must change nothing. The linker only edits the pages of `contrato_para_md.py`; it reads the anchors of fichas, tabelas and termos only as link targets.
+
+ARTESP monitoring: `dados/artesp/README.md` (commands `listar`, `monitorar`, `baixar`, `extrair`, `registrar`, `inventariar`). Run `monitorar` to detect changes in the CKAN resources before a new ingestion.
+
+Rules: facts only with proof in the original documents; what is unproved gets `[verificar]`; external data (OSM, DER) never corrects the contract.
+
+Personal data: published pages omit personal identifiers of signatories (CPF, RG, personal e-mail, mobile phone, bank account and branch), replaced by markers such as `[CPF omitido]`. Names, positions, company names, CNPJ and institutional e-mails stay. Each page with omissions says so in its header note, with the link to the original ARTESP package. The masking is `mascarar()` in `contrato_para_md.py`; `contrato_verificar.py` discounts the same items from the completeness count. Do not unmask by hand.
 
 ## Tips for AI Agents
 
@@ -143,4 +175,5 @@ The site is built with Quartz v5, integrated in-repo (`quartz/` code, `quartz.co
 - **Dates** in pages use `YYYY-MM-DD`; registry tables use `YYYY-MM-DD` for ingestion dates.
 - **Shell**: this machine runs Windows, and PowerShell is the default shell. Match the syntax to the tool you call: PowerShell syntax for the PowerShell tool, POSIX syntax for the Bash tool.
 - **PyMuPDF**: use `import pymupdf`, not `import fitz` — the `fitz` alias is deprecated and warns on 1.28+.
+- **Contract pages are script output**: never edit `mnrn/contrato/*` or `mnrn/trechos-km-do-contrato.md` by hand. Fix the script and generate again. See "Contract Pages (generated)".
 - **Keep scripts out of `raw/` and `mnrn/`**: automation lives in `scripts/`; `raw/` stays source-only and `mnrn/` stays content-only.

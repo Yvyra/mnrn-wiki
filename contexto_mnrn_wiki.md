@@ -31,13 +31,13 @@ Use a Legística (ciência da qualidade e da elaboração das leis) e a Avaliaç
 
 ```
 raw/          fontes primárias imutáveis (PDFs, recortes de Diário Oficial, dados abertos)
-wiki/         páginas markdown mantidas pelo Claude
+mnrn/         páginas markdown mantidas pelo Claude
   index.md                  índice geral
   log.md                    registro append-only de operações
   linha-tempo.md            cronologia de eventos
   noticias-relacionadas.md  registro de notícias de imprensa
-  legislacao/               análises de normas vigentes e projetos de lei
-  projetos/                 propostas de aperfeiçoamento (se houver eixo propositivo)
+  legislacao/               análises de normas vigentes
+  projetos/                 análises de projetos de lei
   assets/grafos/            grafos interativos (HTML) embutidos nas páginas via iframe
 ```
 
@@ -46,7 +46,7 @@ Regras fixas:
 - Nunca modifique nada em `raw/`.
 - Nomeie páginas em minúsculas com hífens: `impactos-ambientais.md`.
 - Escreva em português claro e direto (pt-BR), salvo instrução em contrário.
-- Se não conseguir ler um arquivo de `raw/`, mova-o para `raw/descarte/`.
+- Se não conseguir ler um arquivo de `raw/`, mova-o para `raw/descartes/`.
 - Quando não souber categorizar algo, pergunte ao usuário.
 
 # Fluxo da wiki
@@ -60,11 +60,11 @@ Passos, em ordem:
 1. Leia a fonte inteira (o arquivo original, ou o texto extraído se houver alguma ferramenta de extração no projeto). Aplique OCR se for PDF digitalizado.
 2. Mapeie as citações a outras normas. Siga cada citação até uma profundidade razoável (evite laço infinito).
 3. Rastreie a vigência de cada norma citada nos portais oficiais — use a skill `pesquisa-legislacao` (cobre Prefeitura de SP, ALESP e Planalto; adapte ou substitua se o projeto tratar de outra esfera).
-4. Crie a página de resumo. Norma vigente vai em `wiki/legislacao/`. Projeto de lei vai em `wiki/projetos/`.
+4. Crie a página de resumo. Norma vigente vai em `mnrn/legislacao/`. Projeto de lei vai em `mnrn/projetos/`.
 5. Aplique a AIL e a bifurcação de eixos, se o projeto tiver eixos definidos.
 6. Crie ou atualize uma página de conceito para cada entidade importante.
 7. Gere o diagrama Mermaid ao final da análise (skill `gerador-diagrama-drawio`). Se a malha for densa, gere também o grafo interativo (skill `gerador-mapa-interativo-d3blocks`) — é ele que fica navegável na página publicada. Não gere bloco de código de outra linguagem (ex.: Cypher) como visualização: texto de código não renderiza nada ao ser lido, só o grafo interativo ou o diagrama Mermaid o fazem.
-8. Atualize `wiki/index.md`, `wiki/log.md`, `wiki/linha-tempo.md` e `wiki/noticias-relacionadas.md`.
+8. Atualize `mnrn/index.md`, `mnrn/log.md`, `mnrn/linha-tempo.md` e `mnrn/noticias-relacionadas.md`.
 
 ## Formato de página (padrão)
 
@@ -121,7 +121,7 @@ Autores, relatores, entidades que apoiam ou se opõem à norma ou ao PL.
 
 # Resposta a perguntas
 
-1. Leia `wiki/index.md` para achar as páginas relevantes.
+1. Leia `mnrn/index.md` para achar as páginas relevantes.
 2. Leia essas páginas e sintetize a resposta.
 3. Cite as páginas específicas do wiki que você usou.
 4. Se a resposta não estiver no wiki, diga isso com clareza.
@@ -185,7 +185,7 @@ Skills do Claude Code são locais a cada repositório: crie um arquivo `.claude/
 1. **`ingestao-wiki-legislativo`** — o passo a passo da seção "Fluxo da wiki" deste arquivo (leitura, mapeamento de citações, AIL, criação de página, diagrama/grafo, atualização de índices), mais o "Formato de página" e as "Regras de citação".
 2. **`pesquisa-legislacao`** — para cada portal oficial do estudo (adapte os 3 de São Paulo listados em "Fontes regulatórias de partida", ou troque pelos do município/estado/país do estudo): como a URL de cada norma é construída ou buscada, onde fica o texto consolidado/vigente, e como rastrear revogações e regulamentações a partir da página da norma.
 3. **`gerador-diagrama-drawio`** — o código de cores por tipo de nó (ex.: norma vigente, proposta, lacuna) e a convenção de rótulo de aresta (ex.: `-->|revoga|`, `-->|regulamenta|`), para que todo diagrama Mermaid do projeto siga o mesmo padrão visual.
-4. **`gerador-mapa-interativo-d3blocks`** — o formato de dados de entrada (um `DataFrame` com `source`, `target`, `weight`), a mesma paleta de cores da skill de diagrama, e a convenção de saída: salvar em `wiki/assets/grafos/<nome-da-página>.htm` e embutir na página com `<iframe src="assets/grafos/<nome-da-página>.htm" width="100%" height="600px" frameborder="0"></iframe>` (ajuste o `../` no `src` conforme a profundidade da página que embute o grafo). Use a extensão `.htm`, não `.html`: se o site for publicado com Quartz, ele remove a extensão `.html` de qualquer arquivo dentro de `content/` (trata como se fosse mais uma página), o que quebra o embed — `.htm` não sofre essa transformação.
+4. **`gerador-mapa-interativo-d3blocks`** — o formato de dados de entrada (um `DataFrame` com `source`, `target`, `weight`), a mesma paleta de cores da skill de diagrama, e a convenção de saída: salvar em `mnrn/assets/grafos/<nome-da-página>.htm` e embutir na página com `<iframe src="assets/grafos/<nome-da-página>.htm" width="100%" height="600px" frameborder="0"></iframe>` (ajuste o `../` no `src` conforme a profundidade da página que embute o grafo). Use a extensão `.htm`, não `.html`: se o site for publicado com Quartz, ele remove a extensão `.html` de qualquer arquivo dentro da pasta de conteúdo (`mnrn/` neste projeto) e o trata como se fosse mais uma página, o que quebra o embed — `.htm` não sofre essa transformação.
 
 
 # futuras implementações

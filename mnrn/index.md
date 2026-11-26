@@ -75,6 +75,7 @@ Base de conhecimento sobre o Movimento Nova Raposo, NÃO! e o projeto de concess
 - [[abaixo-assinado]] — Change.org — 34k+ assinaturas
 - [[materia-estadao-2024]] — Matéria do Estadão que revelou o Projeto
 - [[oficio-secretaria-parcerias]] — Ofício a Rafael Benini (03/06/2024)
+- [[quilometragem-contrato-e-der]] — Quilometragem do contrato × malha do DER-SP: medições e ponto de atenção
 - [[oficio-artesp]] — Ofício à ARTESP + resposta (30/04 e 15/05/2024)
 - [[relatorio-preliminar-impactos-ambientais]] — Doc. 07 — análise técnica do GT
 - [[audiencia-alesp-novembro-2024]] — Apresentação na ALESP — 9 motivações

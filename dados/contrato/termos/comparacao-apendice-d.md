@@ -1,0 +1,145 @@
+# Comparação: Apêndice D (minuta) × Contrato de Administração de Contas (versão com manifesto)
+
+Gerado por `scripts/termos_para_md.py --comparar`. Compara as palavras das páginas `apendice-d-contrato-de-administracao-de-contas` (minuta do pacote do contrato) e `contrato-administracao-contas-assinado` (pacote Termo e Esclarecimentos), sem marcadores de página nem âncoras. Ruído esperado: renumeração de páginas e de cláusulas, quebras de linha. Não deduz motivo nem efeito de nenhuma diferença.
+
+Palavras na minuta: 9406. Palavras na versão com manifesto: 10915. Semelhança (difflib): 0.902. Trechos diferentes: 139.
+
+- replace: minuta «[•], 202[•]» | versão com manifesto «São Paulo, 2025»
+- replace: minuta «[CONCESSIONÁRIA] [BANCO DEPOSITÁRIO]» | versão com manifesto «CONCESSIONÁRIA ECOVIAS RAPOSO-CASTELO S.A. BANCO BRADESCO S.A.»
+- delete: minuta «Nota do título:[^p3-1]» | versão com manifesto «»
+- replace: minuta «[•],» | versão com manifesto «André Insper Rodrigues Barnabé ,»
+- replace: minuta «[•]» | versão com manifesto «[47.871.103-7]»
+- replace: minuta «[•]» | versão com manifesto «[409.636.828-81]»
+- replace: minuta «[•]» | versão com manifesto «CONCESSIONÁRIA ECOVIAS RAPOSO-CASTELO S.A., sociedade com sede na Rodovia dos Imigrantes, km 28,5, sala 4, bairro Alvarenga, na Cidade de São Bernardo do Campo, no Estado de SP, inscrita no CNPJ/MF sob nº 58.607.200/0001-97»
+- replace: minuta «[•]» | versão com manifesto «O Banco Bradesco, instituição financeira com sede no Núcleo Cidade de Deus, s/nº, na Vila Yara, na Cidade de Osasco, no Estado de São Paulo, inscrito no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda (“CNPJ”) sob nº 60.746.948/0001-12»
+- replace: minuta «Superintendente,» | versão com manifesto «Superintendente Sergio Henrique Codelo Nascimento,»
+- replace: minuta «[•]» | versão com manifesto «[018458733-5]»
+- replace: minuta «[•],» | versão com manifesto «[981.034.157-15],»
+- replace: minuta «[•],» | versão com manifesto «0548/ARTESP/2025,»
+- replace: minuta «[•]» | versão com manifesto «14 de Março de 2025»
+- replace: minuta «REMANESCENTE ,» | versão com manifesto «REMANESCENTE,»
+- delete: minuta «[^p3-1]: Essa é uma minuta referencial, podendo eventualmente sofrer ajustes ou adequações pactuadas pelas Partes, quando da celebração deste Contrato, a fim de assegurar que as premissas materiais do funcionamento das contas bancárias aqui disciplinado sejam atendidas de forma adequada.» | versão com manifesto «»
+- insert: minuta «» | versão com manifesto «conforme as definições constantes nos Glossário do Anexo 16 do Contrato»
+- replace: minuta «acordo com» | versão com manifesto «Concessão,»
+- replace: minuta «CONTRATO DE CONCESSÃO, conforme termos definidos no Glossário constante do ANEXO 16. Além disso, os termos» | versão com manifesto «qual integra o presente Instrumento como anexo, especialmente as definições descritas»
+- replace: minuta «seguir serão compreendidos de acordo com os respectivos significados conforme especificado abaixo:» | versão com manifesto «seguir:»
+- replace: minuta «[•]» | versão com manifesto «[2372-8]»
+- replace: minuta «[•],» | versão com manifesto «39442-4,»
+- replace: minuta «[•]» | versão com manifesto «2372-8»
+- replace: minuta «[banco].» | versão com manifesto «banco Bradesco.»
+- insert: minuta «» | versão com manifesto «“CONTA CENTRALIZADORA” – significa a conta corrente nº 39452-1, mantida pela CONCESSIONÁRIA na agência 2372-8 do banco Bradesco vii. “CONTA DE AJUSTE DA CONCESSÃO – significa a conta corrente nº 39553-6, mantida pela ARTESP na agência 2372-8 do banco Bradesco viii. “CONTA DESAPROPRIAÇÃO I – signific»
+- replace: minuta «vii.» | versão com manifesto «pg. 5 xiv.»
+- replace: minuta «viii.» | versão com manifesto «xv.»
+- replace: minuta «ix.» | versão com manifesto «xvi.»
+- replace: minuta «x.» | versão com manifesto «xvii.»
+- replace: minuta «xi.» | versão com manifesto «xviii.»
+- replace: minuta «pg. 5 xii.» | versão com manifesto «xix.»
+- replace: minuta «xiii.» | versão com manifesto «xx.»
+- replace: minuta «xiv.» | versão com manifesto «xxi.»
+- replace: minuta «xv.» | versão com manifesto «xxii.»
+- replace: minuta «xvi.» | versão com manifesto «xxiii.»
+- replace: minuta «xvii.» | versão com manifesto «xxiv.»
+- replace: minuta «xviii.» | versão com manifesto «xxv.»
+- replace: minuta «xix.» | versão com manifesto «xxvi.»
+- replace: minuta «xx.» | versão com manifesto «xxvii.»
+- replace: minuta «xxi.» | versão com manifesto «xxviii.»
+- replace: minuta «xxii.» | versão com manifesto «pg. 6 xxix.»
+- replace: minuta «Contrato e nos demais Documentos da Concessão.» | versão com manifesto «Contrato.»
+- replace: minuta «6» | versão com manifesto «7»
+- insert: minuta «» | versão com manifesto «outra»
+- insert: minuta «» | versão com manifesto «I, CONTA DESAPROPRIAÇÃO II»
+- replace: minuta «MULTA, de» | versão com manifesto «MULTA,de»
+- replace: minuta «7» | versão com manifesto «8 pg. 9»
+- insert: minuta «» | versão com manifesto «2.10. Celebrado o Termo de Adesão, e considerando o disposto na Cláusula 2.8 deste Contrato, as Partes desde já permitem o acesso, por parte do Agente, ao sistema de consulta on-line de Extratos Bancários das CONTAS DA CONCESSÃO de sua respectiva titularidade. 2.11.»
+- replace: minuta «8» | versão com manifesto «10»
+- replace: minuta «título:[^p8-1]» | versão com manifesto «título:[^p10-1]»
+- replace: minuta «estabelecidos Cláusula,» | versão com manifesto «estabelecidos,»
+- replace: minuta «[^p8-1]:» | versão com manifesto «[^p10-1]:»
+- replace: minuta «9» | versão com manifesto «11»
+- replace: minuta «CENTRALIZADORA.» | versão com manifesto «CENTRALIZADORA..»
+- insert: minuta «» | versão com manifesto «Banco do Brasil»
+- replace: minuta «[·],» | versão com manifesto «20770-5,»
+- replace: minuta «[·],» | versão com manifesto «1897,»
+- replace: minuta «10» | versão com manifesto «12»
+- replace: minuta «realizados os descontos previstos» | versão com manifesto «realizadas a s m o v i m e n t a ç õ e s previstas»
+- insert: minuta «» | versão com manifesto «Ocorrendo a aprovação pelo PODER CONCEDENTE deverá ser celebrado Termo Aditivo a este Contrato, para formalizar a alteração da ordem de preferência. pg. 13»
+- replace: minuta «11» | versão com manifesto «14»
+- replace: minuta «ele.» | versão com manifesto «ele, mediante envio de notificação ao BANCO DEPOSITÁRIO.»
+- replace: minuta «subsequente.» | versão com manifesto «subsequente, devendo notificar tal fato por escrito ao BANCO DEPOSITÁRIO.»
+- replace: minuta «12» | versão com manifesto «15 pg. 16»
+- replace: minuta «DER/SP.» | versão com manifesto «DER/SP, mediante envio de notificação ao BANCO DEPOSITÁRIO.»
+- replace: minuta «ele.» | versão com manifesto «ele, mediante envio de notificação ao BANCO DEPOSITÁRIO.»
+- replace: minuta «substitúiída» | versão com manifesto «substituída»
+- replace: minuta «13» | versão com manifesto «17 pg. 18»
+- replace: minuta «FLOW.» | versão com manifesto «FLOW, mediante envio de notificação ao BANCO DEPOSITÁRIO.»
+- replace: minuta «CONCESSÃO.» | versão com manifesto «CONCESSÃO, devendo notificar tal fato por escrito o BANCO DEPOSITÁRIO.»
+- replace: minuta «indicada,» | versão com manifesto «indicada mediante envio de notificação ao BANCO DEPOSITÁRIO,»
+- insert: minuta «» | versão com manifesto «pg. 19»
+- replace: minuta «subsequentes.» | versão com manifesto «subsequentes, devendo notificar tal fato por escrito o BANCO DEPOSITÁRIO.»
+- replace: minuta «14» | versão com manifesto «20»
+- replace: minuta «ele.» | versão com manifesto «ele, mediante envio de notificação ao BANCO DEPOSITÁRIO.»
+- insert: minuta «» | versão com manifesto «por escrito»
+- replace: minuta «15» | versão com manifesto «21»
+- replace: minuta «16» | versão com manifesto «22»
+- replace: minuta «17» | versão com manifesto «23»
+- replace: minuta «utilizadas» | versão com manifesto «utilizados»
+- replace: minuta «30 (trinta)» | versão com manifesto «60 (sessenta)»
+- replace: minuta «30 (trinta)» | versão com manifesto «60 (sessenta)»
+- replace: minuta «18» | versão com manifesto «24»
+- replace: minuta «caso» | versão com manifesto «Caso»
+- replace: minuta «independentemente de anuência ou consulta prévia» | versão com manifesto «nos termos»
+- replace: minuta «CONCESSIONÁRIA,» | versão com manifesto «Cláusula 2.9 deste Contrato,»
+- replace: minuta «pelos Documentos» | versão com manifesto «nos documentos»
+- replace: minuta «Concessão,» | versão com manifesto «concessão,»
+- replace: minuta «Contrato;» | versão com manifesto «Contrato,»
+- replace: minuta «19» | versão com manifesto «25»
+- insert: minuta «» | versão com manifesto «o envio de notificação ao BANCO DEPOSITÁRIO comunicando sobre»
+- insert: minuta «» | versão com manifesto «pg. 26»
+- replace: minuta «5 (cinco)» | versão com manifesto «15 (quinze)»
+- replace: minuta «20» | versão com manifesto «27»
+- delete: minuta «(i)» | versão com manifesto «»
+- replace: minuta «conta;» | versão com manifesto «conta»
+- delete: minuta «(ii)» | versão com manifesto «»
+- replace: minuta «cento) e» | versão com manifesto «cento)e»
+- replace: minuta «21» | versão com manifesto «28»
+- replace: minuta «com as» | versão com manifesto «comas»
+- insert: minuta «» | versão com manifesto «ordens e/ou solicitações de informações encaminhadas ao BANCO DEPOSITÁRIO, nos termos deste Contrato, poderão ser enviadas por correspondência com aviso de recebimento ou por meio eletrônico (e-mail), desde que o meio utilizado possa identificar o representante legal e/ou a pessoa autorizada pela re»
+- replace: minuta «17.5.» | versão com manifesto «pg. 29 17.7.»
+- replace: minuta «17.6.» | versão com manifesto «17.8.»
+- replace: minuta «17.7.» | versão com manifesto «17.9.»
+- replace: minuta «17.8.» | versão com manifesto «17.10.»
+- replace: minuta «17.9.» | versão com manifesto «17.11.»
+- replace: minuta «22 17.10.» | versão com manifesto «30 17.12.»
+- replace: minuta «17.11.» | versão com manifesto «17.13.»
+- replace: minuta «[•]» | versão com manifesto «andrebarnabe@sp.gov.br»
+- replace: minuta «[•]» | versão com manifesto «andrebarnabe@sp.gov.br»
+- replace: minuta «[•]» | versão com manifesto «thais.piovani@ecorodovias.com.br»
+- replace: minuta «[•]» | versão com manifesto «der@der.sp.gov.br»
+- replace: minuta «[•] 17.11.1.» | versão com manifesto «bradesco.bilateral@bradesco.com.br 17.13.1.»
+- replace: minuta «17.11.2.» | versão com manifesto «17.13.2.»
+- replace: minuta «17.11.3.» | versão com manifesto «17.13.3.»
+- replace: minuta «17.12.» | versão com manifesto «17.14. As Partes declaram e garantem mutuamente, inclusive perante seus fornecedores de bens e serviços, que: iii. exercem suas atividades em conformidade com a legislação vigente a elas aplicável, e que detêm as aprovações necessárias à celebração deste Contrato, e ao cumprimento das obrigações nel»
+- replace: minuta «[•],» | versão com manifesto «São Paulo,»
+- replace: minuta «[•],» | versão com manifesto «São Paulo,»
+- replace: minuta «[•] ([•])» | versão com manifesto «3 (três)»
+- replace: minuta «[local], [•]» | versão com manifesto «São Paulo, 26»
+- replace: minuta «[•]» | versão com manifesto «Março»
+- replace: minuta «[•]» | versão com manifesto «2025»
+- replace: minuta «[•]» | versão com manifesto «26»
+- replace: minuta «[•]» | versão com manifesto «Março»
+- replace: minuta «[•])» | versão com manifesto «2025)»
+- replace: minuta «23» | versão com manifesto «33»
+- replace: minuta «Nome: Cargo:» | versão com manifesto «André Insper Rodrigues Barnabé»
+- replace: minuta «Nome: Cargo: [CONCESSIONÁRIA]» | versão com manifesto «Sergio Henrique Codelo Nascimento CONCESSIONÁRIA ECOVIAS RAPOSO-CASTELO S.A.»
+- replace: minuta «Nome: Cargo: [BANCO DEPOSITÁRIO]» | versão com manifesto «Thais Akemi Piovani Siribelli e Vitor Manuel Aparecido Peres BANCO BRADESCO S.A.»
+- replace: minuta «Nome: Cargo:» | versão com manifesto «Roseli Maria Louzano e Márcio José Gomes Faria»
+- replace: minuta «24» | versão com manifesto «34»
+- replace: minuta «Contas ("Termo» | versão com manifesto «Contas("Termo»
+- replace: minuta «São Paulo/SP,» | versão com manifesto «SãoPaulo/SP,»
+- replace: minuta «Cidade de» | versão com manifesto «Cidadede»
+- replace: minuta «portador do» | versão com manifesto «portadordo»
+- replace: minuta «25» | versão com manifesto «35»
+- replace: minuta «assumiras» | versão com manifesto «assumir as»
+- replace: minuta «26» | versão com manifesto «36»
+- replace: minuta «e forma,» | versão com manifesto «eforma,»
+- replace: minuta «[•] [Assinaturas]» | versão com manifesto «[•][Assinaturas] pg. 37 PROTOCOLO DE ASSINATURA(S) O documento acima foi proposto para assinatura digital na plataforma Portal de Assinaturas Bradesco. Para verificar as assinaturas clique no link: https://bradesco.portaldeassinaturas.com.br/Verificar/28AF-382F-7DCC-1AE4 ou vá até o site https://bra»

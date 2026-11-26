@@ -5,7 +5,7 @@ from pathlib import Path
 WIKI = Path("mnrn")
 files = {p.stem for p in WIKI.rglob("*.md")}
 
-link_re = re.compile(r"\[\[([^\]|#]+)(?:[|#][^\]]*)?\]\]")
+link_re = re.compile(r"\[\[([^\[\]|#\\]+)(?:\\?[|#][^\]]*)?\]\]")  # alvo sem "[": "\[[[x]]\]" casa em "[[x]]"
 missing = {}
 orphans_candidates = {}
 inbound = {}
